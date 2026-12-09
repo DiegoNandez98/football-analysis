@@ -1,4 +1,4 @@
-"""Beyond the Scoreline: a football analyst's workbench.
+"""Football Analysis: Leverkusen 2023/24 team analysis and Premier League scouting.
 
 Team analysis of Bayer Leverkusen 2023/24 (StatsBomb Open Data) and player scouting
 (FBref, Premier League 2020/21). Data in ./data is produced by the scripts in ./pipeline.
@@ -12,7 +12,7 @@ import streamlit as st
 
 import charts as C
 
-st.set_page_config(page_title='Beyond the Scoreline', page_icon='⚽', layout='wide')
+st.set_page_config(page_title='Football Analysis · Leverkusen 23/24 & Premier League scouting', page_icon='⚽', layout='wide', initial_sidebar_state='expanded')
 DATA = Path(__file__).parent / 'data'
 CFG = {'displayModeBar': False}
 
@@ -51,17 +51,19 @@ def show(fig):
     st.plotly_chart(fig, width='stretch', config=CFG)
 
 
-# ------------------------------------------------------------------ header
-st.title('Beyond the Scoreline')
-st.markdown('<p class="lead">A football analyst\'s workbench: what really happened in every match of a title-winning season, '
-            'and how to compare players like a scout.</p>', unsafe_allow_html=True)
-area = st.radio('Area', ['Team analysis · Leverkusen 23/24', 'Player scouting · Premier League 20/21'],
-                horizontal=True, label_visibility='collapsed')
+# ------------------------------------------------------------------ sidebar menu
+with st.sidebar:
+    st.markdown('### Football Analysis')
+    st.caption('Event data, metrics and scouting, built in Python.')
+    area = st.radio('Page', ['Team analysis · Leverkusen', 'Player scouting · Premier League'], label_visibility='collapsed')
+    st.divider()
+    st.caption('Data: StatsBomb Open Data (Bundesliga 2023/24), FBref (Premier League 2020/21).')
+    st.caption('[Code on GitHub](https://github.com/DiegoNandez98/football-analysis)')
 
 # ================================================================== TEAM
 if area.startswith('Team'):
     rec = f"{(M.result == 'W').sum()}W {(M.result == 'D').sum()}D {(M.result == 'L').sum()}L"
-    st.subheader('Bayer Leverkusen · Bundesliga 2023/24')
+    st.title('Bayer Leverkusen · Bundesliga 2023/24')
     st.markdown(f'<p class="lead">Unbeaten champions: <b>{rec}</b>, <b>{M.points.sum()}</b> points, '
                 f'<b>{r1(M.xg_for.sum())}</b> xG created against <b>{r1(M.xg_against.sum())}</b> conceded across 34 league matches.</p>',
                 unsafe_allow_html=True)
@@ -206,7 +208,7 @@ if area.startswith('Team'):
 # ================================================================== SCOUTING
 else:
     S = D['scouting']
-    st.subheader('Player scouting · Premier League 2020/21')
+    st.title('Player scouting · Premier League 2020/21')
     st.markdown('<p class="lead">Each player is measured per 90 minutes against peers in the same position and league, above a '
                 'minimum playing time. FBref data, independent of the Leverkusen analysis.</p>', unsafe_allow_html=True)
     c1, c2 = st.columns(2)

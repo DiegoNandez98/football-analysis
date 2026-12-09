@@ -1,4 +1,4 @@
-"""Plotly figures for the Beyond the Scoreline app.
+"""Plotly figures for the Football Analysis app.
 
 All pitch charts use StatsBomb coordinates (120 x 80, team attacking left to right).
 """

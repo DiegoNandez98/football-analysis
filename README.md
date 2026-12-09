@@ -1,4 +1,4 @@
-# Beyond the Scoreline
+# Football Analysis
 
 A football analyst's workbench built with Python and Streamlit.
 
