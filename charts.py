@@ -126,9 +126,11 @@ def compare(r):
     fig.add_bar(y=labels, x=b, orientation='h', marker_color=ORANGE, text=[x[3].format(x[2]) for x in rows],
                 textposition='outside', hoverinfo='skip', name=r.opponent)
     fig.update_layout(barmode='relative', bargap=0.55)
-    fig.update_xaxes(visible=False, range=[-1.45, 1.45])
+    fig.update_xaxes(visible=False, range=[-1.6, 1.6])
+    fig.update_traces(cliponaxis=False)
     fig.update_yaxes(showgrid=False, ticks='', tickfont=dict(size=12))
-    return _layout(fig, 300, showlegend=True, legend=dict(orientation='h', y=1.08, x=0.5, xanchor='center'))
+    return _layout(fig, 320, showlegend=True, legend=dict(orientation='h', y=1.02, x=0.5, xanchor='center', yanchor='bottom'),
+                   margin=dict(l=10, r=10, t=40, b=10))
 
 
 def xg_flow(sh, opponent):
@@ -205,17 +207,20 @@ def initiative(mo):
     fig.add_bar(y=BINS, x=share, orientation='h', marker_color=BLUE, name='Leverkusen',
                 text=[f'{r[3]:.0f}%' if r[3] is not None else '—' for r in rows], textposition='inside', insidetextanchor='start',
                 hovertext=[f'{r[0]}: Leverkusen xT {r[1]:.2f} · opponent xT {r[2]:.2f}' for r in rows], hoverinfo='text')
-    fig.add_bar(y=BINS, x=[100 - s for s in share], orientation='h', marker_color=ORANGE, name='Opponent', hoverinfo='skip')
-    fig.add_vline(x=50, line=dict(color='white', width=2))
-    fig.update_layout(barmode='stack', bargap=0.35)
+    fig.add_bar(y=BINS, x=[100 - s for s in share], orientation='h', marker_color=ORANGE, name='Opponent',
+                text=[f'{100 - r[3]:.0f}%' if r[3] is not None else '' for r in rows], textposition='inside', insidetextanchor='end',
+                hoverinfo='skip')
+    fig.add_vline(x=50, line=dict(color=GREY, width=1, dash='dot'), layer='above',
+                  annotation_text='50%', annotation_position='top', annotation_font=dict(size=11, color=GREY))
+    fig.update_layout(barmode='stack', bargap=0.35, legend_traceorder='normal')
     fig.update_xaxes(visible=False, range=[0, 100])
     fig.update_yaxes(autorange='reversed', showgrid=False)
     fig.update_traces(textfont=dict(color='white'))
-    return _layout(fig, 300, showlegend=True, legend=dict(orientation='h', y=-0.08)), rows
+    return _layout(fig, 380, showlegend=True, legend=dict(orientation='h', y=-0.06), margin=dict(l=10, r=10, t=30, b=10)), rows
 
 
 def xt_grid(g):
-    fig = pitch(380)
+    fig = pitch(290)
     counts = np.zeros((8, 12))
     hover = [['' for _ in range(12)] for _ in range(8)]
     mx = g.xt.max()
