@@ -37,11 +37,13 @@ h1 {font-weight: 500; letter-spacing: -0.01em;}
 
 
 @st.cache_data
-def load():
-    return {f.stem: pd.read_csv(f) for f in DATA.glob('*.csv')}
+def load(signature):
+    """Read every CSV in data/. `signature` (file names and sizes) is part of the cache key, so a deploy with new
+    or changed data files never reuses the tables cached by the previous version."""
+    return {name: pd.read_csv(DATA / f'{name}.csv') for name, _ in signature}
 
 
-D = load()
+D = load(tuple(sorted((f.stem, f.stat().st_size) for f in DATA.glob('*.csv'))))
 M = D['matches'].sort_values('matchweek')
 
 
