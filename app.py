@@ -3,6 +3,7 @@
 Data in ./data is produced by the scripts in ./pipeline.
 Run:  streamlit run app.py
 """
+import importlib
 import math
 from pathlib import Path
 
@@ -10,6 +11,10 @@ import pandas as pd
 import streamlit as st
 
 import charts as C
+
+# Streamlit Cloud can pull new code without restarting: app.py runs fresh, but an imported module stays as it was.
+# Reloading charts on every run keeps the two in step after a deploy (it takes milliseconds).
+C = importlib.reload(C)
 
 st.set_page_config(page_title='Football Analysis · Bayer Leverkusen 2023/24', page_icon='⚽', layout='wide', initial_sidebar_state='auto')
 DATA = Path(__file__).parent / 'data'
