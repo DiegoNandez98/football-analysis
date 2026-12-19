@@ -350,6 +350,7 @@ else:
     st.title('About')
     st.markdown("""
 <div class="about">
+<p><b>Diego Fernandez</b> · Football data analyst</p>
 <p>I have loved football since I was a child, and I have always been drawn to data and to forecasting.</p>
 <p>I hold a Master's degree in Mathematics and have worked in finance, as a data analyst and as a data engineer.
 This project brings the two together: a complete pipeline from raw event data to the questions a coaching staff asks,
