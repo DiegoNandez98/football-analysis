@@ -1,6 +1,6 @@
 """3b) MATCH MOMENTUM (expected threat, xT)
 Reads data/futbol.db and writes:
-  outputs/xt_grid.csv   xT value of each zone of a 12x8 grid, estimated from all events in the database
+  outputs/xt_grid.csv   xT value of each zone of a 12x8 grid
   outputs/momentum.csv  per match and minute: xT added by each team and a smoothed momentum line
 
 StatsBomb data has no ready-made momentum line, so it is built from the events with the public "Expected Threat" method (Karun Singh, 2018):
@@ -10,10 +10,13 @@ solved by iteration. Choices made here:
     goals alone with ~900 shots). Penalties are excluded.
   - Moves = open-play passes (any outcome) and carries. Failed passes count as moves that reach no zone.
     Set-piece passes (corners, free kicks, throw-ins, goal kicks, kick-offs) are excluded.
-  - Sample = all 34 Leverkusen matches, both teams. It is a small sample, so values are indicative.
+  - Training sample = the 34 Leverkusen matches (both teams) plus the extra competitions downloaded by
+    ingest.py (default: Euro 2024 and World Cup 2022, table xt_events). A grid trained on one dominant team
+    would mostly describe that team's style; the wider sample has many teams and styles.
 Momentum: xT added = xT(end) - xT(start) of each completed open-play pass and carry, positive values only,
-summed per team and minute. momentum = exponentially weighted (decay 0.75 per minute) difference
-Leverkusen minus opponent, reset at half time. Above 0: Leverkusen on top.
+summed per team and minute (the usual convention: losing the ball adds nothing). momentum = exponentially
+weighted difference Leverkusen minus opponent, reset at half time. Above 0: Leverkusen on top. The decay
+(0.75 per minute) is a display choice that smooths the line; it is not estimated from data.
 
 Usage:  python momentum.py [--team "Bayer Leverkusen"]
 """
@@ -43,9 +46,13 @@ def write(name, rows):
 def build_grid(con):
     shots = defaultdict(int); xg = defaultdict(float); moves = defaultdict(int)
     trans = defaultdict(lambda: defaultdict(int))
-    for x, y, t in con.execute("SELECT x, y, shot_xg FROM events WHERE type='Shot' AND x IS NOT NULL AND shot_type != 'Penalty'"):
+    src = "(SELECT type, x, y, end_x, end_y, outcome, pass_type, shot_xg, shot_type FROM events UNION ALL " \
+          "SELECT type, x, y, end_x, end_y, outcome, pass_type, shot_xg, shot_type FROM xt_events)"
+    n = con.execute("SELECT COUNT(DISTINCT match_id) FROM xt_events").fetchone()[0] + con.execute("SELECT COUNT(*) FROM matches").fetchone()[0]
+    print("xT training sample:", n, "matches")
+    for x, y, t in con.execute(f"SELECT x, y, shot_xg FROM {src} WHERE type='Shot' AND x IS NOT NULL AND shot_type != 'Penalty'"):
         c = cell(x, y); shots[c] += 1; xg[c] += t or 0
-    q = """SELECT type, x, y, end_x, end_y, outcome FROM events
+    q = f"""SELECT type, x, y, end_x, end_y, outcome FROM {src}
            WHERE type IN ('Pass', 'Carry') AND x IS NOT NULL AND end_x IS NOT NULL
              AND (pass_type IS NULL OR pass_type NOT IN (%s))""" % ','.join('?' * len(SET_PIECES))
     for typ, x, y, ex, ey, outcome in con.execute(q, SET_PIECES):

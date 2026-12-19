@@ -1,11 +1,11 @@
 """2) DATABASE
 Loads the raw data into a single SQLite file (data/futbol.db).
 Tables: matches, lineups (with minutes), events (flattened: coordinates, outcome, xG...),
-fbref_shooting, fbref_defense, fbref_progression, goalkeepers.
+xt_events (passes, carries and shots of the extra competitions, used only to train the xT model).
 
 Usage:  python build_db.py
 """
-import csv, json, re, sqlite3
+import json, sqlite3
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -56,47 +56,13 @@ def to_min(clock, end):
     mm, ss = clock.split(':')
     return int(mm) + int(ss) / 60
 
-def num(v):
-    """FBref/Excel: '01.02' -> 1.02, '+0.4' -> 0.4, '2,01' -> 2.01, '' -> None"""
-    if v is None:
-        return None
-    v = v.strip().replace(',', '.')
-    if v == '':
-        return None
-    try:
-        return float(v)
-    except ValueError:
-        return v
-
-def load_csv(con, table, path, delimiter=',', keep_text=('Player', 'Jugador', 'Nation', 'Pos', 'Squad', 'Age', 'Matches')):
-    with open(path, encoding='utf-8-sig') as f:
-        rows = list(csv.reader(f, delimiter=delimiter))
-    head = [re.sub(r'\W+', '_', h.strip().replace('%', '_pct').replace('/', '_per_').replace('+', '_plus_').replace('-', '_minus_')).strip('_') or f'c{i}'
-            for i, h in enumerate(rows[0])]
-    con.execute(f'DROP TABLE IF EXISTS {table}')
-    con.execute(f'CREATE TABLE {table} ({", ".join(chr(34)+h+chr(34) for h in head)})')
-    out = []
-    for r in rows[1:]:
-        if not any(r):
-            continue
-        vals = []
-        for h, raw, v in zip(head, rows[0], r):
-            if raw in keep_text:
-                if raw == 'Player':
-                    v = v.split('\\')[0]  # 'Thiago Alcántara\\Thiago-Alcantara' -> clean name
-                vals.append(v)
-            else:
-                vals.append(num(v))
-        out.append(vals)
-    con.executemany(f'INSERT INTO {table} VALUES ({",".join("?"*len(head))})', out)
-    return len(out)
-
 def main():
     DB.parent.mkdir(parents=True, exist_ok=True)
     con = sqlite3.connect(DB)
     sb = RAW / 'statsbomb'
     con.executescript('''
-    DROP TABLE IF EXISTS matches; DROP TABLE IF EXISTS events; DROP TABLE IF EXISTS lineups;
+    DROP TABLE IF EXISTS matches; DROP TABLE IF EXISTS events; DROP TABLE IF EXISTS lineups; DROP TABLE IF EXISTS xt_events;
+    DROP TABLE IF EXISTS fbref_shooting; DROP TABLE IF EXISTS fbref_defense; DROP TABLE IF EXISTS fbref_progression; DROP TABLE IF EXISTS goalkeepers;
     CREATE TABLE matches (match_id INTEGER PRIMARY KEY, competition TEXT, season TEXT, match_date TEXT, matchweek INTEGER,
         home_team TEXT, away_team TEXT, home_score INTEGER, away_score INTEGER, stadium TEXT, referee TEXT);
     CREATE TABLE lineups (match_id INTEGER, team TEXT, player TEXT, nickname TEXT, jersey INTEGER, position TEXT, starter INTEGER, minutes REAL);
@@ -126,14 +92,14 @@ def main():
                         con.execute('INSERT INTO lineups VALUES (?,?,?,?,?,?,?,?)', (mid, t['team_name'], p['player_name'], p.get('player_nickname'),
                                     p['jersey_number'], pos.get('position'), int(pos.get('start_reason') == 'Starting XI'), round(mins, 1)))
     con.executescript('CREATE INDEX ix_ev_match ON events(match_id, team, type); CREATE INDEX ix_lu ON lineups(match_id, player);')
-    fb = RAW / 'fbref'
-    counts = {}
-    for table, f, sep in [('fbref_shooting', 'radars.csv', ','), ('fbref_defense', 'pizza_tutorial.csv', ','),
-                          ('fbref_progression', 'beeswarmTutorial.csv', ','), ('goalkeepers', 'Excel-Porteros.csv', ';')]:
-        if (fb / f).exists():
-            counts[table] = load_csv(con, table, fb / f, sep)
+    con.execute(f'CREATE TABLE xt_events ({", ".join(EVENT_COLS)})')
+    n_xt = 0
+    for ef in sorted((sb / 'xt' / 'events').glob('*.json')):
+        rows = [flat(e, int(ef.stem)) for e in json.loads(ef.read_text()) if e['type']['name'] in ('Pass', 'Carry', 'Shot')]
+        con.executemany(f'INSERT INTO xt_events VALUES ({",".join("?"*len(EVENT_COLS))})', [[r[c] for c in EVENT_COLS] for r in rows])
+        n_xt += 1
     con.commit()
-    print(f'DB: {DB}  events={n_ev}  matches={con.execute("select count(*) from matches").fetchone()[0]}  {counts}')
+    print(f'DB: {DB}  events={n_ev}  matches={con.execute("select count(*) from matches").fetchone()[0]}  xT sample matches={n_xt}')
 
 if __name__ == '__main__':
     main()

@@ -1,20 +1,24 @@
 """3) COMPUTATION
 Reads data/futbol.db and computes the tables the dashboard draws (outputs/*.csv).
 Tables:
-  matches.csv      results + team metrics per match (xG, shots, PPDA, field tilt, progressive passes)
-  shots.csv        shots with xG and coordinates (shot map, xG by 15-minute block)
+  matches.csv      results + team metrics per match (xG, non-penalty xG, shots, PPDA with its parts, field tilt,
+                   progressive passes)
+  shots.csv        shots with xG, coordinates, period and game state (score before the shot)
+  gamestate.csv    per match: minutes, xG and shots while leading, level and trailing
+  late_goals.csv   per match: goals from the 85th minute on, and the points they changed
   net_nodes.csv    average position and pass volume per player until the first substitution
   net_edges.csv    passer-receiver pairs with >= 3 completed passes
   actions.csv      the team's passes and defensive actions
-  players.csv      team players, season: minutes, goals, xG, xA, progressive and defensive actions per 90
-  scouting.csv     FBref Premier League 2020/21 tables merged per player
-  goalkeepers.csv  goalkeeper sample (Excel-Porteros.csv)
+  players.csv      team players, season: minutes, goals, non-penalty xG, xA, progressive and defensive actions per 90
 
 Definitions:
   PPDA         = opponent passes in their own 60% of the pitch / our defensive actions (tackles, interceptions, fouls) there.
-                 Lower = more intense pressing.
+                 Lower = more intense pressing. Both parts are saved, so a season value is the ratio of the sums.
   Field tilt   = share of final-third passes played by us (territorial dominance).
-  Progressive  = completed pass that moves the ball at least 25% closer to goal (corners excluded).
+  Progressive  = completed pass or carry that moves the ball forward and at least 25% closer to the centre of the
+                 opponent goal (corners excluded). Same rule for passes and carries.
+  Game state   = score from our side just before the event: leading, level or trailing.
+  Coordinates are StatsBomb's 120 x 80 yards.
   xA           = sum of the xG of shots created by the player's pass.
 
 Usage:  python compute.py [--team "Bayer Leverkusen"]
@@ -40,6 +44,9 @@ def write(name, rows):
 def r(v, n=2):
     return None if v is None else round(v, n)
 
+def STATE(d):
+    return 'Leading' if d > 0 else ('Level' if d == 0 else 'Trailing')
+
 def is_prog(x, y, ex, ey, pass_type):
     d0 = math.hypot(120 - x, 40 - y); d1 = math.hypot(120 - ex, 40 - ey)
     return int(d1 <= 0.75 * d0 and ex > x and pass_type != 'Corner')
@@ -55,12 +62,15 @@ def main():
     nm = lambda p: names.get(p, p)
     short = lambda p: nm(p).split()[-1] if p else p
 
-    matches, shots, nodes, edges, actions = [], [], [], [], []
+    matches, shots, nodes, edges, actions, gstate, late = [], [], [], [], [], [], []
     for m in q('SELECT * FROM matches WHERE ? IN (home_team, away_team) ORDER BY match_date', TEAM):
         mid = m['match_id']; home = m['home_team'] == TEAM
         opp = m['away_team'] if home else m['home_team']
         gf, ga = (m['home_score'], m['away_score']) if home else (m['away_score'], m['home_score'])
         ev = q('SELECT * FROM events WHERE match_id=? AND period<=4 ORDER BY idx', mid)
+        goals = sorted((e['period'], e['minute'] * 60 + e['second'], 1 if e['team'] == TEAM else -1) for e in ev
+                       if (e['type'] == 'Shot' and e['outcome'] == 'Goal') or e['type'] == 'Own Goal For')
+        diff = lambda period, secs: sum(g[2] for g in goals if (g[0], g[1]) < (period, secs))  # our goal difference before
         side = {}
         for t in (TEAM, opp):
             o = opp if t == TEAM else TEAM
@@ -72,24 +82,55 @@ def main():
             dfa = sum(1 for e in te if e['x'] is not None and e['x'] >= 48 and
                       (e['type'] in ('Interception', 'Foul Committed') or (e['type'] == 'Duel' and e['duel_type'] == 'Tackle')))
             ft, oft = sum(1 for e in ps if e['x'] >= 80), sum(1 for e in ops if e['x'] >= 80)
-            side[t] = dict(xg=r(sum(e['shot_xg'] or 0 for e in sh)), shots=len(sh),
+            side[t] = dict(xg=r(sum(e['shot_xg'] or 0 for e in sh)), shots=len(sh), ppda_passes=build, ppda_def=dfa,
+                           npxg=r(sum(e['shot_xg'] or 0 for e in sh if e['shot_type'] != 'Penalty')),
                            sot=sum(1 for e in sh if e['outcome'] in ('Goal', 'Saved', 'Saved To Post')),
                            passes=len(ps), pass_pct=r(100 * sum(1 for e in ps if e['outcome'] == 'Complete') / max(1, len(ps)), 1),
                            ppda=r(build / max(1, dfa), 1), field_tilt=r(100 * ft / max(1, ft + oft), 1),
                            prog=sum(1 for e in ps if e['outcome'] == 'Complete' and is_prog(e['x'], e['y'], e['end_x'], e['end_y'], e['pass_type'])))
             for e in sh:
                 shots.append(dict(match_id=mid, side='For' if t == TEAM else 'Against', team=t, player=nm(e['player']),
-                                  minute=e['minute'], x=e['x'], y=e['y'], xg=r(e['shot_xg'], 3), outcome=e['outcome'],
-                                  is_goal=int(e['outcome'] == 'Goal'), situation=e['shot_type']))
+                                  period=e['period'], minute=e['minute'], second=e['second'], x=e['x'], y=e['y'],
+                                  xg=r(e['shot_xg'], 3), outcome=e['outcome'], is_goal=int(e['outcome'] == 'Goal'),
+                                  situation=e['shot_type'], play_pattern=e['play_pattern'],
+                                  state=STATE(diff(e['period'], e['minute'] * 60 + e['second']))))
         s, o = side[TEAM], side[opp]
         res = 'W' if gf > ga else ('D' if gf == ga else 'L')
         matches.append(dict(match_id=mid, matchweek=m['matchweek'], date=m['match_date'], opponent=opp,
                             venue='Home' if home else 'Away', label=f"MD{m['matchweek']} {'vs' if home else '@'} {opp}",
                             score=f'{gf}-{ga}', gf=gf, ga=ga, result=res, points={'W': 3, 'D': 1, 'L': 0}[res],
-                            xg_for=s['xg'], xg_against=o['xg'], shots_for=s['shots'], shots_against=o['shots'],
+                            xg_for=s['xg'], xg_against=o['xg'], npxg_for=s['npxg'], npxg_against=o['npxg'],
+                            shots_for=s['shots'], shots_against=o['shots'],
                             sot_for=s['sot'], sot_against=o['sot'], passes_for=s['passes'], passes_against=o['passes'],
                             pass_pct_for=s['pass_pct'], pass_pct_against=o['pass_pct'], ppda_for=s['ppda'], ppda_against=o['ppda'],
+                            ppda_passes_for=s['ppda_passes'], ppda_def_for=s['ppda_def'],
+                            ppda_passes_against=o['ppda_passes'], ppda_def_against=o['ppda_def'],
                             field_tilt=s['field_tilt'], prog_for=s['prog'], prog_against=o['prog']))
+        # game state: minutes, non-penalty xG and shots while leading / level / trailing
+        acc = {k: Counter() for k in ('Leading', 'Level', 'Trailing')}
+        for period, start in ((1, 0), (2, 45 * 60)):
+            pe = [e['minute'] * 60 + e['second'] for e in ev if e['period'] == period]
+            if not pe:
+                continue
+            cuts = [start] + [g[1] for g in goals if g[0] == period] + [max(pe)]
+            for a0, a1 in zip(cuts, cuts[1:]):
+                acc[STATE(diff(period, a0 + 0.5))]['minutes'] += max(0, a1 - a0) / 60
+        for x in shots:
+            if x['match_id'] == mid and x['situation'] != 'Penalty':
+                k = 'for' if x['side'] == 'For' else 'against'
+                acc[x['state']]['npxg_' + k] += x['xg'] or 0
+                acc[x['state']]['shots_' + k] += 1
+                acc[x['state']]['goals_' + k] += x['is_goal']
+        for k, c in acc.items():
+            gstate.append(dict(match_id=mid, state=k, minutes=r(c['minutes'], 1), npxg_for=r(c['npxg_for']),
+                               npxg_against=r(c['npxg_against']), shots_for=c['shots_for'], shots_against=c['shots_against'],
+                               goals_for=c['goals_for'], goals_against=c['goals_against']))
+        # goals from the 85th minute (clock 85:00) on, and the points they changed
+        d85 = diff(2, 85 * 60)
+        pts = lambda d: 3 if d > 0 else (1 if d == 0 else 0)
+        late.append(dict(match_id=mid, late_for=sum(1 for g in goals if g[0] == 2 and g[1] >= 85 * 60 and g[2] > 0),
+                         late_against=sum(1 for g in goals if g[0] == 2 and g[1] >= 85 * 60 and g[2] < 0),
+                         diff_at_85=d85, points_at_85=pts(d85), points_final=pts(gf - ga)))
         # pass network until the first substitution
         te = [e for e in ev if e['team'] == TEAM]
         sub = next((e for e in te if e['type'] == 'Substitution'), None)
@@ -118,7 +159,7 @@ def main():
                 actions.append(dict(match_id=mid, player=nm(e['player']), kind=DEF_LABEL[e['type']], minute=e['minute'],
                                     x=r(e['x'], 1), y=r(e['y'], 1), ex='', ey='', ok='', prog=0))
     write('matches.csv', matches); write('shots.csv', shots); write('net_nodes.csv', nodes)
-    write('net_edges.csv', edges); write('actions.csv', actions)
+    write('net_edges.csv', edges); write('actions.csv', actions); write('gamestate.csv', gstate); write('late_goals.csv', late)
 
     # players, season
     mins = {row['player']: row['m'] for row in q('SELECT player, SUM(minutes) m FROM lineups WHERE team=? GROUP BY player', TEAM)}
@@ -129,6 +170,10 @@ def main():
         a = agg[e['player']]
         if e['type'] == 'Shot':
             a['shots'] += 1; a['xg'] += e['shot_xg'] or 0; a['goals'] += e['outcome'] == 'Goal'
+            if e['shot_type'] == 'Penalty':
+                a['pens'] += 1; a['pen_goals'] += e['outcome'] == 'Goal'
+            else:
+                a['npxg'] += e['shot_xg'] or 0
             if e['key_pass_id'] in passer:
                 agg[passer[e['key_pass_id']]]['xa'] += e['shot_xg'] or 0
                 agg[passer[e['key_pass_id']]]['key_passes'] += 1
@@ -136,7 +181,7 @@ def main():
             a['passes'] += 1; a['passes_ok'] += e['outcome'] == 'Complete'
             if e['outcome'] == 'Complete' and is_prog(e['x'], e['y'], e['end_x'], e['end_y'], e['pass_type']):
                 a['prog_passes'] += 1
-        elif e['type'] == 'Carry' and e['end_x'] is not None and e['end_x'] - e['x'] >= 10 and e['end_x'] >= 60:
+        elif e['type'] == 'Carry' and e['end_x'] is not None and is_prog(e['x'], e['y'], e['end_x'], e['end_y'], None):
             a['prog_carries'] += 1
         elif e['type'] in DEF_TYPES or (e['type'] == 'Duel' and e['duel_type'] == 'Tackle'):
             a['def_actions'] += 1
@@ -151,46 +196,16 @@ def main():
             continue
         p90 = 90 / mi
         players.append(dict(player=nm(p), position=pos.get(p), apps=apps.get(p, 0), minutes=round(mi),
-                            goals=a['goals'], xg=r(a['xg']), xa=r(a['xa']), shots=a['shots'], key_passes=a['key_passes'],
+                            goals=a['goals'], pen_goals=a['pen_goals'], pens=a['pens'], xg=r(a['xg']), npxg=r(a['npxg']),
+                            xa=r(a['xa']), shots=a['shots'], key_passes=a['key_passes'],
                             pass_pct=r(100 * a['passes_ok'] / max(1, a['passes']), 1), prog_passes=a['prog_passes'],
                             prog_carries=a['prog_carries'], def_actions=a['def_actions'], pressures=a['pressures'],
-                            xg_p90=r(a['xg'] * p90), xa_p90=r(a['xa'] * p90), shots_p90=r(a['shots'] * p90),
+                            npxg_p90=r(a['npxg'] * p90), xa_p90=r(a['xa'] * p90), shots_p90=r(a['shots'] * p90),
                             prog_passes_p90=r(a['prog_passes'] * p90), prog_carries_p90=r(a['prog_carries'] * p90),
                             def_actions_p90=r(a['def_actions'] * p90), pressures_p90=r(a['pressures'] * p90)))
     players.sort(key=lambda x: -x['minutes'])
     write('players.csv', players)
 
-    # FBref scouting: merge the three tables per player+squad
-    sc = {}
-    for row in q('SELECT * FROM fbref_shooting'):
-        sc[(row['Player'], row['Squad'])] = dict(player=row['Player'], pos=row['Pos'], squad=row['Squad'], age=str(row['Age']).split('-')[0],
-            nineties=row['90s'], goals=row['Gls'], shots_p90=row['Sh_per_90'], sot_p90=row['SoT_per_90'], sot_pct=row['SoT_pct'],
-            g_per_sh=row['G_per_Sh'], npxg=row['npxG'], npxg_per_sh=row['npxG_per_Sh'], np_g_minus_xg=row['np_G_minus_xG'], dist=row['Dist'])
-    for row in q('SELECT * FROM fbref_defense'):
-        d = sc.setdefault((row['Player'], row['Squad']), dict(player=row['Player'], pos=row['Pos'], squad=row['Squad'], nineties=row['90s']))
-        d.update(tackles=row['Tackles'], tkl_won=row['Tkls_Won'], tkl_vs_drib=row['Tkls_vs_Dribbles'], dribbled_past=row['Dribbled_Past'],
-                 succ_press=row['Successful_Pressures'], att3_press=row['Att_3rd_Press'], blocks=row['Blocks'],
-                 interceptions=row['Interceptions'], clearances=row['Clearances'])
-    for row in q('SELECT * FROM fbref_progression'):
-        d = sc.get((row['Player'], row['Squad']))
-        if d and row['90s']:
-            d['prog_p90'] = r(row['Prog'] / row['90s'])
-    cols = ['player', 'pos', 'squad', 'age', 'nineties', 'goals', 'shots_p90', 'sot_p90', 'sot_pct', 'g_per_sh', 'npxg', 'npxg_per_sh',
-            'np_g_minus_xg', 'dist', 'tackles', 'tkl_won', 'tkl_vs_drib', 'dribbled_past', 'succ_press', 'att3_press', 'blocks',
-            'interceptions', 'clearances', 'prog_p90']
-    scout = [{c: d.get(c) for c in cols} for d in sc.values()]
-    for d in scout:
-        if d['npxg'] is not None and d['nineties']:
-            d['npxg_p90'] = r(d['npxg'] / d['nineties'])
-        else:
-            d['npxg_p90'] = None
-    write('scouting.csv', scout)
-    gk = [dict(player=row['Jugador'], passes_p90=row['Pases_per_90'], long_p90=row['Pases_largos_per_90'],
-               fwd_p90=row['Pases_hacia_adelante_per_90'], prog_p90=row['Pases_progresivos_per_90'],
-               shots_against_p90=row['Remates_en_contra_per_90'], xga_p90=row['xG_en_contra_per_90'],
-               ga_p90=row['Goles_recibidos_per_90'], prevented_p90=row['Goles_evitados_per_90'], exits_p90=row['Salidas_per_90'])
-          for row in q('SELECT * FROM goalkeepers')]
-    write('goalkeepers.csv', gk)
 
 if __name__ == '__main__':
     main()

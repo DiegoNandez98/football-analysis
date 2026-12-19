@@ -1,7 +1,6 @@
-"""Football Analysis: Leverkusen 2023/24 team analysis and Premier League scouting.
+"""Football Analysis: Bayer Leverkusen 2023/24 from event data and 360 freeze frames (StatsBomb Open Data).
 
-Team analysis of Bayer Leverkusen 2023/24 (StatsBomb Open Data) and player scouting
-(FBref, Premier League 2020/21). Data in ./data is produced by the scripts in ./pipeline.
+Data in ./data is produced by the scripts in ./pipeline.
 Run:  streamlit run app.py
 """
 import math
@@ -12,7 +11,7 @@ import streamlit as st
 
 import charts as C
 
-st.set_page_config(page_title='Football Analysis · Leverkusen 23/24 & Premier League scouting', page_icon='⚽', layout='wide', initial_sidebar_state='auto')
+st.set_page_config(page_title='Football Analysis · Bayer Leverkusen 2023/24', page_icon='⚽', layout='wide', initial_sidebar_state='auto')
 DATA = Path(__file__).parent / 'data'
 CFG = {'displayModeBar': False}
 
@@ -23,10 +22,15 @@ h1 {font-weight: 500; letter-spacing: -0.01em;}
 .sub {color: #6b7178; font-size: 0.88rem; margin-top: -0.6rem; margin-bottom: 0.4rem;}
 .lead {color: #5f6368; font-size: 1.05rem;}
 [data-testid="stMetricValue"] {font-size: 1.7rem;}
+.find-n {font-size: 2.1rem !important; font-weight: 600; color: #2a78d6; line-height: 1.1 !important; margin: 0.1rem 0 0.4rem 0 !important;}
+.find-t {font-weight: 600; margin-bottom: 0.25rem;}
+.find-s {color: #5f6368; font-size: 0.9rem !important; margin: 0 !important;}
+.about {max-width: 680px; font-size: 1.05rem; line-height: 1.6;}
 @media (max-width: 640px) {
   h1 {font-size: 1.7rem !important; line-height: 1.2 !important;}
   .block-container {padding-left: 0.8rem; padding-right: 0.8rem; padding-top: 1rem;}
   [data-testid="stMetricValue"] {font-size: 1.4rem;}
+  .find-n {font-size: 1.7rem !important;}
 }
 </style>
 """, unsafe_allow_html=True)
@@ -69,6 +73,15 @@ def show(fig):
     st.plotly_chart(fig, width='stretch', config=CFG)
 
 
+def ratio(num, den):
+    return num.sum() / max(1, den.sum())
+
+
+def finding(number, title, text):
+    with st.container(border=True, height='stretch'):
+        st.markdown(f'<p class="find-n">{number}</p><p class="find-t">{title}</p><p class="find-s">{text}</p>', unsafe_allow_html=True)
+
+
 def box():
     """Bordered card; cards side by side in a row get the same height."""
     return st.container(border=True, height='stretch')
@@ -77,37 +90,72 @@ def box():
 # ------------------------------------------------------------------ sidebar menu
 with st.sidebar:
     st.markdown('### Football Analysis')
-    st.caption('Event data, metrics and scouting, built in Python.')
-    area = st.radio('Page', ['Team analysis · Leverkusen', 'Player scouting · Premier League'], label_visibility='collapsed')
+    st.caption('Event data, 360 frames and metrics, built in Python.')
+    area = st.radio('Page', ['Bayer Leverkusen 2023/24', 'About'], label_visibility='collapsed')
     st.divider()
-    st.caption('Data: StatsBomb Open Data (Bundesliga 2023/24), FBref (Premier League 2020/21).')
+    st.caption('Data: StatsBomb Open Data, 1. Bundesliga 2023/24, events and 360 freeze frames.')
     st.caption('[Code on GitHub](https://github.com/DiegoNandez98/football-analysis)')
 
 # ================================================================== TEAM
-if area.startswith('Team'):
+if area.startswith('Bayer'):
     rec = f"{(M.result == 'W').sum()}W {(M.result == 'D').sum()}D {(M.result == 'L').sum()}L"
     st.title('Bayer Leverkusen · Bundesliga 2023/24')
     st.markdown(f'<p class="lead">Unbeaten champions: <b>{rec}</b>, <b>{M.points.sum()}</b> points, '
                 f'<b>{r1(M.xg_for.sum())}</b> xG created against <b>{r1(M.xg_against.sum())}</b> conceded across 34 league matches.</p>',
                 unsafe_allow_html=True)
-    t_season, t_match, t_players = st.tabs(['Season', 'Match by match', 'Players'])
+    t_season, t_match, t_players, t_lines = st.tabs(['Season', 'Match by match', 'Players', 'Breaking lines (360)'])
+    GS = D['gamestate'].groupby('state', as_index=False)[['minutes', 'npxg_for', 'npxg_against']].sum()
+    LG = D['late_goals']
+    ppda_season = ratio(M.ppda_passes_for, M.ppda_def_for)
 
     # -------------------------------------------------------------- season
     with t_season:
+        st.markdown('#### The season in three findings')
+        gs = GS.set_index('state')
+        changed = LG[LG.points_final != LG.points_at_85]
+        late_pts = int((LG.points_final - LG.points_at_85).sum())
+        trail = gs.loc['Trailing', 'minutes']
+        lead90 = 90 * gs.loc['Leading', 'npxg_for'] / gs.loc['Leading', 'minutes']
+        level90 = 90 * gs.loc['Level', 'npxg_for'] / gs.loc['Level', 'minutes']
+        f = st.columns(3)
+        with f[0]:
+            finding(f'+{late_pts} points', 'Won from the 85th minute on',
+                    f'{LG.late_for.sum()} goals scored and {LG.late_against.sum()} conceded from 85:00 on. '
+                    f'They changed the result of {len(changed)} matches.')
+        with f[1]:
+            finding(f'{trail:.0f} minutes', 'Spent behind all season',
+                    f'{100 * trail / gs.minutes.sum():.0f}% of the playing time. Leverkusen led for '
+                    f'{100 * gs.loc["Leading", "minutes"] / gs.minutes.sum():.0f}% and were level for '
+                    f'{100 * gs.loc["Level", "minutes"] / gs.minutes.sum():.0f}%.')
+        with f[2]:
+            finding(f'{lead90:.2f} npxG/90', 'Chance creation while leading',
+                    f'Non-penalty xG per 90 minutes while ahead, against {level90:.2f} while level. '
+                    'The chances created did not drop after taking the lead.')
+
         k = st.columns(5)
         k[0].metric('Points', f'{M.points.sum()}', help='34 matchdays')
         k[1].metric('Goals for / against', f'{M.gf.sum()} / {M.ga.sum()}')
-        k[2].metric('xG for / against', f'{r1(M.xg_for.sum())} / {r1(M.xg_against.sum())}', help='Expected goals, StatsBomb model')
-        k[3].metric('Pressing (PPDA)', f'{r1(M.ppda_for.mean())}', help='Season average. Lower = more intense pressing')
-        k[4].metric('Field tilt', f'{r1(M.field_tilt.mean())}%', help='Share of final-third passes')
+        k[2].metric('xG for / against', f'{r1(M.xg_for.sum())} / {r1(M.xg_against.sum())}',
+                    help=f'Expected goals, StatsBomb model, penalties included. Without penalties: '
+                         f'{r1(M.npxg_for.sum())} / {r1(M.npxg_against.sum())}')
+        k[3].metric('Pressing (PPDA)', f'{r1(ppda_season)}',
+                    help='Season value: all opponent passes in their own 60% divided by all Leverkusen defensive actions there. '
+                         'Lower = more intense pressing. Event definitions differ between data providers, so compare it only '
+                         'with values computed the same way.')
+        k[4].metric('Field tilt', f'{r1(M.field_tilt.mean())}%', help='Average per match of the Leverkusen share of final-third passes')
+
+        with box():
+            card('Game state: chances while leading, level and trailing',
+                 'Non-penalty xG per 90 minutes created and conceded in each score situation. Below each label: minutes and share of the season.')
+            show(C.gamestate(GS))
 
         with box():
             card('Chances created vs conceded, every matchday', 'Bars above zero: Leverkusen xG. Below: opponent xG. Dots: actual goals.')
             show(C.xg_trend(M))
         c1, c2 = st.columns(2)
         with c1, box():
-            card('Pressing intensity (PPDA)', 'Opponent passes allowed per defensive action. Dashed line: season average.')
-            show(C.line_trend(M, 'ppda_for', 'PPDA', M.ppda_for.mean(), f'avg {r1(M.ppda_for.mean())}'))
+            card('Pressing intensity (PPDA)', 'Opponent passes allowed per defensive action. Lower = more pressing. Dashed line: season value.')
+            show(C.line_trend(M, 'ppda_for', 'PPDA', ppda_season, f'season {r1(ppda_season)}'))
         with c2, box():
             card('Territorial control (field tilt)', "Above 50%, the match was played mostly in the opponent's half.")
             show(C.line_trend(M, 'field_tilt', 'Field tilt', 50, '50%', [0, 100], '%'))
@@ -131,39 +179,50 @@ if area.startswith('Team'):
         mo = D['momentum'][D['momentum'].match_id == mid]
         acts = D['actions'][D['actions'].match_id == mid]
 
+        p1_len = (mo[mo.period == 1].minute.max() + 1) if (mo.period == 1).any() else 45
+
         with box():
             card('Match overview')
             st.markdown(f"<h3 style='text-align:center;margin:0'>Leverkusen {r.gf} – {r.ga} {r.opponent}</h3>"
                         f"<p class='sub' style='text-align:center;margin-top:4px'>Matchday {r.matchweek} · {r.date} · {r.venue} · "
                         f"Leverkusen field tilt {r.field_tilt:.1f}%</p>", unsafe_allow_html=True)
             show(C.compare(r))
+            st.caption('For pressing, the longer bar is the team that pressed more (lower PPDA).')
+
+        st.subheader('Chances')
         c1, c2 = st.columns(2)
         with c1, box():
-            card('xG flow', 'Cumulative xG through the match. Each step is a shot; filled circles are goals.')
-            show(C.xg_flow(sh, r.opponent))
+            card('xG flow', 'Cumulative xG through the match. Each step is a shot; filled circles are goals. Stoppage time included.')
+            show(C.xg_flow(sh, r.opponent, p1_len))
         with c2, box():
-            card('Who deserved to score, 15 minutes at a time', 'xG produced by each team in every 15-minute block.')
+            card('xG by 15-minute block', "xG produced by each team in every block. Stoppage time stays in its half (30-45+' and 75-90+').")
             show(C.xg_by_block(sh, r.opponent))
-        with box():
-            card('Match momentum: who was on top, minute by minute',
-                 'Danger created by moving the ball into more threatening zones (expected threat, xT), smoothed minute by minute. '
-                 'Blue bars: Leverkusen on top. Orange: opponent on top. Dots mark goals; dotted line is half time.')
-            show(C.momentum(mo, r.opponent))
         c1, c2 = st.columns(2)
         with c1, box():
-            card('Initiative every 15 minutes', 'Share of the total threat (xT) created by each team in each block. Above 50% Leverkusen had more initiative.')
+            card('Shot map', 'Leverkusen attack right, the opponent left. Size = xG, filled = goal.')
+            show(C.shot_map(sh))
+        with c2, box():
+            card('Initiative every 15 minutes', 'Share of the total threat (xT) created by each team in each block. Above 50%: Leverkusen created more.')
             fig, rows = C.initiative(mo)
             show(fig)
             ok = [x for x in rows if x[3] is not None]
             if ok:
                 best, worst = max(ok, key=lambda x: x[3]), min(ok, key=lambda x: x[3])
-                st.caption(f'Most initiative: {best[0]} ({best[3]:.0f}%). Least: {worst[0]} ({worst[3]:.0f}%).')
-        with c2, box():
-            card('What is xT (expected threat)?',
-                 'xT measures how dangerous it is to have the ball in a given zone: the chance that a possession there ends in a goal. '
-                 'A pass or carry from a pale zone to a dark one "adds" xT, even if no shot follows. Summing what each team adds '
-                 'minute by minute gives the momentum above. Hover a zone for its value.')
-            show(C.xt_grid(D['xt_grid']))
+                st.caption(f'Highest Leverkusen share: {best[0]} ({best[3]:.0f}%). Lowest: {worst[0]} ({worst[3]:.0f}%).')
+
+        st.subheader('Flow of the match')
+        with box():
+            card('Match momentum, minute by minute',
+                 'Threat created by moving the ball into more dangerous zones (expected threat, xT), smoothed minute by minute. '
+                 'Blue bars: Leverkusen created more threat. Orange: the opponent did. Dots mark goals; dotted line is half time.')
+            show(C.momentum(mo, r.opponent))
+            with st.expander('What is xT (expected threat)?'):
+                st.markdown('xT is the value of having the ball in a zone: the chance that a possession there ends in a goal, '
+                            'estimated on 149 matches (these 34 plus Euro 2024 and the 2022 World Cup). A completed pass or carry from a '
+                            'pale zone to a dark one "adds" xT, even if no shot follows. Hover a zone for its value.')
+                show(C.xt_grid(D['xt_grid']))
+
+        st.subheader('Territory and structure')
         with box():
             card('Where Leverkusen win and lose the ball',
                  'Share of balls won (recoveries, interceptions, tackles) or lost (failed passes and dribbles, dispossessions, '
@@ -183,13 +242,9 @@ if area.startswith('Team'):
                 st.caption(f'{len(to)} balls {kind.lower()} · most in the {third.idxmax()} ({100 * third.max():.0f}%)')
         c1, c2 = st.columns(2)
         with c1, box():
-            card('Shot map', 'Leverkusen attack right, the opponent left. Size = xG, filled = goal.')
-            show(C.shot_map(sh))
-        with c2, box():
             card('Pass network', 'Average positions and links with 3+ completed passes, until the first substitution.')
             show(C.pass_network(D['net_nodes'][D['net_nodes'].match_id == mid], D['net_edges'][D['net_edges'].match_id == mid]))
-        c1, c2 = st.columns(2)
-        with c1, box():
+        with c2, box():
             card('Where passes start and land', 'Share of Leverkusen completed passes per zone.')
             zm = st.segmented_control('Zones', ['Start', 'End', 'Progressive only'], default='Start', key='zones') or 'Start'
             ps = acts[(acts.kind == 'Pass') & (acts.ok == 1)]
@@ -197,19 +252,19 @@ if area.startswith('Team'):
                 ps = ps[ps.prog == 1]
             show(C.zone_grid(ps, 'ex' if zm == 'End' else 'x', 'ey' if zm == 'End' else 'y', C.BLUE))
             st.caption(f'{len(ps)} passes · attacking →')
-        with c2, box():
+        c1, c2 = st.columns(2)
+        with c1, box():
             da = acts[~acts.kind.isin(['Pass', 'Pressure'])]
             h = da.x.mean() * 105 / 120 if len(da) else float('nan')
-            card('Defensive block', f'Tackles, interceptions, recoveries, blocks, clearances and fouls. Dashed line: average height, {h:.1f} m from own goal.')
+            card('Defensive block', f'Tackles, interceptions, recoveries, blocks, clearances and fouls. Dashed line: average height, '
+                                    f'about {h:.0f} m from own goal (on a 105 m pitch).')
             show(C.defence(da))
-        with box():
+        with c2, box():
             card('Player action area', "Heat map of a player's passes, defensive actions and pressures, with the area that contains them.")
             order = acts.player.value_counts().index.tolist()
             pl = st.selectbox('Player', order)
             pa = acts[acts.player == pl]
-            _, mid_col, _ = st.columns([1, 4, 1])
-            with mid_col:
-                show(C.player_area(pa))
+            show(C.player_area(pa))
             np_ = (pa.kind == 'Pass').sum()
             st.caption(f'{np_} passes · {len(pa) - np_} defensive actions/pressures · attacking →')
 
@@ -217,80 +272,121 @@ if area.startswith('Team'):
     with t_players:
         P = D['players']
         with box():
-            card('Who creates and who finishes', 'xG and xA per 90 minutes, outfield players with 900+ minutes. Circle size = minutes played.')
+            card('Who creates and who finishes', 'Non-penalty xG and xA per 90 minutes, outfield players with 900+ minutes. '
+                 'Circle size = minutes played. Penalties are left out because the taker is a choice, not a skill measure.')
             show(C.xgxa(P[(P.minutes >= 900) & (P.position != 'Goalkeeper')]))
         with box():
-            card('Squad season numbers')
-            st.dataframe(P[['player', 'position', 'apps', 'minutes', 'goals', 'xg', 'xa', 'xg_p90', 'xa_p90', 'prog_passes_p90',
+            card('Squad season numbers', 'Per-90 values are less reliable for players with few minutes.')
+            st.dataframe(P[['player', 'position', 'apps', 'minutes', 'goals', 'pen_goals', 'npxg', 'xa', 'npxg_p90', 'xa_p90', 'prog_passes_p90',
                             'prog_carries_p90', 'def_actions_p90', 'pressures_p90', 'pass_pct']].rename(columns={
-                'player': 'Player', 'position': 'Main position', 'apps': 'Apps', 'minutes': 'Minutes', 'goals': 'Goals', 'xg': 'xG',
-                'xa': 'xA', 'xg_p90': 'xG/90', 'xa_p90': 'xA/90', 'prog_passes_p90': 'Prog. passes/90', 'prog_carries_p90': 'Prog. carries/90',
+                'player': 'Player', 'position': 'Main position', 'apps': 'Apps', 'minutes': 'Minutes', 'goals': 'Goals',
+                'pen_goals': 'of which penalties', 'npxg': 'npxG', 'xa': 'xA', 'npxg_p90': 'npxG/90', 'xa_p90': 'xA/90',
+                'prog_passes_p90': 'Prog. passes/90', 'prog_carries_p90': 'Prog. carries/90',
                 'def_actions_p90': 'Def. actions/90', 'pressures_p90': 'Pressures/90', 'pass_pct': 'Pass %'}),
                 hide_index=True, width='stretch')
 
-# ================================================================== SCOUTING
+    # -------------------------------------------------------------- breaking lines (360)
+    with t_lines:
+        LP, LT, LF = D['lines_players'], D['lines_teams'], D['lines_frames']
+        cov = 100 * LP.passes_reliable.sum() / max(1, LP.passes_framed.sum())
+        st.markdown('<p class="lead">How many opponents does a pass take out of the game? For every completed open-play pass, '
+                    'StatsBomb 360 data shows where the players in the camera view stood when the ball was played. '
+                    'An opponent counts as <b>bypassed</b> if they stood between the ball and the goal when the pass was played and behind '
+                    'the ball where it was received.</p>', unsafe_allow_html=True)
+        with st.expander('How reliable is this? Limits of the metric'):
+            st.markdown(f"""
+- **Camera view.** 360 frames contain only the players the broadcast camera sees. A pass counts only if the camera saw at
+  least 80% of the pitch strip it crosses: {cov:.0f}% of Leverkusen's framed passes qualify. Per-90 values are scaled to
+  the minutes covered by those passes.
+- **One instant.** The frame is the moment the pass is played; opponents move while the ball travels.
+- **Width.** A long diagonal can bypass an opponent far from the ball. Commercial "packing" models share this limit.
+- **Coverage.** Frames could be matched to events in {len(LT)} of the 34 matches.
+- **Sanity check.** Across outfield players with 900+ minutes, opponents bypassed per 90 correlates with progressive passes
+  per 90 (r = {LP.merge(D['players'], on='player').query('minutes_x >= 900 and position != "Goalkeeper"')[['bypassed_p90', 'prog_passes_p90']].corr().iloc[0, 1]:.2f}): related, but not the same thing.
+""")
+        gk = set(D['players'].query('position == "Goalkeeper"').player)
+        el = LP[(LP.minutes >= 900) & ~LP.player.isin(gk)].copy()
+        el['up_bypassed_per_pass'] = el.up_bypassed_per_pass.fillna(0)
+        c1, c2 = st.columns(2)
+        with c1, box():
+            card('Who breaks lines', 'Outfield players with 900+ minutes. Pick the measure.')
+            mode = st.segmented_control('Measure', ['Per 90', 'Per pass', 'Under pressure'], default='Per 90', key='lines_mode') or 'Per 90'
+            field, fmt = {'Per 90': ('bypassed_p90', '{:.0f}'), 'Per pass': ('bypassed_per_pass', '{:.2f}'),
+                          'Under pressure': ('up_bypassed_per_pass', '{:.2f}')}[mode]
+            names = el.sort_values('bypassed_p90', ascending=False).player.tolist()
+            sel = st.session_state.get('lines_player', names[0])
+            show(C.lines_rank(el, field, fmt, sel))
+            st.caption({'Per 90': 'Opponents bypassed per 90 minutes. Volume: centre-backs and the deep midfielder play the most passes.',
+                        'Per pass': 'Opponents bypassed per completed pass: how ambitious each pass is, whatever the volume.',
+                        'Under pressure': 'Opponents bypassed per completed pass played under pressure. Small samples for some players.'}[mode])
+        with c2, box():
+            card('See the pass', 'The passes that bypassed the most opponents. Grey: camera view. Filled orange: opponents bypassed.')
+            x1, x2 = st.columns([3, 2])
+            pick = x1.selectbox('Player', names, key='lines_player')
+            fr = LF[LF.player == pick]
+            ranks = sorted(fr['rank'].unique())
+            mm = M.set_index('match_id')
+
+            def lab(k):
+                row = fr[fr['rank'] == k].iloc[0]
+                return f"#{k} · MD{mm.loc[row.match_id, 'matchweek']} {C.clock(row.period, row.minute)}"
+            k = x2.selectbox('Pass', ranks, format_func=lab, key='lines_rank')
+            one = fr[fr['rank'] == k]
+            p = one.iloc[0]
+            show(C.lines_frame(one, p))
+            st.caption(f"{pick} · MD{mm.loc[p.match_id, 'matchweek']} vs {mm.loc[p.match_id, 'opponent']} · {C.clock(p.period, p.minute)} · "
+                       f"{int(p.n_bypassed)} opponents bypassed{' · under pressure' if p.under_pressure else ''} · attacking →")
+        with box():
+            per_f, per_a = ratio(LT.bypassed_for, LT.passes_for), ratio(LT.bypassed_against, LT.passes_against)
+            card('Leverkusen vs opponents, match by match',
+                 f'Opponents bypassed by completed passes with a reliable view. Per match: Leverkusen {LT.bypassed_for.mean():.0f}, '
+                 f'opponents {LT.bypassed_against.mean():.0f}. Per pass: {per_f:.2f} vs {per_a:.2f}. '
+                 'The gap comes from how many passes Leverkusen completed, not from more ambitious single passes. '
+                 'Gaps: matches whose frames could not be matched to the events.')
+            show(C.lines_teams(LT, M))
+
+# ================================================================== ABOUT
 else:
-    S = D['scouting']
-    st.title('Player scouting · Premier League 2020/21')
-    st.markdown('<p class="lead">Each player is measured per 90 minutes against peers in the same position and league, above a '
-                'minimum playing time. FBref data, independent of the Leverkusen analysis.</p>', unsafe_allow_html=True)
-    c1, c2 = st.columns(2)
-    with c1, box():
-        card('Defender profile', 'Percentile against defenders with 10+ full matches. "Dribbled past" is inverted: higher = beaten less often.')
-        dfs = S[S.pos.fillna('').str.startswith('DF') & (S.nineties >= 10) & S.tackles.notna()].sort_values('player')
-        names = (dfs.player + ' (' + dfs.squad + ')').tolist()
-        default = next((i for i, n in enumerate(names) if n.startswith('Trent Alexander-Arnold')), 0)
-        pick = st.selectbox('Defender', names, index=default)
-        row = dfs.iloc[names.index(pick)]
-        PIZZA = [('tackles', 'Tackles', False), ('tkl_won', 'Tackles won', False), ('tkl_vs_drib', 'Dribblers tackled', False),
-                 ('dribbled_past', 'Dribbled past', True), ('succ_press', 'Successful pressures', False),
-                 ('att3_press', 'Final-third pressures', False), ('blocks', 'Blocks', False), ('interceptions', 'Interceptions', False),
-                 ('clearances', 'Clearances', False)]
-        fig, _ = C.pizza(row, dfs, PIZZA)
-        show(fig)
-        st.caption(f'{row.player} · {row.squad} · {row.nineties:.1f} full matches')
-    with c2, box():
-        card('Striker head-to-head', 'Each axis runs from the lowest to the highest value among forwards with 6.5+ full matches. '
-             'Shot distance inverted: further out = shoots closer to goal.')
-        fws = S[S.pos.fillna('').str.startswith('FW') & (S.nineties >= 6.5) & S.shots_p90.notna()].sort_values('player')
-        fn = (fws.player + ' (' + fws.squad + ')').tolist()
-        ia = next((i for i, n in enumerate(fn) if n.startswith('Tammy Abraham')), 0)
-        ib = next((i for i, n in enumerate(fn) if n.startswith('Timo Werner')), 1)
-        x1, x2 = st.columns(2)
-        pa_ = x1.selectbox('Striker A', fn, index=ia)
-        pb_ = x2.selectbox('Striker B', fn, index=ib)
-        RADAR = [('npxg_p90', 'npxG/90', False), ('shots_p90', 'Shots/90', False), ('sot_p90', 'On target/90', False),
-                 ('sot_pct', 'On target %', False), ('g_per_sh', 'Goals/shot', False), ('npxg_per_sh', 'npxG/shot', False),
-                 ('np_g_minus_xg', 'Goals − xG (np)', False), ('dist', 'Shot distance', True)]
-        show(C.radar([fws.iloc[fn.index(pa_)], fws.iloc[fn.index(pb_)]], fws, RADAR, [pa_, pb_]))
-    with box():
-        card('Ball progression across the league', 'Progressive passes per 90. Each dot is an outfield player with 6.5+ full matches; the selected one is highlighted.')
-        of = S[(S.pos != 'GK') & (S.nineties >= 6.5) & S.prog_p90.notna()]
-        on = sorted(of.player.unique())
-        bee = st.selectbox('Player', on, index=on.index('Thiago Alcántara') if 'Thiago Alcántara' in on else 0)
-        show(C.beeswarm(of, 'prog_p90', bee, 'Progressive passes per 90 →'))
-    with box():
-        card('Goalkeepers: direct or build-up?', 'Total passes vs long passes per 90. Top left: more direct. Bottom right: build from the back. '
-             'Dashed lines: averages. Separate goalkeeper sample, not limited to the Premier League (the source file does not state league or season).')
-        G = D['goalkeepers'].dropna(subset=['passes_p90', 'long_p90'])
-        show(C.gk_scatter(G))
+    st.title('About')
+    st.markdown("""
+<div class="about">
+<p>I have loved football since I was a child, and I have always been drawn to data and to forecasting.</p>
+<p>I hold a Master's degree in Mathematics and have worked in finance, as a data analyst and as a data engineer.
+This project brings the two together: a complete pipeline from raw event data to the questions a coaching staff asks,
+built in Python and SQL and published as an app.</p>
+<p><b>What this project shows</b></p>
+<ul>
+<li>Data engineering: download, SQLite database, reproducible scripts using only the Python standard library.</li>
+<li>Modelling: an expected threat (xT) model trained on 149 matches, and an open "opponents bypassed" metric from 360 freeze frames.</li>
+<li>Analysis: game state, late goals, pressing, territory and player profiles, with their limits stated.</li>
+</ul>
+</div>
+""", unsafe_allow_html=True)
+    st.markdown('[Code on GitHub](https://github.com/DiegoNandez98/football-analysis)')
 
 # ------------------------------------------------------------------ method
 with st.expander('Method, definitions and sources'):
     st.markdown("""
-**Team analysis · Bayer Leverkusen 2023/24** — [StatsBomb Open Data](https://github.com/statsbomb/open-data), 1. Bundesliga 2023/24 (competition 9, season 281).
+**Data** — [StatsBomb Open Data](https://github.com/statsbomb/open-data), 1. Bundesliga 2023/24 (competition 9, season 281):
+events, line-ups and 360 freeze frames of all 34 Bayer Leverkusen matches. Coordinates are StatsBomb's 120 × 80 yards.
 
-- **Pipeline** (`pipeline/`): `ingest.py` downloads the events, `build_db.py` loads them into SQLite, `compute.py`, `momentum.py` and `possession.py` compute the metrics in `data/`.
-- **xG**: probability that a shot becomes a goal (StatsBomb model). **xA**: xG of the shots created by a player's passes.
-- **PPDA**: opponent passes in their own 60% of the pitch divided by our defensive actions (tackles, interceptions, fouls) in that area.
-- **Field tilt**: share of final-third passes played by us.
-- **Progressive pass**: completed pass that moves the ball at least 25% closer to goal (corners excluded).
-- **Expected threat (xT)**: value of having the ball in each of 12×8 zones, estimated from all events of the 34 matches with Karun Singh's public method. **Momentum**: xT gained by completed open-play passes and carries, per minute, Leverkusen minus opponent, smoothed with a 0.75 decay per minute and reset at half time.
-- **Balls won**: successful recoveries, interceptions won, tackles won. **Balls lost**: passes that do not reach a team-mate, failed dribbles, dispossessions, miscontrols.
+- **Pipeline** (`pipeline/`): `ingest.py` downloads the data, `build_db.py` loads it into SQLite, `compute.py`, `momentum.py`,
+  `possession.py` and `lines.py` compute the tables in `data/`. Check: the computed season (90 points, 89 goals scored, 24 conceded) matches the real one.
+- **xG**: probability that a shot becomes a goal (StatsBomb model). **npxG**: xG without penalties. **xA**: xG of the shots created by a player's passes.
+- **Game state**: the score from Leverkusen's side just before each moment: leading, level or trailing.
+- **PPDA**: opponent passes in their own 60% of the pitch divided by Leverkusen defensive actions (tackles, interceptions, fouls)
+  in that area. The season value is the ratio of the season totals, not the average of the 34 match values.
+- **Field tilt**: share of final-third passes played by Leverkusen.
+- **Progressive pass or carry**: completed pass or carry that moves the ball forward and at least 25% closer to the centre of
+  the opponent goal (corners excluded). Same rule for passes and carries.
+- **Expected threat (xT)**: value of having the ball in each of 12×8 zones, Karun Singh's public method, trained on 149 matches
+  (these 34, Euro 2024, World Cup 2022) so that it does not describe one team's style only. **Momentum**: xT added by completed
+  open-play passes and carries, per minute, Leverkusen minus opponent, smoothed with a 0.75 decay per minute (a display choice)
+  and reset at half time.
+- **Opponents bypassed (360)**: see the limits in the Breaking lines tab.
+- **Balls won**: successful recoveries, interceptions won, tackles won. **Balls lost**: passes that do not reach a team-mate,
+  failed dribbles, dispossessions, miscontrols.
 - **Pass network**: only until the first substitution, so that eleven players are stable.
 
-**Player scouting · Premier League 2020/21** — FBref CSV exports (shooting, defending, progression). The goalkeeper chart uses a separate multi-club sample (Excel-Porteros.csv) whose league and season are not stated.
-
-- **Percentile**: share of positional peers with a lower value (ties count half).
-- Minimum playing time: 10 full matches for defenders, 6.5 for forwards and the beeswarm.
+PPDA, field tilt, progressive actions, xT and opponents bypassed follow public definitions, not any provider's proprietary ones.
 """)
