@@ -496,3 +496,70 @@ def lines_teams(t, m):
     fig.update_yaxes(tickvals=ticks, ticktext=[str(abs(v)) for v in ticks])
     fig.update_xaxes(tickmode='array', tickvals=d.matchweek[::3], ticktext=[f'MD{w}' for w in d.matchweek[::3]], tickangle=0)
     return _layout(fig, 300, showlegend=True, legend=dict(orientation='h', y=-0.15))
+
+
+# ---------------------------------------------------------------- pressing
+def rank(df, field, fmt, hover, selected=None):
+    """Horizontal player ranking on one metric. hover(row) -> text."""
+    d = df.sort_values(field)
+    fig = go.Figure()
+    fig.add_bar(y=[p.split(' ')[-1] for p in d.player], x=d[field], orientation='h',
+                marker_color=[ORANGE if p == selected else BLUE for p in d.player],
+                text=[fmt.format(v) for v in d[field]], textposition='outside', cliponaxis=False,
+                hovertext=[hover(r) for r in d.itertuples()], hoverinfo='text')
+    fig.update_xaxes(visible=False, range=[0, d[field].max() * 1.18])
+    fig.update_yaxes(showgrid=False, ticks='')
+    return _layout(fig, 26 * len(d) + 40, margin=dict(l=10, r=30, t=10, b=10))
+
+
+def regain_curve(losses, opponent_label='Opponents'):
+    """Share of in-play ball losses won back within t seconds, t = 0..30."""
+    fig = go.Figure()
+    ts = np.arange(0, 31)
+    for side, color, name in [('For', BLUE, 'Leverkusen'), ('Against', ORANGE, opponent_label)]:
+        r = pd.to_numeric(losses[losses.side == side].regain_s, errors='coerce')
+        n = len(r) or 1
+        ys = [100 * (r <= t).sum() / n for t in ts]
+        fig.add_scatter(x=ts, y=ys, mode='lines', line=dict(color=color, width=2.5), name=name,
+                        hovertext=[f'{name}: {y:.0f}% won back within {t} s' for t, y in zip(ts, ys)], hoverinfo='text')
+    fig.add_vline(x=5, line=dict(color=GREY, dash='dot', width=1), annotation_text='5 s', annotation_position='bottom right',
+                  annotation_font=dict(size=11, color=GREY))
+    _axes(fig, 'Seconds after losing the ball', '% of losses won back')
+    fig.update_yaxes(range=[0, 100], ticksuffix='%')
+    return _layout(fig, 300, showlegend=True, legend=dict(orientation='h', y=-0.25))
+
+
+def regain_by_third(losses, opponent_label='Opponents'):
+    """% of losses won back within 5 s, by the third of the pitch where the ball was lost."""
+    thirds = [('Own third', 0, 40), ('Middle third', 40, 80), ('Final third', 80, 121)]
+    fig = go.Figure()
+    for side, color, name in [('For', BLUE, 'Leverkusen'), ('Against', ORANGE, opponent_label)]:
+        d = losses[losses.side == side]
+        r = pd.to_numeric(d.regain_s, errors='coerce')
+        vals, n = [], []
+        for _, lo, hi in thirds:
+            m = (d.x >= lo) & (d.x < hi)
+            n.append(int(m.sum())); vals.append(100 * (r[m] <= 5).sum() / max(1, m.sum()))
+        fig.add_bar(x=[t[0] for t in thirds], y=vals, marker_color=color, name=name, text=[f'{v:.0f}%' for v in vals],
+                    textposition='outside', cliponaxis=False,
+                    hovertext=[f'{name}, {t[0].lower()}: {v:.0f}% of {k} losses won back within 5 s' for t, v, k in zip(thirds, vals, n)],
+                    hoverinfo='text')
+    fig.update_layout(barmode='group', bargap=0.3)
+    _axes(fig, 'Where the ball was lost', None)
+    fig.update_yaxes(visible=False, range=[0, 45])
+    return _layout(fig, 300, showlegend=True, legend=dict(orientation='h', y=-0.25))
+
+
+def wins_map(wins):
+    """Ball wins in the opponent half with what followed: orange = the team shot within 15 seconds."""
+    fig = pitch()
+    wins = wins[wins.x >= 60]
+    fig.add_shape(type='rect', x0=60, x1=120, y0=0, y1=80, fillcolor=BLUE, opacity=0.05, line_width=0, layer='below')
+    for shot, name, mk in [(False, 'No shot within 15 s', dict(size=7, color='white', line=dict(color=BLUE, width=1.2), opacity=0.7)),
+                           (True, 'Shot within 15 s', dict(size=11, color=ORANGE, line=dict(color='white', width=1.5)))]:
+        d = wins[(wins.shots_15 > 0) == shot]
+        fig.add_scatter(x=d.x, y=d.y, mode='markers', marker=mk, name=f'{name} ({len(d)})',
+                        hovertext=[f"{clock(p, m)} {pl} · {a}" + (f'<br>shot within 15 s, xG {x:.2f}' if shot else '')
+                                   for p, m, pl, a, x in zip(d.period, d.minute, d.player, d.action, d.xg_15)], hoverinfo='text')
+    return _layout(fig, 440, showlegend=True, legend=dict(orientation='h', y=-0.02))
+

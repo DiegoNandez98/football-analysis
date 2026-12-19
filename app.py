@@ -103,7 +103,7 @@ if area.startswith('Bayer'):
     st.markdown(f'<p class="lead">Unbeaten champions: <b>{rec}</b>, <b>{M.points.sum()}</b> points, '
                 f'<b>{r1(M.xg_for.sum())}</b> xG created against <b>{r1(M.xg_against.sum())}</b> conceded across 34 league matches.</p>',
                 unsafe_allow_html=True)
-    t_season, t_match, t_players, t_lines = st.tabs(['Season', 'Match by match', 'Players', 'Breaking lines (360)'])
+    t_season, t_match, t_press, t_players, t_lines = st.tabs(['Season', 'Match by match', 'Pressing', 'Players', 'Breaking lines (360)'])
     GS = D['gamestate'].groupby('state', as_index=False)[['minutes', 'npxg_for', 'npxg_against']].sum()
     LG = D['late_goals']
     ppda_season = ratio(M.ppda_passes_for, M.ppda_def_for)
@@ -268,6 +268,82 @@ if area.startswith('Bayer'):
             np_ = (pa.kind == 'Pass').sum()
             st.caption(f'{np_} passes · {len(pa) - np_} defensive actions/pressures · attacking →')
 
+    # -------------------------------------------------------------- pressing
+    with t_press:
+        st.markdown('<p class="lead">How Leverkusen defend high up and react to losing the ball: how fast they win it back, '
+                    'where they press, and what their ball wins lead to. Every number is compared with the opponents in the '
+                    'same matches.</p>', unsafe_allow_html=True)
+        popts = {'Whole season': None} | {f"MD{r.matchweek} · {r.opponent} ({r.score})": r.match_id for r in M.itertuples()}
+        pscope = st.selectbox('Matches', list(popts), key='press_scope')
+        pmid = popts[pscope]
+        sel = (lambda d: d) if pmid is None else (lambda d: d[d.match_id == pmid])
+        PL, PR, PP = sel(D['pressing_losses']), sel(D['pressing_regains']), sel(D['pressures'])
+        nmat = 34 if pmid is None else 1
+        olab = 'Opponents' if pmid is None else M[M.match_id == pmid].opponent.iloc[0]
+        rs = pd.to_numeric(PL.regain_s, errors='coerce')
+        lf, la = PL.side == 'For', PL.side == 'Against'
+        w5 = lambda m: 100 * (rs[m] <= 5).sum() / max(1, m.sum())
+        hi_for = PR[(PR.side == 'For') & (PR.x >= 60)]
+        k = st.columns(4)
+        k[0].metric('Won back within 5 s', f'{w5(lf):.0f}%', help=f'Share of in-play ball losses. {olab}: {w5(la):.0f}%')
+        k[1].metric('Median time to win it back', f'{rs[lf].median():.0f} s', help=f'{olab}: {rs[la].median():.0f} s')
+        k[2].metric('Shots conceded after a loss', f'{PL[lf].opp_shots_15.sum() / nmat:.1f}' + (' per match' if nmat > 1 else ''),
+                    help=f'Opponent shots within 15 s of a Leverkusen loss, before Leverkusen won the ball back. '
+                         f'xG {PL[lf].opp_xg_15.sum():.1f}, goals {int(PL[lf].opp_goals_15.sum())}.')
+        k[3].metric('Ball wins in the opponent half', f'{len(hi_for) / nmat:.1f}' + (' per match' if nmat > 1 else ''),
+                    help=f'{olab}: {len(PR[(PR.side == "Against") & (PR.x >= 60)]) / nmat:.1f}')
+
+        c1, c2 = st.columns(2)
+        with c1, box():
+            card('Counter-press: how fast the ball comes back', 'Share of in-play ball losses won back within a given number of seconds.')
+            show(C.regain_curve(PL, olab))
+        with c2, box():
+            card('Won back within 5 seconds, by zone', 'Share of losses won back within 5 seconds, by the third where the ball was lost.')
+            show(C.regain_by_third(PL, olab))
+        c1, c2 = st.columns(2)
+        with c1, box():
+            card('Where Leverkusen press', 'Share of Leverkusen pressures per zone. Counter-pressures: within 5 seconds of losing the ball '
+                 '(StatsBomb flag). Leverkusen attack left to right.')
+            pk = st.segmented_control('Pressures', ['All', 'Counter-press only'], default='All', key='press_kind') or 'All'
+            pp = PP if pk == 'All' else PP[PP.counterpress == 1]
+            show(C.zone_grid(pp, 'x', 'y', C.BLUE, outline_max=True))
+            if len(pp):
+                st.caption(f'{len(pp)} pressures · {100 * (pp.x >= 60).mean():.0f}% in the opponent half · '
+                           f'ball won back within 5 s after {100 * pp.regain_5.mean():.0f}% of them')
+        with c2, box():
+            card('What high ball wins lead to', 'Leverkusen ball wins in open play in the opponent half. Orange: Leverkusen '
+                 'shot within 15 seconds.')
+            show(C.wins_map(PR[PR.side == 'For']))
+            st.caption(f'{len(hi_for)} wins in the opponent half · {int((hi_for.shots_15 > 0).sum())} followed by a shot · '
+                       f'xG {hi_for.xg_15.sum():.2f} · goals {int(hi_for.goals_15.sum())}')
+        if pmid is None:
+            with box():
+                card('Counter-press match by match', 'Share of Leverkusen in-play losses won back within 5 seconds. Dashed line: season value.')
+                pm = D['pressing_losses'].assign(r=lambda d: pd.to_numeric(d.regain_s, errors='coerce'))
+                pm = pm[pm.side == 'For'].groupby('match_id').r.apply(lambda r: 100 * (r <= 5).mean()).rename('w5').reset_index()
+                mm2 = M.merge(pm, on='match_id')
+                show(C.line_trend(mm2, 'w5', 'Won back within 5 s', w5(lf), f'season {w5(lf):.0f}%', [0, 60], '%'))
+        with box():
+            card('Who leads the press', 'Outfield players with 900+ minutes, whole season.')
+            PPl = D['pressing_players']
+            PPl = PPl[(PPl.minutes >= 900) & (PPl.position != 'Goalkeeper')]
+            pm_ = st.segmented_control('Measure', ['Pressures', 'Counter-pressures', 'Ball wins in opp. half'], default='Pressures',
+                                       key='press_players') or 'Pressures'
+            f_ = {'Pressures': 'pressures_p90', 'Counter-pressures': 'counterpress_p90', 'Ball wins in opp. half': 'wins_opp_half_p90'}[pm_]
+            show(C.rank(PPl, f_, '{:.1f}', lambda r: f'{r.player}<br>{r.minutes} minutes · {r.pressures_p90:.1f} pressures/90 '
+                        f'({r.opp_half_pct:.0f}% in opp. half) · {r.counterpress_p90:.1f} counter-pressures/90 · '
+                        f'{r.wins_opp_half_p90:.2f} ball wins in opp. half/90'))
+            st.caption('Per 90 minutes. Front players press most; centre-backs and midfielders win more balls, so the two '
+                       'measures describe different jobs.')
+        with st.expander('Definitions and limits'):
+            st.markdown("""
+- **In-play loss**: incomplete open-play pass, failed dribble, dispossessed or miscontrol. Passes out of play or offside are left out: the opponent gets a restart, so there is nothing to counter-press.
+- **Won back**: Leverkusen's next action that shows they have the ball again (pass, carry, shot, completed dribble, successful recovery, interception or tackle won), timed with StatsBomb timestamps. It can come from a restart, for example a free kick after an opponent foul.
+- **Ball win**: a possession that starts in open play right after an opponent possession (StatsBomb possessions).
+- **Counter-pressure**: StatsBomb's flag for pressure applied within 5 seconds of losing the ball.
+- **Opponents**: the teams Leverkusen played, measured in the same matches. Their numbers describe how they played against Leverkusen, not their whole season.
+""")
+
     # -------------------------------------------------------------- players
     with t_players:
         P = D['players']
@@ -377,7 +453,7 @@ with st.expander('Method, definitions and sources'):
 events, line-ups and 360 freeze frames of all 34 Bayer Leverkusen matches. Coordinates are StatsBomb's 120 × 80 yards.
 
 - **Pipeline** (`pipeline/`): `ingest.py` downloads the data, `build_db.py` loads it into SQLite, `compute.py`, `momentum.py`,
-  `possession.py` and `lines.py` compute the tables in `data/`. Check: the computed season (90 points, 89 goals scored, 24 conceded) matches the real one.
+  `possession.py`, `pressing.py` and `lines.py` compute the tables in `data/`. Check: the computed season (90 points, 89 goals scored, 24 conceded) matches the real one.
 - **xG**: probability that a shot becomes a goal (StatsBomb model). **npxG**: xG without penalties. **xA**: xG of the shots created by a player's passes.
 - **Game state**: the score from Leverkusen's side just before each moment: winning, drawing or losing.
 - **PPDA**: opponent passes in their own 60% of the pitch divided by Leverkusen defensive actions (tackles, interceptions, fouls)
@@ -389,6 +465,7 @@ events, line-ups and 360 freeze frames of all 34 Bayer Leverkusen matches. Coord
   (these 34, Euro 2024, World Cup 2022) so that it does not describe one team's style only. **Momentum**: xT added by completed
   open-play passes and carries, per minute, Leverkusen minus opponent, smoothed with a 0.75 decay per minute (a display choice)
   and reset at half time.
+- **Pressing and counter-press**: see the definitions in the Pressing tab.
 - **Opponents bypassed (360)**: see the limits in the Breaking lines tab.
 - **Balls won**: successful recoveries, interceptions won, tackles won. **Balls lost**: passes that do not reach a team-mate,
   failed dribbles, dispossessions, miscontrols.
