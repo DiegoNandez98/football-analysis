@@ -4,7 +4,7 @@ Tables:
   matches.csv      results + team metrics per match (xG, non-penalty xG, shots, PPDA with its parts, field tilt,
                    progressive passes)
   shots.csv        shots with xG, coordinates, period and game state (score before the shot)
-  gamestate.csv    per match: minutes, xG and shots while leading, level and trailing
+  gamestate.csv    per match: minutes, xG and shots while winning, drawing and losing
   late_goals.csv   per match: goals from the 85th minute on, and the points they changed
   net_nodes.csv    average position and pass volume per player until the first substitution
   net_edges.csv    passer-receiver pairs with >= 3 completed passes
@@ -17,7 +17,7 @@ Definitions:
   Field tilt   = share of final-third passes played by us (territorial dominance).
   Progressive  = completed pass or carry that moves the ball forward and at least 25% closer to the centre of the
                  opponent goal (corners excluded). Same rule for passes and carries.
-  Game state   = score from our side just before the event: leading, level or trailing.
+  Game state   = score from our side just before the event: winning, drawing or losing.
   Coordinates are StatsBomb's 120 x 80 yards.
   xA           = sum of the xG of shots created by the player's pass.
 
@@ -45,7 +45,7 @@ def r(v, n=2):
     return None if v is None else round(v, n)
 
 def STATE(d):
-    return 'Leading' if d > 0 else ('Level' if d == 0 else 'Trailing')
+    return 'Winning' if d > 0 else ('Drawing' if d == 0 else 'Losing')
 
 def is_prog(x, y, ex, ey, pass_type):
     d0 = math.hypot(120 - x, 40 - y); d1 = math.hypot(120 - ex, 40 - ey)
@@ -106,8 +106,8 @@ def main():
                             ppda_passes_for=s['ppda_passes'], ppda_def_for=s['ppda_def'],
                             ppda_passes_against=o['ppda_passes'], ppda_def_against=o['ppda_def'],
                             field_tilt=s['field_tilt'], prog_for=s['prog'], prog_against=o['prog']))
-        # game state: minutes, non-penalty xG and shots while leading / level / trailing
-        acc = {k: Counter() for k in ('Leading', 'Level', 'Trailing')}
+        # game state: minutes, non-penalty xG and shots while winning / drawing / losing
+        acc = {k: Counter() for k in ('Winning', 'Drawing', 'Losing')}
         for period, start in ((1, 0), (2, 45 * 60)):
             pe = [e['minute'] * 60 + e['second'] for e in ev if e['period'] == period]
             if not pe:

@@ -420,7 +420,7 @@ def beeswarm(df, field, selected, x_title):
 # ---------------------------------------------------------------- game state
 def gamestate(g):
     """g: one row per state with minutes, npxg_for, npxg_against (season sums)."""
-    g = g.set_index('state').loc[['Leading', 'Level', 'Trailing']]
+    g = g.set_index('state').loc[['Winning', 'Drawing', 'Losing']]
     share = 100 * g.minutes / g.minutes.sum()
     f90, a90 = 90 * g.npxg_for / g.minutes, 90 * g.npxg_against / g.minutes
     labels = [f'{s}<br><span style="font-size:11px;color:{GREY}">{int(round(m))} min · {p:.0f}%</span>'

@@ -114,22 +114,22 @@ if area.startswith('Bayer'):
         gs = GS.set_index('state')
         changed = LG[LG.points_final != LG.points_at_85]
         late_pts = int((LG.points_final - LG.points_at_85).sum())
-        trail = gs.loc['Trailing', 'minutes']
-        lead90 = 90 * gs.loc['Leading', 'npxg_for'] / gs.loc['Leading', 'minutes']
-        level90 = 90 * gs.loc['Level', 'npxg_for'] / gs.loc['Level', 'minutes']
+        trail = gs.loc['Losing', 'minutes']
+        lead90 = 90 * gs.loc['Winning', 'npxg_for'] / gs.loc['Winning', 'minutes']
+        level90 = 90 * gs.loc['Drawing', 'npxg_for'] / gs.loc['Drawing', 'minutes']
         f = st.columns(3)
         with f[0]:
             finding(f'+{late_pts} points', 'Won from the 85th minute on',
                     f'{LG.late_for.sum()} goals scored and {LG.late_against.sum()} conceded from 85:00 on. '
                     f'They changed the result of {len(changed)} matches.')
         with f[1]:
-            finding(f'{trail:.0f} minutes', 'Spent behind all season',
-                    f'{100 * trail / gs.minutes.sum():.0f}% of the playing time. Leverkusen led for '
-                    f'{100 * gs.loc["Leading", "minutes"] / gs.minutes.sum():.0f}% and were level for '
-                    f'{100 * gs.loc["Level", "minutes"] / gs.minutes.sum():.0f}%.')
+            finding(f'{trail:.0f} minutes', 'Time spent losing, whole season',
+                    f'{100 * trail / gs.minutes.sum():.0f}% of the playing time. Leverkusen were winning for '
+                    f'{100 * gs.loc["Winning", "minutes"] / gs.minutes.sum():.0f}% and drawing for '
+                    f'{100 * gs.loc["Drawing", "minutes"] / gs.minutes.sum():.0f}%.')
         with f[2]:
-            finding(f'{lead90:.2f} npxG/90', 'Chance creation while leading',
-                    f'Non-penalty xG per 90 minutes while ahead, against {level90:.2f} while level. '
+            finding(f'{lead90:.2f} npxG/90', 'Chance creation while winning',
+                    f'Non-penalty xG per 90 minutes while winning, against {level90:.2f} while drawing. '
                     'The chances created did not drop after taking the lead.')
 
         k = st.columns(5)
@@ -145,7 +145,7 @@ if area.startswith('Bayer'):
         k[4].metric('Field tilt', f'{r1(M.field_tilt.mean())}%', help='Average per match of the Leverkusen share of final-third passes')
 
         with box():
-            card('Game state: chances while leading, level and trailing',
+            card('Game state: chances while winning, drawing and losing',
                  'Non-penalty xG per 90 minutes created and conceded in each score situation. Below each label: minutes and share of the season.')
             show(C.gamestate(GS))
 
@@ -373,7 +373,7 @@ events, line-ups and 360 freeze frames of all 34 Bayer Leverkusen matches. Coord
 - **Pipeline** (`pipeline/`): `ingest.py` downloads the data, `build_db.py` loads it into SQLite, `compute.py`, `momentum.py`,
   `possession.py` and `lines.py` compute the tables in `data/`. Check: the computed season (90 points, 89 goals scored, 24 conceded) matches the real one.
 - **xG**: probability that a shot becomes a goal (StatsBomb model). **npxG**: xG without penalties. **xA**: xG of the shots created by a player's passes.
-- **Game state**: the score from Leverkusen's side just before each moment: leading, level or trailing.
+- **Game state**: the score from Leverkusen's side just before each moment: winning, drawing or losing.
 - **PPDA**: opponent passes in their own 60% of the pitch divided by Leverkusen defensive actions (tackles, interceptions, fouls)
   in that area. The season value is the ratio of the season totals, not the average of the 34 match values.
 - **Field tilt**: share of final-third passes played by Leverkusen.

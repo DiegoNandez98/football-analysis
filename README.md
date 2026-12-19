@@ -3,7 +3,7 @@
 A football analyst's workbench built with Python and Streamlit: Bayer Leverkusen's unbeaten 2023/24 Bundesliga season,
 analysed from StatsBomb event data and 360 freeze frames.
 
-- **Season:** three key findings (late goals, game state, chance creation while leading), chances by game state,
+- **Season:** three key findings (late goals, game state, chance creation while winning), chances by game state,
   xG created and conceded by matchday, pressing (PPDA) and territorial control (field tilt).
 - **Match by match:** overview, xG flow, xG by 15-minute block, shot map, initiative, match momentum (expected threat, xT),
   where the ball is won and lost, pass network, pass zones, defensive block and a player's action area.
@@ -51,7 +51,7 @@ streamlit run app.py
 ## Definitions
 
 - **xG:** probability that a shot becomes a goal (StatsBomb model). **npxG:** xG without penalties. **xA:** xG of the shots created by a player's passes.
-- **Game state:** the score from Leverkusen's side just before each moment: leading, level or trailing.
+- **Game state:** the score from Leverkusen's side just before each moment: winning, drawing or losing.
 - **PPDA:** opponent passes in their own 60% of the pitch, divided by our defensive actions (tackles, interceptions, fouls) in that area. The season value is the ratio of the season totals.
 - **Field tilt:** our share of final-third passes.
 - **Progressive pass or carry:** moves the ball forward and at least 25% closer to the centre of the opponent goal (corners excluded).
