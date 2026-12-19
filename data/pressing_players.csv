@@ -1,0 +1,25 @@
+player,position,minutes,pressures,pressures_p90,counterpress_p90,opp_half_pct,regain_5_pct,wins_p90,wins_opp_half_p90,wins_to_shot
+Lukáš Hrádecký,Goalkeeper,3124,1,0.03,0.0,0.0,0.0,3.74,0.0,1
+Granit Xhaka,Right Defensive Midfield,2947,309,9.44,2.29,51.5,13.3,3.63,1.22,16
+Álex Grimaldo,Left Wing Back,2910,321,9.93,2.63,49.2,12.1,2.69,0.62,6
+Jonathan Tah,Center Back,2761,216,7.04,1.47,25.9,21.8,5.02,0.88,7
+Florian Wirtz,Left Attacking Midfield,2456,651,23.85,6.38,67.9,11.4,1.83,0.62,4
+Jeremie Frimpong,Right Wing Back,2305,347,13.55,3.28,64.3,9.8,2.65,0.9,6
+Jonas Hofmann,Right Attacking Midfield,2266,544,21.61,4.93,72.2,11.6,1.31,0.64,8
+Edmond Fayçal Tapsoba,Left Center Back,2200,201,8.22,1.39,33.8,20.9,4.99,0.94,8
+Odilon Kossonou,Right Center Back,1900,195,9.23,2.18,40.5,20.0,4.74,0.85,2
+Exequiel Palacios,Left Defensive Midfield,1897,342,16.22,2.99,43.3,15.8,4.74,1.42,9
+Robert Andrich,Left Defensive Midfield,1801,252,12.59,3.7,40.1,16.7,4.2,1.35,4
+Victor Boniface,Center Forward,1601,203,11.41,2.47,81.8,8.9,0.73,0.28,4
+Piero Hincapié,Left Center Back,1580,210,11.97,1.88,35.2,21.4,4.62,0.63,1
+Josip Stanišić,Right Center Back,1348,180,12.02,1.87,33.3,20.0,4.14,0.6,3
+Patrik Schick,Center Forward,1118,179,14.41,2.5,80.4,8.4,0.72,0.32,2
+Amine Adli,Left Attacking Midfield,972,271,25.11,6.11,67.9,13.7,1.95,0.46,4
+Nathan Tella,Right Wing Back,894,156,15.71,3.73,71.2,11.5,1.51,0.6,1
+Adam Hložek,Right Attacking Midfield,538,98,16.38,4.18,78.6,11.2,1.67,0.33,1
+Borja Iglesias,Center Forward,275,48,15.71,4.91,83.3,10.4,0.65,0.65,1
+Arthur Augusto de Matos Soares,Right Wing Back,198,12,5.47,0.91,25.0,8.3,3.19,0.91,1
+Nadiem Amiri,Right Attacking Midfield,114,23,18.22,2.38,43.5,8.7,3.17,1.58,0
+Matěj Kovář,Goalkeeper,94,0,0.0,0.0,,,2.86,0.0,0
+Gustavo Adolfo Puerta Molano,Left Defensive Midfield,71,21,26.66,8.89,57.1,14.3,5.08,3.81,1
+Noah Mbamba,Left Wing,23,6,23.79,11.89,83.3,0.0,0.0,0.0,0

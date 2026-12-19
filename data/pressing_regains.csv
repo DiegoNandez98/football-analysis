@@ -1,0 +1,2331 @@
+match_id,side,player,action,period,minute,x,y,shots_15,xg_15,goals_15
+3895052,For,Exequiel Palacios,Pass,1,1,94.4,61.6,1,0.021,0
+3895052,Against,Janis Blaswich,Goal Keeper,1,2,1.7,41.0,0,0,0
+3895052,For,Exequiel Palacios,Pass,1,2,80.7,68.0,0,0,0
+3895052,Against,Xaver Schlager,Ball Recovery,1,2,24.7,13.3,0,0,0
+3895052,For,Odilon Kossonou,Pass,1,3,82.7,71.4,0,0,0
+3895052,Against,Willi Orban,Interception,1,4,10.6,25.5,0,0,0
+3895052,For,Exequiel Palacios,Pass,1,4,57.8,65.6,0,0,0
+3895052,For,Lukáš Hrádecký,Ball Recovery,1,5,3.1,23.7,0,0,0
+3895052,Against,Benjamin Henrichs,Interception,1,6,21.9,54.7,0,0,0
+3895052,For,Lukáš Hrádecký,Goal Keeper,1,9,2.8,41.6,0,0,0
+3895052,For,Granit Xhaka,Ball Recovery,1,10,65.9,63.4,0,0,0
+3895052,For,Jonathan Tah,Pass,1,12,71.9,58.3,0,0,0
+3895052,Against,Loïs Openda,Duel,1,14,30.1,15.5,0,0,0
+3895052,For,Odilon Kossonou,Ball Recovery,1,16,44.8,64.8,0,0,0
+3895052,Against,Willi Orban,Pass,1,19,31.1,19.7,0,0,0
+3895052,For,Lukáš Hrádecký,Pass,1,19,27.1,37.9,0,0,0
+3895052,Against,Nicolas Seiwald,Pass,1,19,49.6,24.9,0,0,0
+3895052,Against,Daniel Olmo,Ball Recovery,1,22,41.6,39.6,0,0,0
+3895052,For,Granit Xhaka,Ball Recovery,1,22,84.5,60.3,1,0.492,1
+3895052,For,Odilon Kossonou,Pass,1,27,41.0,59.6,0,0,0
+3895052,Against,David Raum,Duel,1,27,30.3,11.9,0,0,0
+3895052,For,Exequiel Palacios,Ball Recovery,1,27,56.0,42.9,0,0,0
+3895052,For,Victor Boniface,Interception,1,28,50.4,63.2,0,0,0
+3895052,Against,David Raum,Interception,1,30,27.9,14.3,0,0,0
+3895052,For,Álex Grimaldo,Ball Recovery,1,31,85.0,17.4,0,0,0
+3895052,For,Exequiel Palacios,Duel,1,32,51.8,55.6,0,0,0
+3895052,For,Jonathan Tah,Pass,1,35,25.7,22.2,0,0,0
+3895052,For,Jonathan Tah,Ball Recovery,1,36,30.5,39.7,0,0,0
+3895052,Against,Janis Blaswich,Goal Keeper,1,36,1.4,40.6,0,0,0
+3895052,For,Granit Xhaka,Pass,1,37,29.5,29.2,0,0,0
+3895052,Against,Willi Orban,Pass,1,37,45.8,52.5,0,0,0
+3895052,Against,Janis Blaswich,Ball Recovery,1,39,21.9,31.0,0,0,0
+3895052,For,Jonathan Tah,Pass,1,40,30.7,16.6,0,0,0
+3895052,Against,Xaver Schlager,Pass,1,40,66.5,41.0,0,0,0
+3895052,For,Exequiel Palacios,Duel,1,40,3.2,67.4,0,0,0
+3895052,Against,David Raum,Pass,1,41,32.1,10.1,0,0,0
+3895052,For,Granit Xhaka,Ball Recovery,1,41,111.7,3.5,0,0,0
+3895052,Against,Loïs Openda,Ball Recovery,1,42,22.3,73.8,0,0,0
+3895052,For,Jonathan Tah,Pass,1,44,62.5,62.4,0,0,0
+3895052,Against,Xavi Simons,Ball Recovery,1,45,25.5,44.0,0,0,0
+3895052,For,Odilon Kossonou,Pass,1,46,29.5,57.2,0,0,0
+3895052,For,Odilon Kossonou,Pass,2,45,25.1,68.1,0,0,0
+3895052,Against,Nicolas Seiwald,Pass,2,46,25.1,64.4,0,0,0
+3895052,For,Exequiel Palacios,Pass,2,46,74.1,14.1,0,0,0
+3895052,For,Jeremie Frimpong,Duel,2,46,8.0,63.5,0,0,0
+3895052,Against,Xavi Simons,Ball Recovery,2,50,62.5,63.0,0,0,0
+3895052,For,Jonathan Tah,Pass,2,50,26.1,33.6,0,0,0
+3895052,For,Odilon Kossonou,Pass,2,52,45.4,72.3,0,0,0
+3895052,For,Jonathan Tah,Pass,2,54,19.9,22.5,0,0,0
+3895052,For,Jonas Hofmann,Duel,2,56,52.2,68.7,1,0.043,0
+3895052,For,Edmond Fayçal Tapsoba,Ball Recovery,2,57,56.7,22.0,0,0,0
+3895052,Against,Daniel Olmo,Ball Recovery,2,57,29.9,35.7,0,0,0
+3895052,Against,Mohamed Simakan,Pass,2,59,23.7,37.7,0,0,0
+3895052,Against,Nicolas Seiwald,Ball Recovery,2,60,75.5,19.8,0,0,0
+3895052,For,Edmond Fayçal Tapsoba,Pass,2,60,10.2,31.8,0,0,0
+3895052,Against,Junior Castello Lukeba,Pass,2,68,63.9,15.8,0,0,0
+3895052,Against,Kevin Kampl,Interception,2,73,49.9,72.7,1,0.508,0
+3895052,Against,Janis Blaswich,Ball Recovery,2,76,12.7,52.3,0,0,0
+3895052,For,Álex Grimaldo,Ball Recovery,2,77,34.9,7.4,0,0,0
+3895052,Against,Mohamed Simakan,Ball Recovery,2,77,27.7,28.0,0,0,0
+3895052,Against,Kevin Kampl,Interception,2,79,82.8,67.3,0,0,0
+3895052,For,Granit Xhaka,Interception,2,79,21.0,9.4,0,0,0
+3895052,Against,Willi Orban,Duel,2,79,45.2,59.0,0,0,0
+3895052,For,Odilon Kossonou,Pass,2,79,28.9,51.3,0,0,0
+3895052,Against,Janis Blaswich,Ball Recovery,2,80,14.2,53.2,0,0,0
+3895052,For,Odilon Kossonou,Ball Recovery,2,81,11.8,71.2,0,0,0
+3895052,Against,Kevin Kampl,Pass,2,81,55.7,71.4,0,0,0
+3895052,For,Edmond Fayçal Tapsoba,Ball Recovery,2,84,28.9,22.2,0,0,0
+3895052,Against,Fabio Carvalho,Ball Recovery,2,84,50.3,62.2,0,0,0
+3895052,For,Jonas Hofmann,Duel,2,84,79.6,11.3,0,0,0
+3895052,Against,David Raum,Ball Recovery,2,85,27.4,20.7,0,0,0
+3895052,For,Jonathan Tah,Ball Recovery,2,86,41.3,23.9,1,0.039,0
+3895052,For,Jonathan Tah,Pass,2,87,62.9,53.9,0,0,0
+3895052,Against,David Raum,Pass,2,93,21.9,14.7,0,0,0
+3895052,For,Arthur Augusto de Matos Soares,Ball Recovery,2,93,50.5,65.8,0,0,0
+3895052,For,Álex Grimaldo,Ball Recovery,2,95,37.0,24.1,0,0,0
+3895052,Against,Janis Blaswich,Goal Keeper,2,95,2.7,38.0,0,0,0
+3895060,For,Granit Xhaka,Ball Recovery,1,0,49.7,28.2,0,0,0
+3895060,Against,Tomáš Čvančara,Pass,1,2,19.3,32.0,0,0,0
+3895060,For,Jeremie Frimpong,Pass,1,2,69.9,74.1,0,0,0
+3895060,Against,Jonas Omlin,Ball Recovery,1,3,11.3,34.1,0,0,0
+3895060,For,Edmond Fayçal Tapsoba,Ball Recovery,1,3,68.5,3.4,0,0,0
+3895060,Against,Franck Honorat,Pass,1,4,35.8,58.7,0,0,0
+3895060,Against,Alassane Pléa,Ball Recovery,1,5,41.5,17.9,0,0,0
+3895060,For,Álex Grimaldo,Ball Recovery,1,5,18.0,11.3,0,0,0
+3895060,For,Edmond Fayçal Tapsoba,Pass,1,6,9.9,25.0,0,0,0
+3895060,Against,Maximilian Wöber,Pass,1,11,70.8,23.2,0,0,0
+3895060,For,Granit Xhaka,Pass,1,11,54.2,50.5,0,0,0
+3895060,For,Jeremie Frimpong,Pass,1,12,27.1,27.8,0,0,0
+3895060,Against,Nathan N'Goumou Minpole,Ball Recovery,1,12,20.9,69.2,0,0,0
+3895060,For,Edmond Fayçal Tapsoba,Ball Recovery,1,16,33.9,8.5,0,0,0
+3895060,Against,Maximilian Wöber,Pass,1,16,42.7,29.0,0,0,0
+3895060,For,Granit Xhaka,Duel,1,16,29.0,16.2,0,0,0
+3895060,For,Granit Xhaka,Pass,1,22,45.6,59.7,0,0,0
+3895060,For,Jonathan Tah,Ball Recovery,1,23,15.6,70.7,0,0,0
+3895060,Against,Marvin Friedrich,Ball Recovery,1,23,35.3,74.0,0,0,0
+3895060,For,Exequiel Palacios,Pass,1,24,32.5,54.6,0,0,0
+3895060,Against,Julian Weigl,Ball Recovery,1,24,14.7,49.3,0,0,0
+3895060,For,Exequiel Palacios,Pass,1,26,48.2,59.0,0,0,0
+3895060,Against,Marvin Friedrich,Pass,1,26,63.9,45.2,0,0,0
+3895060,Against,Franck Honorat,Pass,1,27,13.7,54.0,0,0,0
+3895060,For,Exequiel Palacios,Ball Recovery,1,27,80.8,18.8,0,0,0
+3895060,For,Edmond Fayçal Tapsoba,Pass,1,29,61.3,31.8,0,0,0
+3895060,For,Granit Xhaka,Pass,1,30,60.4,27.9,0,0,0
+3895060,Against,Jonas Omlin,Goal Keeper,1,30,1.2,36.7,0,0,0
+3895060,Against,Jonas Omlin,Goal Keeper,1,32,1.0,41.7,0,0,0
+3895060,For,Exequiel Palacios,Ball Recovery,1,33,34.8,16.4,0,0,0
+3895060,For,Edmond Fayçal Tapsoba,Ball Recovery,1,36,75.5,6.6,0,0,0
+3895060,Against,Jonas Omlin,Ball Recovery,1,36,4.6,28.1,0,0,0
+3895060,For,Exequiel Palacios,Interception,1,37,26.7,13.1,0,0,0
+3895060,For,Granit Xhaka,Pass,1,39,65.9,17.2,0,0,0
+3895060,Against,Florian Neuhaus,Ball Recovery,1,39,43.3,48.4,0,0,0
+3895060,For,Jeremie Frimpong,Duel,1,40,83.3,74.5,1,0.044,0
+3895060,Against,Joe Scally,Duel,1,40,11.6,32.5,1,0.261,0
+3895060,For,Odilon Kossonou,Pass,1,40,2.6,74.2,0,0,0
+3895060,Against,Maximilian Wöber,Duel,1,41,15.4,41.6,0,0,0
+3895060,For,Exequiel Palacios,Duel,1,42,61.6,51.5,1,0.201,0
+3895060,Against,Joe Scally,Pass,1,43,14.9,27.6,0,0,0
+3895060,For,Granit Xhaka,Pass,1,43,12.9,52.8,0,0,0
+3895060,For,Granit Xhaka,Ball Recovery,1,45,69.2,23.4,1,0.09,0
+3895060,For,Edmond Fayçal Tapsoba,Duel,1,45,62.6,13.1,0,0,0
+3895060,Against,Nathan N'Goumou Minpole,Ball Recovery,1,47,43.3,8.3,0,0,0
+3895060,For,Odilon Kossonou,Duel,1,47,32.2,69.0,0,0,0
+3895060,For,Álex Grimaldo,Ball Recovery,1,49,20.5,12.7,0,0,0
+3895060,Against,Julian Weigl,Block,1,50,4.0,40.2,0,0,0
+3895060,Against,Jonas Omlin,Ball Recovery,2,48,1.8,25.9,0,0,0
+3895060,For,Jeremie Frimpong,Pass,2,48,21.7,57.4,0,0,0
+3895060,Against,Jonas Omlin,Ball Recovery,2,49,14.4,53.5,0,0,0
+3895060,Against,Florian Neuhaus,Pass,2,50,55.4,38.9,0,0,0
+3895060,For,Edmond Fayçal Tapsoba,Duel,2,50,55.0,17.7,0,0,0
+3895060,Against,Alassane Pléa,Ball Recovery,2,50,50.9,55.3,1,0.048,0
+3895060,Against,Nathan N'Goumou Minpole,Duel,2,51,22.7,25.6,0,0,0
+3895060,For,Edmond Fayçal Tapsoba,Interception,2,51,97.0,59.4,0,0,0
+3895060,Against,Julian Weigl,Pass,2,52,26.6,24.5,0,0,0
+3895060,For,Jonathan Tah,Ball Recovery,2,52,42.2,60.7,1,0.235,1
+3895060,For,Exequiel Palacios,Duel,2,55,73.8,4.4,1,0.056,0
+3895060,For,Jonathan Tah,Pass,2,58,23.0,53.6,0,0,0
+3895060,For,Edmond Fayçal Tapsoba,Ball Recovery,2,60,21.5,25.9,0,0,0
+3895060,Against,Maximilian Wöber,Duel,2,60,42.6,19.0,0,0,0
+3895060,Against,Nathan N'Goumou Minpole,Duel,2,62,34.1,36.9,0,0,0
+3895060,Against,Franck Honorat,Pass,2,64,54.3,69.1,0,0,0
+3895060,Against,Marvin Friedrich,Ball Recovery,2,64,67.4,70.5,0,0,0
+3895060,For,Álex Grimaldo,Pass,2,65,22.5,26.3,0,0,0
+3895060,Against,Maximilian Wöber,Interception,2,65,45.0,22.7,0,0,0
+3895060,Against,Franck Honorat,Pass,2,69,84.3,75.4,0,0,0
+3895060,For,Álex Grimaldo,Ball Recovery,2,72,20.1,26.1,0,0,0
+3895060,Against,Jonas Omlin,Goal Keeper,2,73,2.8,37.3,0,0,0
+3895060,For,Edmond Fayçal Tapsoba,Interception,2,73,29.5,20.8,0,0,0
+3895060,Against,Rocco Reitz,Ball Recovery,2,75,18.9,42.4,0,0,0
+3895060,For,Lukáš Hrádecký,Goal Keeper,2,75,1.6,38.9,0,0,0
+3895060,Against,Jonas Omlin,Ball Recovery,2,77,2.3,46.5,0,0,0
+3895060,For,Jonathan Tah,Pass,2,80,13.2,47.6,0,0,0
+3895060,Against,Jonas Omlin,Ball Recovery,2,81,2.7,39.7,0,0,0
+3895060,For,Arthur Augusto de Matos Soares,Ball Recovery,2,83,20.7,59.4,0,0,0
+3895060,Against,Robin Hack,Pass,2,85,68.4,64.7,1,0.007,0
+3895060,Against,Jonas Omlin,Ball Recovery,2,89,7.1,36.7,0,0,0
+3895060,For,Lukáš Hrádecký,Ball Recovery,2,89,1.7,21.7,0,0,0
+3895060,Against,Grant-Leon Ranos,Ball Recovery,2,90,83.0,56.6,1,0.03,0
+3895060,For,Josip Stanišić,Pass,2,91,21.8,60.1,0,0,0
+3895060,Against,Julian Weigl,Ball Recovery,2,91,71.7,19.6,0,0,0
+3895060,For,Josip Stanišić,Ball Recovery,2,91,11.7,44.9,0,0,0
+3895060,Against,Robin Hack,Duel,2,92,21.5,47.4,0,0,0
+3895067,For,Lukáš Hrádecký,Pass,1,3,19.9,40.3,0,0,0
+3895067,Against,Bartol Franjić,Pass,1,3,7.0,65.6,0,0,0
+3895067,For,Jonathan Tah,Interception,1,4,47.7,25.0,0,0,0
+3895067,For,Jonathan Tah,Ball Recovery,1,6,42.1,26.8,0,0,0
+3895067,Against,Bartol Franjić,Interception,1,8,24.6,52.7,0,0,0
+3895067,For,Lukáš Hrádecký,Ball Recovery,1,9,15.8,34.7,0,0,0
+3895067,Against,Bartol Franjić,Pass,1,9,38.1,25.4,0,0,0
+3895067,For,Jonathan Tah,Ball Recovery,1,10,49.2,26.3,0,0,0
+3895067,Against,Luca Pfeiffer,Ball Recovery,1,11,39.0,57.4,0,0,0
+3895067,For,Álex Grimaldo,Pass,1,13,35.1,33.0,0,0,0
+3895067,Against,Marvin Mehlem,Interception,1,17,43.9,74.1,0,0,0
+3895067,For,Álex Grimaldo,Duel,1,17,42.1,3.1,0,0,0
+3895067,Against,Marcel Schuhen,Goal Keeper,1,18,2.4,39.1,0,0,0
+3895067,For,Jeremie Frimpong,Ball Recovery,1,20,35.4,69.9,1,0.27,1
+3895067,Against,Thomas Isherwood,Interception,1,25,34.6,26.8,0,0,0
+3895067,Against,Emir Karic,Ball Recovery,1,28,21.1,16.4,0,0,0
+3895067,For,Exequiel Palacios,Pass,1,29,84.0,64.3,0,0,0
+3895067,For,Odilon Kossonou,Pass,1,32,42.5,63.2,0,0,0
+3895067,For,Exequiel Palacios,Ball Recovery,1,35,11.4,52.3,0,0,0
+3895067,For,Granit Xhaka,Ball Recovery,1,35,54.8,67.6,0,0,0
+3895067,For,Jonathan Tah,Pass,1,37,30.1,48.5,0,0,0
+3895067,Against,Matthias Bader,Duel,1,38,60.7,68.5,0,0,0
+3895067,For,Odilon Kossonou,Ball Recovery,1,39,4.3,40.9,0,0,0
+3895067,Against,Matthias Bader,Pass,1,39,25.5,60.9,0,0,0
+3895067,For,Edmond Fayçal Tapsoba,Ball Recovery,1,39,56.2,4.9,0,0,0
+3895067,For,Odilon Kossonou,Pass,1,44,34.0,71.7,0,0,0
+3895067,For,Jeremie Frimpong,Ball Recovery,1,45,42.5,72.0,0,0,0
+3895067,For,Jonathan Tah,Pass,1,46,42.5,41.3,0,0,0
+3895067,Against,Matthias Bader,Ball Recovery,1,46,44.8,67.4,0,0,0
+3895067,For,Lukáš Hrádecký,Ball Recovery,1,46,15.0,34.1,0,0,0
+3895067,Against,Bartol Franjić,Pass,1,48,22.9,40.8,0,0,0
+3895067,For,Lukáš Hrádecký,Ball Recovery,1,48,39.7,20.9,0,0,0
+3895067,Against,Christoph Klarer,Duel,2,45,35.9,44.7,0,0,0
+3895067,For,Granit Xhaka,Ball Recovery,2,45,62.8,40.8,0,0,0
+3895067,Against,Marvin Mehlem,Block,2,48,11.2,37.1,0,0,0
+3895067,Against,Marvin Mehlem,Ball Recovery,2,49,38.8,66.0,0,0,0
+3895067,For,Edmond Fayçal Tapsoba,Ball Recovery,2,50,53.3,23.5,0,0,0
+3895067,Against,Bartol Franjić,Ball Recovery,2,50,31.5,53.2,0,0,0
+3895067,For,Exequiel Palacios,Ball Recovery,2,58,12.8,26.1,0,0,0
+3895067,Against,Christoph Zimmermann,Pass,2,58,35.9,74.8,0,0,0
+3895067,For,Álex Grimaldo,Ball Recovery,2,62,18.8,15.5,0,0,0
+3895067,For,Jonathan Tah,Ball Recovery,2,62,35.5,20.9,0,0,0
+3895067,For,Edmond Fayçal Tapsoba,Pass,2,66,10.3,11.0,0,0,0
+3895067,For,Edmond Fayçal Tapsoba,Ball Recovery,2,68,9.8,24.2,0,0,0
+3895067,For,Edmond Fayçal Tapsoba,Pass,2,72,43.2,48.5,0,0,0
+3895067,Against,Marcel Schuhen,Ball Recovery,2,72,9.8,44.8,0,0,0
+3895067,For,Edmond Fayçal Tapsoba,Ball Recovery,2,72,46.0,49.4,0,0,0
+3895067,Against,Matej Maglica,Pass,2,73,28.0,34.1,0,0,0
+3895067,For,Granit Xhaka,Ball Recovery,2,73,76.8,43.6,0,0,0
+3895067,Against,Bartol Franjić,Pass,2,73,24.3,43.6,0,0,0
+3895067,Against,Tobias Kempe,Duel,2,74,28.7,25.3,0,0,0
+3895067,For,Josip Stanišić,Interception,2,77,32.8,65.3,0,0,0
+3895067,Against,Matej Maglica,Interception,2,78,26.6,19.3,0,0,0
+3895067,For,Josip Stanišić,Ball Recovery,2,78,19.9,40.6,0,0,0
+3895067,For,Edmond Fayçal Tapsoba,Pass,2,83,28.1,36.5,0,0,0
+3895067,For,Josip Stanišić,Ball Recovery,2,85,39.9,75.7,0,0,0
+3895067,For,Josip Stanišić,Ball Recovery,2,88,76.1,71.0,0,0,0
+3895067,For,Edmond Fayçal Tapsoba,Ball Recovery,2,90,59.6,58.4,2,0.676,0
+3895067,For,Lukáš Hrádecký,Ball Recovery,2,91,9.8,58.0,0,0,0
+3895067,For,Josip Stanišić,Interception,2,91,67.3,71.1,0,0,0
+3895067,Against,Bartol Franjić,Ball Recovery,2,93,27.0,50.8,0,0,0
+3895074,Against,Dayotchanculle Upamecano,Ball Recovery,1,0,61.9,17.4,0,0,0
+3895074,Against,Thomas Müller,Pass,1,2,72.5,19.1,1,0.109,0
+3895074,For,Lukáš Hrádecký,Goal Keeper,1,2,2.2,36.5,0,0,0
+3895074,Against,Joshua Kimmich,Duel,1,3,62.2,65.8,0,0,0
+3895074,For,Jonas Hofmann,Ball Recovery,1,3,35.2,39.6,0,0,0
+3895074,Against,Leon Goretzka,Interception,1,3,49.0,7.8,0,0,0
+3895074,For,Jonas Hofmann,Ball Recovery,1,3,55.3,69.9,0,0,0
+3895074,Against,Serge Gnabry,Ball Recovery,1,4,75.1,26.9,0,0,0
+3895074,For,Lukáš Hrádecký,Ball Recovery,1,5,3.4,47.0,0,0,0
+3895074,Against,Leroy Sané,Duel,1,6,79.1,67.7,0,0,0
+3895074,Against,Alphonso Davies,Ball Recovery,1,7,42.4,15.8,0,0,0
+3895074,Against,Min Jae Kim,Ball Recovery,1,9,74.7,24.1,0,0,0
+3895074,For,Jonathan Tah,Pass,1,10,53.0,39.3,0,0,0
+3895074,Against,Konrad Laimer,Duel,1,10,15.7,75.2,0,0,0
+3895074,Against,Leon Goretzka,Pass,1,11,79.7,3.5,0,0,0
+3895074,For,Granit Xhaka,Ball Recovery,1,12,17.8,19.4,0,0,0
+3895074,Against,Joshua Kimmich,Pass,1,12,79.7,56.7,0,0,0
+3895074,For,Robert Andrich,Pass,1,12,47.6,56.0,0,0,0
+3895074,Against,Joshua Kimmich,Pass,1,14,46.6,24.3,0,0,0
+3895074,For,Jeremie Frimpong,Duel,1,16,15.0,57.7,0,0,0
+3895074,Against,Konrad Laimer,Ball Recovery,1,16,76.3,74.6,0,0,0
+3895074,Against,Dayotchanculle Upamecano,Duel,1,16,28.1,62.1,0,0,0
+3895074,Against,Alphonso Davies,Duel,1,18,70.0,16.7,0,0,0
+3895074,For,Granit Xhaka,Ball Recovery,1,18,51.6,51.8,0,0,0
+3895074,Against,Min Jae Kim,Pass,1,18,51.8,24.7,0,0,0
+3895074,For,Granit Xhaka,Pass,1,19,14.5,47.7,0,0,0
+3895074,Against,Leon Goretzka,Pass,1,22,9.2,42.1,0,0,0
+3895074,Against,Min Jae Kim,Pass,1,26,28.1,13.0,0,0,0
+3895074,For,Jonas Hofmann,Interception,1,27,32.8,14.7,0,0,0
+3895074,Against,Serge Gnabry,Ball Recovery,1,28,26.7,15.2,0,0,0
+3895074,For,Florian Wirtz,Ball Recovery,1,29,51.7,55.9,0,0,0
+3895074,Against,Joshua Kimmich,Ball Recovery,1,29,55.0,67.3,0,0,0
+3895074,For,Álex Grimaldo,Ball Recovery,1,30,55.7,20.3,1,0.025,0
+3895074,Against,Dayotchanculle Upamecano,Ball Recovery,1,30,3.9,55.5,0,0,0
+3895074,For,Odilon Kossonou,Pass,1,31,67.8,38.0,1,0.006,0
+3895074,Against,Sven Ulreich,Goal Keeper,1,31,1.7,40.9,0,0,0
+3895074,For,Edmond Fayçal Tapsoba,Duel,1,31,83.7,34.4,1,0.127,0
+3895074,For,Jeremie Frimpong,Ball Recovery,1,31,84.7,73.8,0,0,0
+3895074,For,Jonathan Tah,Pass,1,33,48.5,30.5,0,0,0
+3895074,Against,Thomas Müller,Duel,1,33,72.6,77.0,0,0,0
+3895074,For,Florian Wirtz,Ball Recovery,1,34,15.5,21.4,0,0,0
+3895074,Against,Alphonso Davies,Interception,1,36,64.0,5.8,0,0,0
+3895074,Against,Dayotchanculle Upamecano,Duel,1,36,16.2,59.2,0,0,0
+3895074,For,Jeremie Frimpong,Ball Recovery,1,37,79.8,44.8,0,0,0
+3895074,Against,Dayotchanculle Upamecano,Pass,1,37,17.5,40.6,0,0,0
+3895074,For,Granit Xhaka,Pass,1,37,57.5,40.1,0,0,0
+3895074,Against,Serge Gnabry,Duel,1,38,47.6,5.3,0,0,0
+3895074,For,Álex Grimaldo,Ball Recovery,1,39,29.9,29.4,0,0,0
+3895074,Against,Serge Gnabry,Duel,1,41,41.7,10.9,1,0.055,0
+3895074,Against,Min Jae Kim,Pass,1,46,43.3,19.7,0,0,0
+3895074,For,Jeremie Frimpong,Pass,1,46,57.5,65.1,0,0,0
+3895074,For,Exequiel Palacios,Ball Recovery,2,45,56.5,29.4,0,0,0
+3895074,Against,Min Jae Kim,Pass,2,45,31.3,23.9,0,0,0
+3895074,For,Jonathan Tah,Duel,2,45,43.7,48.7,0,0,0
+3895074,Against,Leon Goretzka,Ball Recovery,2,46,16.4,30.5,0,0,0
+3895074,For,Jonathan Tah,Ball Recovery,2,47,4.2,26.3,0,0,0
+3895074,Against,Alphonso Davies,Pass,2,48,78.3,34.4,0,0,0
+3895074,For,Álex Grimaldo,Ball Recovery,2,49,70.9,3.6,0,0,0
+3895074,Against,Alphonso Davies,Duel,2,50,16.1,18.7,0,0,0
+3895074,For,Odilon Kossonou,Pass,2,51,39.3,54.0,0,0,0
+3895074,Against,Leroy Sané,Ball Recovery,2,51,76.7,74.3,1,0.02,0
+3895074,For,Lukáš Hrádecký,Goal Keeper,2,51,1.5,39.7,0,0,0
+3895074,Against,Leon Goretzka,Pass,2,52,68.0,70.8,0,0,0
+3895074,For,Exequiel Palacios,Interception,2,53,13.3,24.5,0,0,0
+3895074,Against,Min Jae Kim,Ball Recovery,2,55,45.6,73.5,0,0,0
+3895074,For,Odilon Kossonou,Ball Recovery,2,55,50.6,63.0,0,0,0
+3895074,For,Álex Grimaldo,Ball Recovery,2,57,38.8,65.2,0,0,0
+3895074,Against,Sven Ulreich,Ball Recovery,2,59,1.6,56.1,0,0,0
+3895074,Against,Konrad Laimer,Pass,2,61,19.8,29.7,0,0,0
+3895074,For,Lukáš Hrádecký,Ball Recovery,2,62,11.2,26.4,0,0,0
+3895074,Against,Jamal Musiala,Ball Recovery,2,62,64.6,33.6,0,0,0
+3895074,For,Álex Grimaldo,Duel,2,63,25.3,21.4,0,0,0
+3895074,Against,Konrad Laimer,Ball Recovery,2,63,62.6,51.4,0,0,0
+3895074,Against,Dayotchanculle Upamecano,Ball Recovery,2,67,4.6,67.8,0,0,0
+3895074,Against,Mathys Tel,Ball Recovery,2,74,72.2,5.0,0,0,0
+3895074,For,Florian Wirtz,Ball Recovery,2,76,20.2,58.4,0,0,0
+3895074,Against,Konrad Laimer,Duel,2,77,58.3,2.3,0,0,0
+3895074,For,Edmond Fayçal Tapsoba,Duel,2,77,35.2,54.7,0,0,0
+3895074,Against,Mathys Tel,Ball Recovery,2,77,15.1,9.5,0,0,0
+3895074,For,Florian Wirtz,Duel,2,78,36.9,5.6,0,0,0
+3895074,For,Lukáš Hrádecký,Ball Recovery,2,82,2.0,55.8,0,0,0
+3895074,Against,Min Jae Kim,Duel,2,83,57.2,55.7,0,0,0
+3895074,For,Jonas Hofmann,Pass,2,83,21.5,23.1,0,0,0
+3895074,For,Edmond Fayçal Tapsoba,Pass,2,88,28.2,8.8,0,0,0
+3895074,Against,Noussair Mazraoui,Pass,2,88,21.2,60.0,0,0,0
+3895074,Against,Jamal Musiala,Pass,2,90,34.6,42.3,0,0,0
+3895074,For,Jonathan Tah,Ball Recovery,2,90,41.2,42.9,0,0,0
+3895086,Against,Lennard Maloney,Duel,1,0,34.3,24.0,0,0,0
+3895086,For,Odilon Kossonou,Ball Recovery,1,0,62.8,63.9,0,0,0
+3895086,Against,Nikola Dovedan,Ball Recovery,1,1,37.2,59.3,0,0,0
+3895086,For,Odilon Kossonou,Duel,1,1,8.7,24.4,0,0,0
+3895086,For,Exequiel Palacios,Ball Recovery,1,3,46.7,51.6,0,0,0
+3895086,Against,Jan-Niklas Beste,Pass,1,3,42.6,33.9,0,0,0
+3895086,For,Jonathan Tah,Pass,1,3,55.3,50.4,0,0,0
+3895086,For,Lukáš Hrádecký,Ball Recovery,1,6,3.3,31.6,0,0,0
+3895086,Against,Eren Sami Dinkçi,Duel,1,6,43.2,43.3,0,0,0
+3895086,For,Odilon Kossonou,Ball Recovery,1,10,27.8,61.5,0,0,0
+3895086,Against,Omar Haktab Traorè,Pass,1,14,29.8,37.5,0,0,0
+3895086,For,Edmond Fayçal Tapsoba,Pass,1,14,32.9,1.4,0,0,0
+3895086,For,Jeremie Frimpong,Ball Recovery,1,15,27.8,69.9,0,0,0
+3895086,Against,Tim Siersleben,Ball Recovery,1,17,56.1,20.4,0,0,0
+3895086,For,Odilon Kossonou,Pass,1,17,3.3,65.1,0,0,0
+3895086,Against,Lennard Maloney,Duel,1,19,10.9,35.9,0,0,0
+3895086,For,Odilon Kossonou,Ball Recovery,1,20,48.4,58.0,0,0,0
+3895086,Against,Nikola Dovedan,Duel,1,22,4.0,24.3,0,0,0
+3895086,For,Granit Xhaka,Pass,1,23,66.0,9.2,0,0,0
+3895086,For,Edmond Fayçal Tapsoba,Ball Recovery,1,26,33.5,9.8,0,0,0
+3895086,For,Odilon Kossonou,Ball Recovery,1,28,35.5,62.2,0,0,0
+3895086,For,Florian Wirtz,Ball Recovery,1,29,85.2,15.4,0,0,0
+3895086,Against,Nikola Dovedan,Ball Recovery,1,30,31.6,59.6,0,0,0
+3895086,For,Jeremie Frimpong,Ball Recovery,1,32,52.4,71.1,0,0,0
+3895086,Against,Jonas Föhrenbach,Pass,1,32,12.1,17.3,0,0,0
+3895086,For,Granit Xhaka,Pass,1,33,74.2,64.2,2,0.082,0
+3895086,Against,Kevin Müller,Goal Keeper,1,34,1.6,37.4,0,0,0
+3895086,For,Odilon Kossonou,Pass,1,34,49.6,60.9,0,0,0
+3895086,For,Jeremie Frimpong,Ball Recovery,1,38,103.5,70.2,1,0.166,0
+3895086,Against,Omar Haktab Traorè,Ball Recovery,1,38,29.5,70.0,0,0,0
+3895086,Against,Patrick Mainka,Pass,1,43,20.5,54.2,1,0.246,0
+3895086,For,Lukáš Hrádecký,Goal Keeper,1,43,1.9,40.2,0,0,0
+3895086,Against,Tim Siersleben,Pass,1,44,8.9,22.1,0,0,0
+3895086,For,Odilon Kossonou,Ball Recovery,2,47,66.8,71.4,0,0,0
+3895086,Against,Nikola Dovedan,Pass,2,49,13.3,20.9,0,0,0
+3895086,For,Jeremie Frimpong,Ball Recovery,2,49,13.7,51.3,0,0,0
+3895086,Against,Lennard Maloney,Interception,2,49,24.0,48.1,0,0,0
+3895086,For,Álex Grimaldo,Ball Recovery,2,50,56.3,19.6,0,0,0
+3895086,Against,Jan-Niklas Beste,Ball Recovery,2,53,27.7,24.7,0,0,0
+3895086,For,Exequiel Palacios,Interception,2,53,81.8,70.3,0,0,0
+3895086,Against,Patrick Mainka,Pass,2,55,27.0,42.5,0,0,0
+3895086,For,Lukáš Hrádecký,Ball Recovery,2,55,18.4,58.3,0,0,0
+3895086,Against,Kevin Müller,Goal Keeper,2,56,0.9,39.4,0,0,0
+3895086,For,Florian Wirtz,Duel,2,56,93.5,5.9,1,0.091,0
+3895086,For,Odilon Kossonou,Pass,2,57,34.1,39.7,0,0,0
+3895086,Against,Tim Siersleben,Pass,2,57,63.2,24.1,1,0.08,1
+3895086,Against,Nikola Dovedan,Ball Recovery,2,60,33.0,39.1,0,0,0
+3895086,For,Exequiel Palacios,Ball Recovery,2,60,67.2,10.0,0,0,0
+3895086,Against,Patrick Mainka,Pass,2,61,24.2,35.4,0,0,0
+3895086,For,Jonathan Tah,Duel,2,61,49.9,76.1,0,0,0
+3895086,For,Odilon Kossonou,Ball Recovery,2,65,35.3,43.8,0,0,0
+3895086,Against,Omar Haktab Traorè,Interception,2,66,34.9,71.4,0,0,0
+3895086,Against,Jan-Niklas Beste,Duel,2,67,54.6,35.7,0,0,0
+3895086,For,Jonathan Tah,Pass,2,69,33.6,23.9,0,0,0
+3895086,For,Jonas Hofmann,Pass,2,76,33.0,72.7,1,0.052,0
+3895086,For,Granit Xhaka,Ball Recovery,2,76,47.5,33.3,0,0,0
+3895086,For,Edmond Fayçal Tapsoba,Ball Recovery,2,79,29.1,74.6,0,0,0
+3895086,For,Jonathan Tah,Ball Recovery,2,80,27.6,34.2,0,0,0
+3895086,Against,Eren Sami Dinkçi,Ball Recovery,2,80,25.5,44.4,0,0,0
+3895086,Against,Omar Haktab Traorè,Ball Recovery,2,85,37.7,60.7,0,0,0
+3895086,For,Amine Adli,Pass,2,85,42.0,25.8,0,0,0
+3895086,Against,Omar Haktab Traorè,Pass,2,86,76.0,51.6,0,0,0
+3895086,For,Odilon Kossonou,Ball Recovery,2,88,79.2,77.8,0,0,0
+3895086,For,Jonathan Tah,Pass,2,89,46.5,69.7,0,0,0
+3895086,For,Odilon Kossonou,Pass,2,90,54.6,76.1,0,0,0
+3895086,Against,Denis Thomalla,Pass,2,92,35.8,38.6,0,0,0
+3895086,Against,Denis Thomalla,Ball Recovery,2,94,37.5,38.9,0,0,0
+3895086,For,Odilon Kossonou,Interception,2,95,12.2,58.3,0,0,0
+3895086,Against,Patrick Mainka,Ball Recovery,2,95,54.8,23.2,0,0,0
+3895095,Against,Edimilson Fernandes,Interception,1,7,28.5,36.2,0,0,0
+3895095,For,Exequiel Palacios,Ball Recovery,1,7,91.5,52.3,0,0,0
+3895095,For,Odilon Kossonou,Ball Recovery,1,9,41.2,39.5,0,0,0
+3895095,Against,Danny da Costa,Ball Recovery,1,9,41.7,77.1,0,0,0
+3895095,For,Edmond Fayçal Tapsoba,Ball Recovery,1,10,58.0,2.4,0,0,0
+3895095,Against,Leandro Barreiro,Duel,1,10,46.9,62.7,0,0,0
+3895095,For,Exequiel Palacios,Ball Recovery,1,11,32.8,48.6,0,0,0
+3895095,For,Lukáš Hrádecký,Ball Recovery,1,16,21.5,51.3,0,0,0
+3895095,Against,Lee Jae-Sung,Ball Recovery,1,19,66.6,27.6,0,0,0
+3895095,For,Lukáš Hrádecký,Ball Recovery,1,20,2.9,37.8,0,0,0
+3895095,Against,Sepp van den Berg,Ball Recovery,1,22,83.1,70.9,0,0,0
+3895095,For,Álex Grimaldo,Ball Recovery,1,22,7.1,16.6,0,0,0
+3895095,Against,Leandro Barreiro,Pass,1,24,38.8,42.9,1,0.041,0
+3895095,For,Lukáš Hrádecký,Goal Keeper,1,24,1.8,39.9,0,0,0
+3895095,Against,Robin Zentner,Ball Recovery,1,27,9.2,49.8,0,0,0
+3895095,For,Odilon Kossonou,Pass,1,27,47.7,35.7,0,0,0
+3895095,Against,Robin Zentner,Ball Recovery,1,28,2.2,58.2,0,0,0
+3895095,For,Álex Grimaldo,Ball Recovery,1,30,14.6,58.7,0,0,0
+3895095,Against,Robin Zentner,Ball Recovery,1,32,11.4,36.5,0,0,0
+3895095,Against,Edimilson Fernandes,Interception,1,35,9.2,14.8,0,0,0
+3895095,For,Lukáš Hrádecký,Ball Recovery,1,36,3.4,32.6,0,0,0
+3895095,Against,Edimilson Fernandes,Interception,1,38,19.0,20.4,0,0,0
+3895095,For,Álex Grimaldo,Ball Recovery,1,39,67.9,10.5,0,0,0
+3895095,Against,Anthony Caci,Ball Recovery,1,41,21.0,18.6,0,0,0
+3895095,For,Jonathan Tah,Ball Recovery,1,45,49.6,54.6,0,0,0
+3895095,Against,Danny da Costa,Ball Recovery,1,45,43.2,74.3,0,0,0
+3895095,For,Álex Grimaldo,Pass,1,45,62.0,6.8,0,0,0
+3895095,For,Edmond Fayçal Tapsoba,Pass,2,45,18.0,20.5,0,0,0
+3895095,Against,Edimilson Fernandes,Ball Recovery,2,45,3.1,24.0,0,0,0
+3895095,Against,Danny da Costa,Pass,2,46,63.1,67.1,0,0,0
+3895095,For,Florian Wirtz,Ball Recovery,2,47,15.2,37.3,0,0,0
+3895095,Against,Dominik Kohr,Pass,2,48,56.3,68.9,0,0,0
+3895095,For,Victor Boniface,Pass,2,48,50.8,6.2,0,0,0
+3895095,Against,Lee Jae-Sung,Ball Recovery,2,48,50.1,27.8,0,0,0
+3895095,For,Exequiel Palacios,Ball Recovery,2,49,36.2,9.4,0,0,0
+3895095,For,Edmond Fayçal Tapsoba,Pass,2,49,42.1,53.4,0,0,0
+3895095,Against,Sepp van den Berg,Pass,2,50,33.5,41.0,0,0,0
+3895095,For,Florian Wirtz,Ball Recovery,2,50,57.5,54.0,0,0,0
+3895095,Against,Lee Jae-Sung,Ball Recovery,2,54,56.1,6.5,0,0,0
+3895095,Against,Leandro Barreiro,Pass,2,56,35.2,24.7,0,0,0
+3895095,For,Jeremie Frimpong,Duel,2,56,27.4,76.6,0,0,0
+3895095,For,Lukáš Hrádecký,Ball Recovery,2,60,13.2,57.1,0,0,0
+3895095,Against,Dominik Kohr,Interception,2,60,71.3,67.1,0,0,0
+3895095,For,Edmond Fayçal Tapsoba,Ball Recovery,2,63,7.5,15.3,0,0,0
+3895095,Against,Stefan Bell,Pass,2,63,65.1,72.7,0,0,0
+3895095,For,Exequiel Palacios,Pass,2,64,54.0,21.0,1,0.124,1
+3895095,Against,Brajan Gruda,Ball Recovery,2,67,22.7,71.1,0,0,0
+3895095,Against,Stefan Bell,Pass,2,70,38.6,37.5,0,0,0
+3895095,For,Odilon Kossonou,Interception,2,71,58.2,54.8,0,0,0
+3895095,For,Álex Grimaldo,Interception,2,73,13.8,33.8,1,0.489,0
+3895095,Against,Tom Krauß,Interception,2,75,49.5,28.4,0,0,0
+3895095,Against,Tom Krauß,Pass,2,80,59.3,64.4,0,0,0
+3895095,For,Álex Grimaldo,Ball Recovery,2,80,48.5,4.9,0,0,0
+3895095,For,Exequiel Palacios,Pass,2,84,38.3,24.7,0,0,0
+3895095,Against,Sepp van den Berg,Pass,2,90,54.3,14.9,0,0,0
+3895095,Against,Sepp van den Berg,Pass,2,92,33.8,11.5,0,0,0
+3895095,For,Exequiel Palacios,Ball Recovery,2,92,54.0,51.9,0,0,0
+3895095,Against,Leandro Barreiro,Ball Recovery,2,93,18.6,25.3,0,0,0
+3895095,For,Josip Stanišić,Pass,2,93,26.5,62.3,0,0,0
+3895107,For,Jonathan Tah,Pass,1,0,40.7,57.4,0,0,0
+3895107,Against,Dejan Ljubicic,Pass,1,1,60.0,23.2,0,0,0
+3895107,For,Jonas Hofmann,Ball Recovery,1,1,21.8,49.2,0,0,0
+3895107,For,Lukáš Hrádecký,Ball Recovery,1,2,16.1,20.0,0,0,0
+3895107,Against,Julian Chabot,Ball Recovery,1,3,15.0,46.1,0,0,0
+3895107,For,Granit Xhaka,Ball Recovery,1,4,50.9,68.1,0,0,0
+3895107,Against,Denis Huseinbašić,Duel,1,4,56.8,77.6,0,0,0
+3895107,For,Granit Xhaka,Pass,1,5,22.1,47.5,0,0,0
+3895107,For,Lukáš Hrádecký,Ball Recovery,1,8,10.3,48.2,0,0,0
+3895107,Against,Rasmus Carstensen,Duel,1,8,62.2,73.7,0,0,0
+3895107,For,Álex Grimaldo,Interception,1,11,52.8,4.3,0,0,0
+3895107,For,Edmond Fayçal Tapsoba,Ball Recovery,1,13,38.6,3.6,0,0,0
+3895107,Against,Marvin Schwäbe,Ball Recovery,1,14,9.6,42.1,0,0,0
+3895107,For,Edmond Fayçal Tapsoba,Interception,1,14,61.4,2.3,1,0.056,0
+3895107,For,Odilon Kossonou,Ball Recovery,1,16,28.5,71.4,0,0,0
+3895107,Against,Faride Alidou,Ball Recovery,1,17,73.3,52.6,0,0,0
+3895107,For,Jonathan Tah,Pass,1,17,42.1,22.5,0,0,0
+3895107,For,Edmond Fayçal Tapsoba,Pass,1,23,66.4,2.5,0,0,0
+3895107,Against,Julian Chabot,Ball Recovery,1,25,58.0,13.7,0,0,0
+3895107,Against,Julian Chabot,Pass,1,27,12.3,16.3,0,0,0
+3895107,For,Lukáš Hrádecký,Pass,1,27,35.2,59.3,0,0,0
+3895107,For,Granit Xhaka,Ball Recovery,1,29,72.1,67.3,0,0,0
+3895107,For,Edmond Fayçal Tapsoba,Pass,1,33,62.5,3.8,0,0,0
+3895107,For,Odilon Kossonou,Interception,1,33,66.3,58.9,0,0,0
+3895107,Against,Eric Martel,Ball Recovery,1,39,44.3,16.8,0,0,0
+3895107,For,Lukáš Hrádecký,Pass,1,39,14.5,41.8,0,0,0
+3895107,Against,Marvin Schwäbe,Ball Recovery,1,41,2.4,32.3,0,0,0
+3895107,Against,Denis Huseinbašić,Pass,1,45,64.8,72.2,0,0,0
+3895107,For,Lukáš Hrádecký,Goal Keeper,1,46,1.0,41.2,0,0,0
+3895107,Against,Rasmus Carstensen,Duel,1,47,11.2,59.0,0,0,0
+3895107,Against,Timo Hübers,Pass,2,45,25.1,51.9,0,0,0
+3895107,For,Edmond Fayçal Tapsoba,Ball Recovery,2,45,48.4,38.5,0,0,0
+3895107,Against,Rasmus Carstensen,Ball Recovery,2,46,39.6,71.6,0,0,0
+3895107,For,Exequiel Palacios,Ball Recovery,2,46,70.2,32.5,1,0.052,0
+3895107,For,Odilon Kossonou,Ball Recovery,2,48,49.7,68.4,0,0,0
+3895107,Against,Denis Huseinbašić,Pass,2,48,67.4,38.9,0,0,0
+3895107,Against,Julian Chabot,Interception,2,48,37.9,56.2,0,0,0
+3895107,For,Jeremie Frimpong,Pass,2,49,69.1,75.7,0,0,0
+3895107,Against,Faride Alidou,Duel,2,51,37.3,60.0,0,0,0
+3895107,For,Victor Boniface,Ball Recovery,2,53,74.1,9.4,1,0.383,0
+3895107,Against,Marvin Schwäbe,Goal Keeper,2,53,8.4,37.1,0,0,0
+3895107,For,Odilon Kossonou,Duel,2,53,8.0,72.5,0,0,0
+3895107,For,Álex Grimaldo,Ball Recovery,2,56,87.3,22.2,0,0,0
+3895107,For,Exequiel Palacios,Ball Recovery,2,57,67.0,68.0,0,0,0
+3895107,Against,Julian Chabot,Ball Recovery,2,62,27.7,34.2,0,0,0
+3895107,Against,Dejan Ljubicic,Pass,2,63,56.1,66.0,0,0,0
+3895107,Against,Leart Paqarada,Ball Recovery,2,64,11.2,23.0,0,0,0
+3895107,For,Jonas Hofmann,Ball Recovery,2,67,86.7,63.1,1,0.282,0
+3895107,Against,Denis Huseinbašić,Ball Recovery,2,73,61.2,54.9,0,0,0
+3895107,Against,Dejan Ljubicic,Interception,2,75,22.1,53.4,0,0,0
+3895107,Against,Max Finkgräfe,Ball Recovery,2,77,94.2,14.1,0,0,0
+3895107,For,Amine Adli,Pass,2,77,20.1,34.2,1,0.432,0
+3895107,Against,Marvin Schwäbe,Ball Recovery,2,81,2.4,45.9,0,0,0
+3895107,For,Álex Grimaldo,Pass,2,82,59.7,13.0,0,0,0
+3895107,Against,Marvin Schwäbe,Ball Recovery,2,83,2.8,45.7,0,0,0
+3895107,For,Exequiel Palacios,Ball Recovery,2,84,57.8,18.6,0,0,0
+3895107,Against,Timo Hübers,Pass,2,84,8.8,60.5,0,0,0
+3895107,For,Lukáš Hrádecký,Goal Keeper,2,85,1.2,41.9,0,0,0
+3895107,Against,Max Finkgräfe,Ball Recovery,2,85,56.1,28.2,0,0,0
+3895107,For,Odilon Kossonou,Ball Recovery,2,86,22.5,65.8,0,0,0
+3895107,Against,Julian Chabot,Interception,2,88,35.6,38.4,0,0,0
+3895107,For,Odilon Kossonou,Ball Recovery,2,90,8.6,76.1,0,0,0
+3895113,Against,Maxence Lacroix,Pass,1,4,29.9,19.6,0,0,0
+3895113,For,Granit Xhaka,Pass,1,5,35.1,25.2,0,0,0
+3895113,Against,Sebastiaan Bornauw,Pass,1,5,40.1,71.6,0,0,0
+3895113,For,Edmond Fayçal Tapsoba,Interception,1,6,53.2,53.1,0,0,0
+3895113,For,Jeremie Frimpong,Ball Recovery,1,8,26.9,10.6,0,0,0
+3895113,Against,Joakim Maehle,Pass,1,8,29.9,27.1,0,0,0
+3895113,Against,Maxence Lacroix,Ball Recovery,1,9,67.1,10.9,0,0,0
+3895113,Against,Moritz Jenz,Duel,1,10,35.8,38.2,0,0,0
+3895113,For,Exequiel Palacios,Pass,1,11,25.8,24.4,1,0.402,1
+3895113,For,Granit Xhaka,Pass,1,13,26.4,45.6,0,0,0
+3895113,Against,Moritz Jenz,Pass,1,13,55.2,62.6,1,0.192,0
+3895113,Against,Bote Baku,Ball Recovery,1,16,82.8,61.4,0,0,0
+3895113,Against,Maximilian Arnold,Pass,1,17,43.9,41.5,0,0,0
+3895113,For,Jeremie Frimpong,Duel,1,17,77.2,38.8,0,0,0
+3895113,For,Jonathan Tah,Pass,1,20,33.0,22.1,0,0,0
+3895113,Against,Pavao Pervan,Ball Recovery,1,23,11.5,23.5,0,0,0
+3895113,Against,Mattias Svanberg,Pass,1,24,81.5,25.4,0,0,0
+3895113,For,Jeremie Frimpong,Ball Recovery,1,24,33.9,48.9,0,0,0
+3895113,Against,Pavao Pervan,Goal Keeper,1,26,1.4,42.4,0,0,0
+3895113,For,Amine Adli,Ball Recovery,1,28,69.4,2.8,0,0,0
+3895113,Against,Moritz Jenz,Pass,1,28,27.0,38.4,0,0,0
+3895113,For,Lukáš Hrádecký,Ball Recovery,1,29,3.5,48.1,0,0,0
+3895113,For,Edmond Fayçal Tapsoba,Interception,1,31,40.7,26.8,0,0,0
+3895113,For,Josip Stanišić,Pass,1,32,74.3,30.7,0,0,0
+3895113,Against,Yannick Gerhardt,Ball Recovery,1,32,42.6,55.3,0,0,0
+3895113,For,Granit Xhaka,Ball Recovery,1,33,14.1,30.4,0,0,0
+3895113,Against,Maximilian Arnold,Interception,1,33,65.1,71.7,0,0,0
+3895113,For,Jeremie Frimpong,Pass,1,35,11.6,61.1,0,0,0
+3895113,Against,Jonas Wind,Ball Recovery,1,36,51.4,8.1,0,0,0
+3895113,For,Lukáš Hrádecký,Goal Keeper,1,37,2.9,36.9,0,0,0
+3895113,Against,Bote Baku,Duel,1,37,87.7,61.4,1,0.036,0
+3895113,For,Lukáš Hrádecký,Ball Recovery,1,38,2.4,53.5,0,0,0
+3895113,Against,Tiago Tomás,Ball Recovery,1,38,95.3,75.4,1,0.066,0
+3895113,For,Exequiel Palacios,Pass,1,44,53.9,25.1,0,0,0
+3895113,Against,Yannick Gerhardt,Interception,1,46,53.4,41.7,0,0,0
+3895113,For,Jonathan Tah,Duel,1,46,13.4,51.4,0,0,0
+3895113,Against,Maxence Lacroix,Pass,2,47,20.4,22.3,0,0,0
+3895113,Against,Moritz Jenz,Pass,2,48,11.7,37.9,0,0,0
+3895113,For,Jeremie Frimpong,Interception,2,48,45.5,57.5,0,0,0
+3895113,Against,Pavao Pervan,Goal Keeper,2,52,1.2,36.9,0,0,0
+3895113,For,Álex Grimaldo,Pass,2,54,43.0,7.7,0,0,0
+3895113,Against,Mattias Svanberg,Ball Recovery,2,55,43.3,51.2,0,0,0
+3895113,For,Edmond Fayçal Tapsoba,Pass,2,56,56.3,18.1,0,0,0
+3895113,Against,Bote Baku,Pass,2,57,71.3,65.6,0,0,0
+3895113,For,Lukáš Hrádecký,Ball Recovery,2,58,7.6,40.4,0,0,0
+3895113,Against,Maximilian Arnold,Pass,2,59,10.8,23.6,0,0,0
+3895113,For,Álex Grimaldo,Pass,2,60,67.1,39.8,0,0,0
+3895113,For,Jonathan Tah,Ball Recovery,2,61,26.9,66.6,0,0,0
+3895113,Against,Maximilian Arnold,Block,2,61,11.1,43.7,0,0,0
+3895113,For,Álex Grimaldo,Pass,2,62,38.7,16.5,0,0,0
+3895113,Against,Pavao Pervan,Ball Recovery,2,63,11.0,44.4,0,0,0
+3895113,For,Granit Xhaka,Ball Recovery,2,64,13.7,37.3,0,0,0
+3895113,Against,Amin Sarr,Pass,2,66,44.3,9.6,0,0,0
+3895113,For,Álex Grimaldo,Ball Recovery,2,69,18.6,9.5,0,0,0
+3895113,Against,Pavao Pervan,Ball Recovery,2,71,2.4,27.5,0,0,0
+3895113,For,Exequiel Palacios,Ball Recovery,2,71,38.1,26.8,0,0,0
+3895113,Against,Bote Baku,Interception,2,72,21.5,47.6,0,0,0
+3895113,For,Álex Grimaldo,Interception,2,72,38.5,15.7,0,0,0
+3895113,Against,Moritz Jenz,Pass,2,72,52.0,47.7,1,0.029,0
+3895113,Against,Sebastiaan Bornauw,Pass,2,73,65.3,65.4,0,0,0
+3895113,For,Josip Stanišić,Ball Recovery,2,73,11.7,42.3,0,0,0
+3895113,For,Jonathan Tah,Pass,2,78,28.9,69.8,0,0,0
+3895113,Against,Kevin Paredes,Duel,2,79,40.5,65.3,0,0,0
+3895113,For,Lukáš Hrádecký,Goal Keeper,2,80,2.6,38.5,0,0,0
+3895113,Against,Maximilian Arnold,Ball Recovery,2,83,65.3,18.1,0,0,0
+3895113,For,Jonathan Tah,Ball Recovery,2,83,45.9,46.0,0,0,0
+3895113,Against,Kevin Paredes,Ball Recovery,2,85,39.5,55.9,0,0,0
+3895113,For,Álex Grimaldo,Duel,2,85,41.8,15.7,0,0,0
+3895113,For,Granit Xhaka,Ball Recovery,2,86,78.5,64.6,1,0.052,0
+3895113,Against,Lovro Majer,Ball Recovery,2,88,74.0,63.3,0,0,0
+3895113,For,Nathan Tella,Pass,2,88,33.9,63.8,0,0,0
+3895113,Against,Maximilian Arnold,Interception,2,88,30.0,43.1,0,0,0
+3895113,For,Nadiem Amiri,Ball Recovery,2,89,25.5,21.3,0,0,0
+3895113,Against,Bote Baku,Pass,2,90,15.7,73.5,0,0,0
+3895113,For,Jonathan Tah,Ball Recovery,2,90,56.5,13.3,0,0,0
+3895113,For,Lukáš Hrádecký,Goal Keeper,2,92,2.2,40.9,0,0,0
+3895121,For,Álex Grimaldo,Ball Recovery,1,1,19.3,17.5,0,0,0
+3895121,Against,Nicolas Höfler,Ball Recovery,1,1,36.9,67.3,0,0,0
+3895121,For,Jonathan Tah,Pass,1,2,25.8,26.7,0,0,0
+3895121,For,Edmond Fayçal Tapsoba,Pass,1,5,43.1,23.1,0,0,0
+3895121,Against,Noah Atubolu,Pass,1,5,21.4,54.3,0,0,0
+3895121,For,Edmond Fayçal Tapsoba,Pass,1,6,42.9,26.0,0,0,0
+3895121,For,Jonathan Tah,Pass,1,7,54.0,57.6,0,0,0
+3895121,For,Odilon Kossonou,Pass,1,14,53.4,44.8,0,0,0
+3895121,Against,Ritsu Doan,Interception,1,15,19.2,69.8,0,0,0
+3895121,For,Granit Xhaka,Ball Recovery,1,15,74.8,11.9,1,0.016,0
+3895121,For,Jonathan Tah,Pass,1,16,29.6,59.9,0,0,0
+3895121,For,Edmond Fayçal Tapsoba,Ball Recovery,1,17,49.5,11.7,0,0,0
+3895121,For,Odilon Kossonou,Ball Recovery,1,19,27.8,54.4,0,0,0
+3895121,For,Jonas Hofmann,Ball Recovery,1,21,24.1,43.9,0,0,0
+3895121,Against,Noah Atubolu,Ball Recovery,1,22,2.3,24.5,0,0,0
+3895121,For,Jonathan Tah,Pass,1,23,57.2,53.2,0,0,0
+3895121,For,Lukáš Hrádecký,Goal Keeper,1,26,2.0,43.0,0,0,0
+3895121,Against,Noah Atubolu,Ball Recovery,1,32,2.2,23.9,0,0,0
+3895121,For,Victor Boniface,Ball Recovery,1,32,65.5,12.9,0,0,0
+3895121,For,Edmond Fayçal Tapsoba,Ball Recovery,1,35,56.9,70.2,0,0,0
+3895121,Against,Noah Atubolu,Ball Recovery,1,39,2.8,26.3,0,0,0
+3895121,For,Exequiel Palacios,Ball Recovery,1,40,26.7,16.4,0,0,0
+3895121,Against,Ritsu Doan,Duel,1,41,6.6,72.3,0,0,0
+3895121,For,Jonathan Tah,Ball Recovery,1,42,61.9,41.1,0,0,0
+3895121,Against,Kiliann Sildillia,Duel,1,43,1.8,53.8,0,0,0
+3895121,For,Exequiel Palacios,Ball Recovery,1,43,78.7,13.2,0,0,0
+3895121,For,Lukáš Hrádecký,Goal Keeper,1,45,3.4,36.0,0,0,0
+3895121,For,Jeremie Frimpong,Pass,2,45,11.5,47.7,0,0,0
+3895121,For,Jonathan Tah,Pass,2,51,31.4,36.8,0,0,0
+3895121,Against,Matthias Ginter,Pass,2,51,25.3,43.0,0,0,0
+3895121,For,Exequiel Palacios,Pass,2,52,58.7,44.8,0,0,0
+3895121,Against,Merlin Röhl,Ball Recovery,2,52,64.6,35.9,0,0,0
+3895121,Against,Maximilian Eggestein,Pass,2,55,12.2,38.9,0,0,0
+3895121,For,Jeremie Frimpong,Interception,2,56,86.6,66.9,0,0,0
+3895121,Against,Vincenzo Grifo,Duel,2,57,12.3,9.1,0,0,0
+3895121,For,Exequiel Palacios,Ball Recovery,2,61,20.9,39.3,0,0,0
+3895121,Against,Kiliann Sildillia,Ball Recovery,2,61,32.3,60.3,0,0,0
+3895121,For,Lukáš Hrádecký,Ball Recovery,2,62,11.7,31.6,0,0,0
+3895121,Against,Merlin Röhl,50/50,2,63,49.7,14.6,0,0,0
+3895121,For,Granit Xhaka,Ball Recovery,2,65,40.4,3.1,1,0.299,0
+3895121,For,Jeremie Frimpong,Ball Recovery,2,66,30.3,72.5,0,0,0
+3895121,Against,Lucas Höler,Ball Recovery,2,68,41.9,69.4,0,0,0
+3895121,Against,Merlin Röhl,Ball Recovery,2,70,34.1,14.5,0,0,0
+3895121,For,Victor Boniface,Ball Recovery,2,73,58.8,18.9,1,0.049,0
+3895121,Against,Nicolas Höfler,Duel,2,76,23.9,16.9,0,0,0
+3895121,For,Florian Wirtz,Ball Recovery,2,77,57.4,6.8,0,0,0
+3895121,For,Edmond Fayçal Tapsoba,Ball Recovery,2,81,52.0,36.7,0,0,0
+3895121,Against,Lukas Kübler,Ball Recovery,2,81,9.7,36.5,0,0,0
+3895121,Against,Matthias Ginter,Pass,2,83,61.0,70.2,0,0,0
+3895121,For,Victor Boniface,Ball Recovery,2,84,41.1,39.3,0,0,0
+3895121,For,Lukáš Hrádecký,Ball Recovery,2,85,0.5,56.7,0,0,0
+3895121,Against,Kiliann Sildillia,Ball Recovery,2,87,90.6,77.6,0,0,0
+3895121,For,Lukáš Hrádecký,Ball Recovery,2,88,4.9,45.6,0,0,0
+3895121,Against,Noah Weißhaupt,Ball Recovery,2,91,48.5,35.1,0,0,0
+3895121,Against,Lucas Höler,Pass,2,92,46.7,26.5,0,0,0
+3895121,For,Nathan Tella,Pass,2,95,66.6,71.2,0,0,0
+3895134,For,Álex Grimaldo,Ball Recovery,1,0,3.3,12.0,0,0,0
+3895134,Against,Oliver Baumann,Ball Recovery,1,0,3.4,37.3,0,0,0
+3895134,For,Granit Xhaka,Pass,1,0,63.4,27.6,0,0,0
+3895134,For,Jonathan Tah,Pass,1,1,30.0,67.9,0,0,0
+3895134,Against,Marius Bülter,Interception,1,1,75.2,11.8,0,0,0
+3895134,For,Granit Xhaka,Ball Recovery,1,3,39.6,61.0,0,0,0
+3895134,Against,Marius Bülter,Pass,1,3,35.4,42.1,0,0,0
+3895134,For,Lukáš Hrádecký,Ball Recovery,1,4,12.9,37.7,0,0,0
+3895134,For,Edmond Fayçal Tapsoba,Pass,1,5,54.0,56.5,0,0,0
+3895134,Against,Wout Weghorst,Pass,1,7,43.1,17.1,0,0,0
+3895134,For,Edmond Fayçal Tapsoba,Pass,1,7,46.9,15.4,0,0,0
+3895134,For,Granit Xhaka,Duel,1,9,75.1,62.0,1,0.079,0
+3895134,Against,Marius Bülter,Ball Recovery,1,11,83.2,29.2,1,0.006,0
+3895134,For,Lukáš Hrádecký,Goal Keeper,1,13,2.6,37.1,0,0,0
+3895134,Against,Anton Stach,Pass,1,15,21.6,25.0,0,0,0
+3895134,For,Granit Xhaka,Pass,1,16,25.6,26.1,0,0,0
+3895134,Against,Ozan Kabak,Pass,1,16,67.8,57.4,0,0,0
+3895134,For,Lukáš Hrádecký,Ball Recovery,1,17,5.1,43.5,0,0,0
+3895134,Against,Robert Skov,Ball Recovery,1,18,14.0,41.9,0,0,0
+3895134,Against,Kevin Vogt,Ball Recovery,1,19,35.5,31.7,0,0,0
+3895134,For,Victor Boniface,Ball Recovery,1,20,49.5,49.2,0,0,0
+3895134,Against,Kevin Akpoguma,Ball Recovery,1,23,63.3,43.9,0,0,0
+3895134,For,Jonathan Tah,Pass,1,23,34.7,30.6,0,0,0
+3895134,For,Edmond Fayçal Tapsoba,Duel,1,25,15.6,71.4,0,0,0
+3895134,Against,Oliver Baumann,Ball Recovery,1,25,2.5,32.0,0,0,0
+3895134,For,Lukáš Hrádecký,Ball Recovery,1,26,6.6,28.5,0,0,0
+3895134,Against,Grischa Prömel,Pass,1,27,9.4,38.7,0,0,0
+3895134,Against,Finn Ole Becker,Ball Recovery,1,30,78.0,42.9,0,0,0
+3895134,For,Jeremie Frimpong,Ball Recovery,1,30,15.7,74.3,0,0,0
+3895134,Against,Kevin Akpoguma,Pass,1,33,15.0,34.5,0,0,0
+3895134,For,Granit Xhaka,Ball Recovery,1,35,13.8,27.3,1,0.107,0
+3895134,For,Jonathan Tah,Ball Recovery,1,36,40.7,48.1,0,0,0
+3895134,Against,Grischa Prömel,Pass,1,39,22.2,15.1,0,0,0
+3895134,Against,Anton Stach,Ball Recovery,1,41,28.3,32.4,0,0,0
+3895134,For,Jonathan Tah,Ball Recovery,1,47,33.4,37.2,0,0,0
+3895134,Against,Ozan Kabak,Pass,2,45,27.0,44.9,0,0,0
+3895134,For,Exequiel Palacios,Ball Recovery,2,45,58.0,45.3,0,0,0
+3895134,For,Exequiel Palacios,Pass,2,46,75.5,66.7,0,0,0
+3895134,Against,Grischa Prömel,Pass,2,46,30.1,7.3,0,0,0
+3895134,For,Florian Wirtz,Pass,2,46,20.6,34.3,0,0,0
+3895134,Against,Anton Stach,Pass,2,46,91.5,56.2,0,0,0
+3895134,Against,Kevin Akpoguma,Pass,2,47,50.9,11.4,0,0,0
+3895134,For,Victor Boniface,Ball Recovery,2,47,50.3,17.0,0,0,0
+3895134,Against,Anton Stach,Ball Recovery,2,51,43.4,26.3,0,0,0
+3895134,For,Edmond Fayçal Tapsoba,Ball Recovery,2,52,20.6,15.5,0,0,0
+3895134,Against,Finn Ole Becker,Ball Recovery,2,53,33.4,50.3,1,0.062,0
+3895134,For,Lukáš Hrádecký,Goal Keeper,2,53,1.8,37.6,0,0,0
+3895134,Against,Marius Bülter,Ball Recovery,2,56,29.6,8.8,0,0,0
+3895134,For,Jonathan Tah,Ball Recovery,2,64,55.4,44.6,0,0,0
+3895134,Against,Marius Bülter,Pass,2,66,32.3,38.1,0,0,0
+3895134,For,Edmond Fayçal Tapsoba,Ball Recovery,2,66,39.4,39.1,0,0,0
+3895134,Against,Oliver Baumann,Goal Keeper,2,66,2.4,41.6,0,0,0
+3895134,Against,Kevin Akpoguma,Pass,2,67,64.3,14.8,0,0,0
+3895134,Against,Robert Skov,Duel,2,71,54.7,42.5,0,0,0
+3895134,For,Granit Xhaka,Pass,2,73,33.8,56.9,0,0,0
+3895134,Against,Robert Skov,Ball Recovery,2,74,36.8,41.1,0,0,0
+3895134,For,Álex Grimaldo,Ball Recovery,2,75,18.4,34.8,0,0,0
+3895134,Against,Grischa Prömel,Pass,2,75,14.0,31.2,0,0,0
+3895134,For,Álex Grimaldo,Ball Recovery,2,75,40.2,17.9,0,0,0
+3895134,Against,Robert Skov,Duel,2,77,22.2,39.0,0,0,0
+3895134,Against,Ihlas Bebou,Pass,2,82,50.1,78.9,0,0,0
+3895134,Against,Ozan Kabak,Ball Recovery,2,83,50.4,25.0,0,0,0
+3895134,For,Álex Grimaldo,Ball Recovery,2,84,23.0,10.7,0,0,0
+3895134,Against,Ihlas Bebou,Pass,2,84,64.1,61.4,0,0,0
+3895134,For,Robert Andrich,Pass,2,85,13.1,24.5,0,0,0
+3895134,Against,Anton Stach,Ball Recovery,2,86,27.6,51.7,0,0,0
+3895134,For,Josip Stanišić,Pass,2,86,14.9,70.1,1,0.084,0
+3895134,For,Exequiel Palacios,Ball Recovery,2,89,26.2,14.6,0,0,0
+3895134,For,Adam Hložek,Duel,2,90,62.9,68.2,0,0,0
+3895134,Against,Anton Stach,Duel,2,91,35.2,7.2,0,0,0
+3895134,For,Josip Stanišić,Interception,2,93,7.4,67.8,0,0,0
+3895134,Against,Bambasé Conté,Duel,2,94,3.2,2.8,0,0,0
+3895139,Against,Alex Král,Pass,1,0,43.3,61.3,0,0,0
+3895139,For,Jeremie Frimpong,Pass,1,3,42.8,64.8,0,0,0
+3895139,Against,Diogo Leite,Pass,1,4,15.5,21.7,0,0,0
+3895139,For,Jonathan Tah,Pass,1,4,69.2,60.5,0,0,0
+3895139,Against,Leonardo Bonucci,Duel,1,4,25.5,38.9,0,0,0
+3895139,For,Jonathan Tah,Duel,1,4,72.1,58.7,0,0,0
+3895139,For,Piero Hincapié,Pass,1,6,76.1,6.2,0,0,0
+3895139,Against,Alex Král,Ball Recovery,1,6,35.7,54.4,0,0,0
+3895139,For,Piero Hincapié,Pass,1,6,69.6,4.7,0,0,0
+3895139,Against,Leonardo Bonucci,Ball Recovery,1,7,24.1,27.6,0,0,0
+3895139,For,Piero Hincapié,Pass,1,10,6.4,21.4,0,0,0
+3895139,Against,Diogo Leite,Pass,1,10,25.5,34.5,0,0,0
+3895139,For,Granit Xhaka,Duel,1,10,78.4,63.8,1,0.13,0
+3895139,For,Jonas Hofmann,Ball Recovery,1,12,65.5,71.7,0,0,0
+3895139,Against,Leonardo Bonucci,Pass,1,13,14.0,47.9,0,0,0
+3895139,For,Odilon Kossonou,Duel,1,13,43.4,36.7,0,0,0
+3895139,Against,Aïssa Laïdouni,Ball Recovery,1,17,28.9,70.6,0,0,0
+3895139,For,Jonas Hofmann,Pass,1,19,49.3,60.7,0,0,0
+3895139,Against,Jérôme Roussillon,Duel,1,19,4.8,13.1,0,0,0
+3895139,Against,Paul Jaeckel,Pass,1,21,32.4,58.2,0,0,0
+3895139,For,Odilon Kossonou,Pass,1,21,38.3,64.1,0,0,0
+3895139,Against,Aïssa Laïdouni,Pass,1,21,32.3,17.7,0,0,0
+3895139,For,Odilon Kossonou,Pass,1,22,77.8,61.7,0,0,0
+3895139,Against,David Datro Fofana,Duel,1,25,35.8,26.7,0,0,0
+3895139,For,Florian Wirtz,Ball Recovery,1,25,71.7,14.8,1,0.361,0
+3895139,Against,Josip Juranović,Interception,1,26,26.6,16.9,0,0,0
+3895139,For,Granit Xhaka,Ball Recovery,1,28,61.3,13.1,0,0,0
+3895139,Against,Sheraldo Becker,Ball Recovery,1,29,25.0,28.4,0,0,0
+3895139,For,Odilon Kossonou,Ball Recovery,1,29,75.4,62.2,0,0,0
+3895139,For,Lukáš Hrádecký,Ball Recovery,1,30,16.4,46.7,0,0,0
+3895139,Against,Robin Knoche,Pass,1,30,25.1,34.4,0,0,0
+3895139,For,Lukáš Hrádecký,Pass,1,30,12.1,20.2,0,0,0
+3895139,Against,Aïssa Laïdouni,Duel,1,31,39.2,49.4,0,0,0
+3895139,For,Florian Wirtz,Pass,1,31,76.2,13.7,0,0,0
+3895139,Against,Aïssa Laïdouni,Pass,1,31,40.5,28.4,0,0,0
+3895139,For,Granit Xhaka,Ball Recovery,1,32,21.4,64.1,0,0,0
+3895139,For,Odilon Kossonou,Pass,1,32,65.7,33.6,0,0,0
+3895139,Against,Aïssa Laïdouni,Ball Recovery,1,34,19.0,35.8,0,0,0
+3895139,For,Álex Grimaldo,Pass,1,35,77.8,6.0,0,0,0
+3895139,For,Odilon Kossonou,Ball Recovery,1,39,49.4,45.4,0,0,0
+3895139,Against,Alex Král,Pass,1,40,48.6,33.9,0,0,0
+3895139,Against,David Datro Fofana,Pass,1,42,49.6,26.1,0,0,0
+3895139,For,Lukáš Hrádecký,Goal Keeper,1,42,0.9,36.5,0,0,0
+3895139,For,Florian Wirtz,Interception,1,44,51.8,42.0,1,0.151,0
+3895139,Against,Sheraldo Becker,Ball Recovery,1,45,36.8,10.5,0,0,0
+3895139,For,Jeremie Frimpong,Pass,1,45,31.1,71.9,0,0,0
+3895139,Against,Diogo Leite,Pass,1,45,69.6,8.2,0,0,0
+3895139,For,Odilon Kossonou,Pass,2,45,37.2,73.9,0,0,0
+3895139,Against,Frederik Rønnow,Ball Recovery,2,45,15.6,28.8,0,0,0
+3895139,For,Granit Xhaka,Ball Recovery,2,46,42.3,51.2,0,0,0
+3895139,Against,Janik Haberer,Pass,2,47,34.5,62.9,0,0,0
+3895139,Against,Diogo Leite,Ball Recovery,2,51,61.6,33.4,0,0,0
+3895139,For,Lukáš Hrádecký,Ball Recovery,2,51,3.8,48.4,0,0,0
+3895139,Against,Diogo Leite,Interception,2,52,37.3,4.9,0,0,0
+3895139,For,Lukáš Hrádecký,Goal Keeper,2,52,1.7,42.2,0,0,0
+3895139,Against,Diogo Leite,Ball Recovery,2,53,34.8,40.2,0,0,0
+3895139,For,Jeremie Frimpong,Pass,2,54,12.8,49.6,0,0,0
+3895139,For,Granit Xhaka,Ball Recovery,2,57,30.9,54.3,1,0.183,0
+3895139,For,Jonathan Tah,Duel,2,59,31.6,27.6,0,0,0
+3895139,For,Piero Hincapié,Pass,2,67,4.1,27.6,0,0,0
+3895139,Against,Alex Král,Ball Recovery,2,68,47.4,55.3,0,0,0
+3895139,For,Odilon Kossonou,Ball Recovery,2,68,39.2,61.7,0,0,0
+3895139,For,Exequiel Palacios,Duel,2,71,15.6,52.5,0,0,0
+3895139,For,Florian Wirtz,Interception,2,74,58.0,77.3,0,0,0
+3895139,Against,Robin Knoche,Interception,2,75,24.8,43.8,0,0,0
+3895139,For,Lukáš Hrádecký,Ball Recovery,2,75,5.6,44.2,0,0,0
+3895139,Against,Paul Jaeckel,Duel,2,81,47.9,58.8,0,0,0
+3895139,For,Florian Wirtz,Ball Recovery,2,82,15.0,28.1,1,0.062,1
+3895139,For,Jonathan Tah,Pass,2,84,25.1,53.3,1,0.053,0
+3895139,For,Piero Hincapié,Pass,2,84,68.3,22.9,0,0,0
+3895139,Against,Diogo Leite,Pass,2,84,17.1,41.5,0,0,0
+3895139,Against,Paul Jaeckel,Duel,2,87,22.7,70.2,0,0,0
+3895139,For,Jonathan Tah,Ball Recovery,2,88,34.9,74.6,0,0,0
+3895139,Against,Robin Gosens,Ball Recovery,2,91,28.7,17.9,0,0,0
+3895153,For,Exequiel Palacios,Pass,1,0,52.6,12.6,0,0,0
+3895153,Against,Marco Friedl,Ball Recovery,1,1,53.1,27.0,0,0,0
+3895153,Against,Marco Friedl,Duel,1,2,31.6,43.1,0,0,0
+3895153,For,Lukáš Hrádecký,Ball Recovery,1,2,5.6,37.0,0,0,0
+3895153,Against,Leonardo Bittencourt,Duel,1,2,74.7,55.7,0,0,0
+3895153,For,Robert Andrich,Ball Recovery,1,3,21.3,55.9,0,0,0
+3895153,Against,Marco Friedl,Ball Recovery,1,3,57.1,28.9,0,0,0
+3895153,For,Piero Hincapié,Pass,1,3,47.1,16.4,0,0,0
+3895153,For,Piero Hincapié,Pass,1,6,28.4,49.4,0,0,0
+3895153,Against,Anthony Jung,Pass,1,7,49.1,2.6,0,0,0
+3895153,For,Exequiel Palacios,Duel,1,7,71.4,18.3,0,0,0
+3895153,For,Robert Andrich,Pass,1,9,61.0,36.5,1,0.055,0
+3895153,Against,Jens Stage,Ball Recovery,1,11,76.8,54.1,0,0,0
+3895153,Against,Anthony Jung,Ball Recovery,1,12,58.3,6.0,0,0,0
+3895153,For,Lukáš Hrádecký,Ball Recovery,1,12,15.8,46.2,0,0,0
+3895153,For,Jeremie Frimpong,Pass,1,15,75.7,64.3,0,0,0
+3895153,For,Odilon Kossonou,Pass,1,16,87.8,78.3,0,0,0
+3895153,Against,Leonardo Bittencourt,Interception,1,19,60.6,59.9,0,0,0
+3895153,For,Piero Hincapié,Pass,1,19,40.5,18.3,0,0,0
+3895153,For,Exequiel Palacios,Pass,1,21,73.3,51.2,0,0,0
+3895153,Against,Jens Stage,Pass,1,21,58.3,11.0,0,0,0
+3895153,For,Jeremie Frimpong,Pass,1,22,61.5,71.8,0,0,0
+3895153,For,Lukáš Hrádecký,Goal Keeper,1,27,1.4,39.4,0,0,0
+3895153,Against,Marco Friedl,Ball Recovery,1,28,8.5,34.1,0,0,0
+3895153,For,Odilon Kossonou,Ball Recovery,1,30,22.2,56.0,0,0,0
+3895153,Against,Anthony Jung,Pass,1,31,35.4,33.3,0,0,0
+3895153,For,Exequiel Palacios,Ball Recovery,1,32,14.2,45.3,0,0,0
+3895153,Against,Anthony Jung,Ball Recovery,1,37,18.7,35.5,0,0,0
+3895153,Against,Milos Veljkovic,Pass,1,39,71.4,23.7,0,0,0
+3895153,For,Florian Wirtz,Pass,1,39,27.7,58.8,0,0,0
+3895153,Against,Romano Schmid,Pass,1,39,34.7,3.3,0,0,0
+3895153,For,Florian Wirtz,Ball Recovery,1,43,65.2,32.8,0,0,0
+3895153,Against,Romano Schmid,Interception,1,44,77.1,13.5,0,0,0
+3895153,Against,Michael Zetterer,Ball Recovery,1,45,8.5,32.4,0,0,0
+3895153,Against,Mitchell Weiser,Pass,2,46,42.6,60.7,0,0,0
+3895153,Against,Romano Schmid,Ball Recovery,2,47,22.8,32.3,0,0,0
+3895153,For,Exequiel Palacios,Pass,2,50,69.5,20.4,0,0,0
+3895153,Against,Leonardo Bittencourt,Ball Recovery,2,50,60.0,71.4,0,0,0
+3895153,Against,Romano Schmid,Ball Recovery,2,52,62.0,35.0,0,0,0
+3895153,For,Odilon Kossonou,Interception,2,52,35.6,53.4,0,0,0
+3895153,For,Granit Xhaka,Ball Recovery,2,56,19.9,21.6,0,0,0
+3895153,Against,Milos Veljkovic,Duel,2,56,91.7,60.7,0,0,0
+3895153,For,Exequiel Palacios,Duel,2,57,25.4,58.4,0,0,0
+3895153,Against,Mitchell Weiser,Pass,2,58,43.3,46.4,0,0,0
+3895153,For,Odilon Kossonou,Duel,2,59,7.9,45.3,0,0,0
+3895153,For,Exequiel Palacios,Ball Recovery,2,60,61.1,61.8,0,0,0
+3895153,Against,Michael Zetterer,Ball Recovery,2,60,7.1,59.4,0,0,0
+3895153,Against,Jens Stage,Duel,2,63,49.6,33.5,0,0,0
+3895153,For,Jeremie Frimpong,Pass,2,63,20.4,59.1,0,0,0
+3895153,For,Exequiel Palacios,Interception,2,66,20.2,68.4,0,0,0
+3895153,Against,Leonardo Bittencourt,Ball Recovery,2,67,77.2,63.0,0,0,0
+3895153,For,Granit Xhaka,Pass,2,68,19.3,42.1,1,0.054,0
+3895153,Against,Milos Veljkovic,Pass,2,69,28.9,54.7,0,0,0
+3895153,For,Jonas Hofmann,Ball Recovery,2,69,30.6,43.4,0,0,0
+3895153,For,Robert Andrich,Pass,2,71,46.8,69.3,0,0,0
+3895153,For,Piero Hincapié,Pass,2,73,42.5,9.2,0,0,0
+3895153,For,Álex Grimaldo,Duel,2,76,39.9,5.3,0,0,0
+3895153,Against,Mitchell Weiser,Pass,2,77,69.9,62.7,0,0,0
+3895153,For,Jonas Hofmann,Duel,2,77,35.2,37.8,0,0,0
+3895153,Against,Romano Schmid,Ball Recovery,2,78,34.3,24.8,0,0,0
+3895153,For,Lukáš Hrádecký,Ball Recovery,2,80,7.2,31.2,0,0,0
+3895153,For,Odilon Kossonou,Pass,2,82,31.8,44.9,0,0,0
+3895153,Against,Milos Veljkovic,Pass,2,83,69.9,54.7,0,0,0
+3895153,For,Granit Xhaka,Pass,2,83,69.1,51.0,0,0,0
+3895153,Against,Senne Lynen,Ball Recovery,2,83,76.5,42.7,1,0.128,0
+3895153,Against,Senne Lynen,Pass,2,84,71.0,18.5,0,0,0
+3895153,For,Jonas Hofmann,Duel,2,84,45.3,47.2,0,0,0
+3895153,For,Adam Hložek,Pass,2,86,20.3,39.9,1,0.032,0
+3895153,Against,Michael Zetterer,Ball Recovery,2,87,5.4,43.2,0,0,0
+3895153,For,Lukáš Hrádecký,Ball Recovery,2,87,15.6,23.1,0,0,0
+3895153,Against,Milos Veljkovic,Pass,2,87,63.5,43.2,0,0,0
+3895153,Against,Marco Friedl,Pass,2,89,71.3,47.1,0,0,0
+3895153,For,Exequiel Palacios,Pass,2,90,32.7,24.3,0,0,0
+3895153,Against,Jens Stage,Pass,2,91,29.1,31.5,0,0,0
+3895158,For,Jeremie Frimpong,Interception,1,0,46.5,59.2,0,0,0
+3895158,Against,Gregor Kobel,Ball Recovery,1,1,2.7,39.9,0,0,0
+3895158,For,Jonathan Tah,Pass,1,2,39.2,12.8,0,0,0
+3895158,Against,Gregor Kobel,Goal Keeper,1,6,3.0,40.4,0,0,0
+3895158,Against,Julian Brandt,Pass,1,6,85.8,73.5,0,0,0
+3895158,Against,Jamie Jermaine Bynoe-Gittens,Pass,1,9,25.2,69.3,0,0,0
+3895158,For,Granit Xhaka,Pass,1,9,77.1,35.4,0,0,0
+3895158,Against,Marco Reus,Ball Recovery,1,11,24.9,31.4,0,0,0
+3895158,For,Lukáš Hrádecký,Ball Recovery,1,12,7.2,38.1,0,0,0
+3895158,Against,Marius Wolf,Duel,1,12,21.7,74.1,0,0,0
+3895158,For,Edmond Fayçal Tapsoba,Ball Recovery,1,12,63.4,6.1,0,0,0
+3895158,For,Edmond Fayçal Tapsoba,Pass,1,13,44.2,22.4,0,0,0
+3895158,For,Jonathan Tah,Pass,1,16,48.7,25.6,0,0,0
+3895158,For,Jeremie Frimpong,Pass,1,17,78.2,67.2,0,0,0
+3895158,For,Granit Xhaka,Ball Recovery,1,19,31.0,18.1,0,0,0
+3895158,For,Odilon Kossonou,Ball Recovery,1,21,57.3,52.0,0,0,0
+3895158,Against,Julian Ryerson,50/50,1,21,14.0,8.4,0,0,0
+3895158,For,Jeremie Frimpong,Interception,1,21,76.0,76.4,0,0,0
+3895158,Against,Marco Reus,Interception,1,22,29.4,23.3,0,0,0
+3895158,Against,Emre Can,Ball Recovery,1,23,8.5,51.4,0,0,0
+3895158,For,Edmond Fayçal Tapsoba,Pass,1,26,34.2,19.7,0,0,0
+3895158,Against,Mats Hummels,Pass,1,27,33.9,57.7,0,0,0
+3895158,Against,Emre Can,Ball Recovery,1,31,5.0,79.7,0,0,0
+3895158,For,Granit Xhaka,Ball Recovery,1,32,54.8,62.4,0,0,0
+3895158,Against,Jamie Jermaine Bynoe-Gittens,Duel,1,32,39.6,21.5,0,0,0
+3895158,For,Álex Grimaldo,Pass,1,32,66.2,35.7,0,0,0
+3895158,Against,Niclas Füllkrug,Pass,1,35,52.9,45.3,0,0,0
+3895158,For,Jonathan Tah,Pass,1,38,53.0,26.7,0,0,0
+3895158,Against,Marcel Sabitzer,Ball Recovery,1,41,29.0,8.8,0,0,0
+3895158,For,Exequiel Palacios,Interception,1,41,50.5,51.8,0,0,0
+3895158,For,Lukáš Hrádecký,Pass,1,42,17.1,42.5,0,0,0
+3895158,For,Granit Xhaka,Pass,1,47,27.3,29.3,0,0,0
+3895158,For,Florian Wirtz,Pass,2,45,67.8,18.6,0,0,0
+3895158,For,Jonathan Tah,Ball Recovery,2,49,39.4,22.1,0,0,0
+3895158,For,Odilon Kossonou,Ball Recovery,2,50,41.3,40.8,0,0,0
+3895158,Against,Marius Wolf,Pass,2,50,23.9,74.2,0,0,0
+3895158,For,Odilon Kossonou,Duel,2,50,8.4,47.3,0,0,0
+3895158,For,Exequiel Palacios,Duel,2,52,27.9,61.6,0,0,0
+3895158,Against,Julian Ryerson,Ball Recovery,2,52,69.9,3.3,0,0,0
+3895158,For,Lukáš Hrádecký,Goal Keeper,2,53,1.4,38.8,0,0,0
+3895158,Against,Emre Can,Pass,2,54,9.9,43.6,0,0,0
+3895158,For,Exequiel Palacios,Ball Recovery,2,54,82.8,41.8,0,0,0
+3895158,For,Odilon Kossonou,Ball Recovery,2,58,15.8,34.5,0,0,0
+3895158,For,Jonathan Tah,Pass,2,59,42.5,46.1,0,0,0
+3895158,For,Odilon Kossonou,Pass,2,64,26.4,42.8,0,0,0
+3895158,Against,Marius Wolf,Ball Recovery,2,64,28.3,65.5,0,0,0
+3895158,Against,Emre Can,Ball Recovery,2,68,30.2,48.5,0,0,0
+3895158,For,Florian Wirtz,Ball Recovery,2,70,42.5,5.3,0,0,0
+3895158,For,Jonathan Tah,Pass,2,71,53.9,12.9,0,0,0
+3895158,For,Victor Boniface,Duel,2,72,106.7,36.9,1,0.082,0
+3895158,For,Exequiel Palacios,Pass,2,73,51.7,26.9,0,0,0
+3895158,Against,Antonios Papadopoulos,Ball Recovery,2,73,4.8,35.3,0,0,0
+3895158,For,Florian Wirtz,Pass,2,74,76.9,32.2,0,0,0
+3895158,For,Odilon Kossonou,Pass,2,75,35.1,67.1,0,0,0
+3895158,Against,Antonios Papadopoulos,Ball Recovery,2,75,25.6,41.6,0,0,0
+3895158,For,Jonathan Tah,Pass,2,76,19.5,57.9,0,0,0
+3895158,For,Odilon Kossonou,Interception,2,78,54.3,57.9,1,0.94,1
+3895158,For,Florian Wirtz,Ball Recovery,2,79,13.8,27.1,0,0,0
+3895158,For,Odilon Kossonou,Ball Recovery,2,86,33.5,53.6,0,0,0
+3895158,For,Granit Xhaka,Pass,2,88,49.2,23.2,0,0,0
+3895167,Against,Maximilian Mittelstädt,Interception,1,2,71.8,4.4,1,0.032,0
+3895167,Against,Atakan Karazor,Ball Recovery,1,4,15.7,58.4,0,0,0
+3895167,For,Florian Wirtz,Duel,1,7,33.5,19.0,0,0,0
+3895167,For,Jonathan Tah,Pass,1,10,55.0,74.6,0,0,0
+3895167,Against,Atakan Karazor,Pass,1,10,53.2,26.1,0,0,0
+3895167,For,Álex Grimaldo,Ball Recovery,1,10,23.1,26.3,0,0,0
+3895167,Against,Waldemar Anton,Ball Recovery,1,12,61.9,61.8,0,0,0
+3895167,For,Amine Adli,Ball Recovery,1,13,27.3,28.9,0,0,0
+3895167,Against,Waldemar Anton,Interception,1,14,57.1,55.8,1,0.038,0
+3895167,For,Florian Wirtz,Pass,1,17,20.1,36.8,0,0,0
+3895167,Against,Maximilian Mittelstädt,Duel,1,17,22.5,14.7,0,0,0
+3895167,For,Lukáš Hrádecký,Goal Keeper,1,18,9.1,36.5,0,0,0
+3895167,For,Amine Adli,Duel,1,22,58.6,33.5,0,0,0
+3895167,For,Exequiel Palacios,Duel,1,22,103.4,76.8,0,0,0
+3895167,Against,Alexander Nübel,Goal Keeper,1,23,2.5,39.5,0,0,0
+3895167,For,Jeremie Frimpong,Ball Recovery,1,25,29.7,14.1,1,0.026,0
+3895167,Against,Maximilian Mittelstädt,Pass,1,27,68.9,26.1,0,0,0
+3895167,Against,Deniz Undav,Ball Recovery,1,32,77.1,3.8,0,0,0
+3895167,For,Exequiel Palacios,Interception,1,32,53.6,35.4,1,0.037,0
+3895167,For,Exequiel Palacios,Duel,1,33,28.0,55.0,0,0,0
+3895167,Against,Angelo Stiller,Duel,1,33,70.1,30.2,0,0,0
+3895167,For,Edmond Fayçal Tapsoba,Ball Recovery,1,33,44.2,12.4,1,0.121,0
+3895167,Against,Waldemar Anton,Interception,1,34,14.0,64.5,0,0,0
+3895167,Against,Atakan Karazor,Pass,1,36,82.4,49.3,1,0.031,0
+3895167,Against,Deniz Undav,Pass,1,36,84.6,25.5,0,0,0
+3895167,For,Lukáš Hrádecký,Ball Recovery,1,38,4.0,53.3,0,0,0
+3895167,Against,Waldemar Anton,Ball Recovery,1,38,69.3,75.8,0,0,0
+3895167,For,Jeremie Frimpong,Pass,1,41,77.8,69.8,0,0,0
+3895167,Against,Chris Führich,Ball Recovery,1,41,50.3,19.1,0,0,0
+3895167,For,Odilon Kossonou,Interception,1,41,22.5,53.5,0,0,0
+3895167,For,Lukáš Hrádecký,Goal Keeper,1,44,2.1,39.4,0,0,0
+3895167,Against,Waldemar Anton,Ball Recovery,1,45,48.6,75.3,0,0,0
+3895167,For,Granit Xhaka,Duel,1,46,92.3,73.8,0,0,0
+3895167,Against,Maximilian Mittelstädt,Pass,1,46,14.8,16.9,0,0,0
+3895167,For,Florian Wirtz,Ball Recovery,1,47,29.2,34.8,0,0,0
+3895167,Against,Maximilian Mittelstädt,Interception,1,47,49.2,45.8,0,0,0
+3895167,For,Victor Boniface,Duel,2,47,70.4,24.0,0,0,0
+3895167,Against,Josha Vagnoman,Duel,2,47,40.3,55.7,0,0,0
+3895167,For,Jonathan Tah,Duel,2,48,83.9,57.7,1,0.048,0
+3895167,For,Lukáš Hrádecký,Ball Recovery,2,49,8.5,39.1,0,0,0
+3895167,Against,Maximilian Mittelstädt,Duel,2,49,68.7,10.9,0,0,0
+3895167,For,Florian Wirtz,Duel,2,51,26.7,63.0,0,0,0
+3895167,For,Edmond Fayçal Tapsoba,Ball Recovery,2,52,22.3,19.7,0,0,0
+3895167,Against,Dan-Axel Zagadou,Pass,2,52,22.6,55.8,0,0,0
+3895167,Against,Alexander Nübel,Ball Recovery,2,55,14.0,36.1,0,0,0
+3895167,Against,Dan-Axel Zagadou,Pass,2,57,37.7,26.3,0,0,0
+3895167,For,Odilon Kossonou,Ball Recovery,2,57,58.7,63.8,0,0,0
+3895167,Against,Atakan Karazor,Pass,2,57,23.3,50.9,0,0,0
+3895167,For,Odilon Kossonou,Pass,2,58,63.6,78.1,0,0,0
+3895167,For,Edmond Fayçal Tapsoba,Ball Recovery,2,58,83.2,12.7,0,0,0
+3895167,Against,Atakan Karazor,Ball Recovery,2,62,19.9,37.9,0,0,0
+3895167,For,Florian Wirtz,Interception,2,62,77.1,50.2,0,0,0
+3895167,Against,Dan-Axel Zagadou,Duel,2,62,28.3,38.3,0,0,0
+3895167,For,Lukáš Hrádecký,Ball Recovery,2,62,23.3,60.4,0,0,0
+3895167,Against,Angelo Stiller,Ball Recovery,2,63,61.7,21.6,0,0,0
+3895167,Against,Angelo Stiller,Pass,2,65,70.7,30.4,0,0,0
+3895167,For,Florian Wirtz,Duel,2,66,36.9,66.7,0,0,0
+3895167,Against,Waldemar Anton,Ball Recovery,2,66,48.3,53.3,0,0,0
+3895167,For,Lukáš Hrádecký,Goal Keeper,2,69,2.0,38.2,0,0,0
+3895167,Against,Dan-Axel Zagadou,Pass,2,71,40.4,22.4,0,0,0
+3895167,Against,Alexander Nübel,Goal Keeper,2,72,1.8,37.8,0,0,0
+3895167,Against,Atakan Karazor,Ball Recovery,2,73,49.3,2.5,0,0,0
+3895167,Against,Alexander Nübel,Pass,2,74,24.4,60.3,0,0,0
+3895167,Against,Alexander Nübel,Ball Recovery,2,78,2.1,40.1,0,0,0
+3895167,For,Odilon Kossonou,Duel,2,78,87.0,74.6,0,0,0
+3895167,Against,Josha Vagnoman,Ball Recovery,2,79,21.5,27.0,0,0,0
+3895167,For,Jonathan Tah,Pass,2,82,50.0,54.5,0,0,0
+3895167,Against,Waldemar Anton,Duel,2,85,42.9,42.9,0,0,0
+3895167,For,Jonas Hofmann,Ball Recovery,2,85,68.2,2.6,0,0,0
+3895167,Against,Dan-Axel Zagadou,Pass,2,85,35.4,17.6,0,0,0
+3895167,For,Granit Xhaka,Ball Recovery,2,85,45.0,71.9,0,0,0
+3895167,For,Odilon Kossonou,Pass,2,87,64.6,71.6,0,0,0
+3895167,Against,Alexander Nübel,Goal Keeper,2,89,1.1,41.0,0,0,0
+3895167,Against,Atakan Karazor,Duel,2,90,32.2,72.6,0,0,0
+3895180,Against,Niels Nkounkou,Pass,1,0,38.9,8.4,0,0,0
+3895180,For,Exequiel Palacios,Ball Recovery,1,0,8.8,36.4,0,0,0
+3895180,Against,Mario Götze,Pass,1,1,68.3,21.7,0,0,0
+3895180,For,Álex Grimaldo,Ball Recovery,1,1,48.5,18.9,0,0,0
+3895180,For,Álex Grimaldo,Pass,1,2,28.8,4.3,0,0,0
+3895180,Against,Robin Koch,Duel,1,2,69.3,70.9,0,0,0
+3895180,For,Álex Grimaldo,Pass,1,3,11.7,7.3,0,0,0
+3895180,For,Lukáš Hrádecký,Goal Keeper,1,4,1.3,40.0,0,0,0
+3895180,Against,Mario Götze,Interception,1,5,70.6,30.2,0,0,0
+3895180,For,Exequiel Palacios,Ball Recovery,1,5,33.1,54.2,0,0,0
+3895180,For,Odilon Kossonou,Ball Recovery,1,9,29.5,61.4,0,0,0
+3895180,Against,Hugo Larsson,Pass,1,11,16.9,25.3,0,0,0
+3895180,For,Edmond Fayçal Tapsoba,Pass,1,12,47.8,9.6,0,0,0
+3895180,For,Edmond Fayçal Tapsoba,Ball Recovery,1,15,28.8,16.6,0,0,0
+3895180,Against,Robin Koch,Duel,1,16,56.6,20.0,0,0,0
+3895180,For,Odilon Kossonou,Ball Recovery,1,16,8.3,67.5,0,0,0
+3895180,For,Jonathan Tah,Pass,1,18,75.1,63.3,0,0,0
+3895180,Against,Robin Koch,Pass,1,19,12.7,55.7,0,0,0
+3895180,For,Jonas Hofmann,Pass,1,21,41.3,65.2,0,0,0
+3895180,Against,Mario Götze,Pass,1,21,43.8,26.6,0,0,0
+3895180,For,Jeremie Frimpong,Pass,1,21,13.8,62.0,0,0,0
+3895180,Against,Kevin Trapp,Ball Recovery,1,22,4.7,51.5,0,0,0
+3895180,For,Florian Wirtz,Ball Recovery,1,23,31.8,24.8,0,0,0
+3895180,Against,Tuta,Pass,1,25,38.1,55.3,0,0,0
+3895180,For,Álex Grimaldo,Ball Recovery,1,27,14.5,9.2,0,0,0
+3895180,Against,Niels Nkounkou,Duel,1,28,13.4,26.6,0,0,0
+3895180,Against,Mario Götze,Pass,1,29,55.8,70.9,0,0,0
+3895180,For,Exequiel Palacios,Ball Recovery,1,29,48.3,14.7,0,0,0
+3895180,For,Granit Xhaka,Pass,1,30,38.1,34.7,0,0,0
+3895180,For,Exequiel Palacios,Pass,1,35,58.0,21.9,0,0,0
+3895180,For,Exequiel Palacios,Duel,1,36,58.0,73.6,0,0,0
+3895180,Against,Aurélio Buta,Pass,1,37,25.6,61.2,0,0,0
+3895180,For,Jeremie Frimpong,Ball Recovery,1,37,67.3,53.5,0,0,0
+3895180,Against,Tuta,Ball Recovery,1,39,20.7,43.5,0,0,0
+3895180,Against,Tuta,Ball Recovery,1,40,62.8,59.5,0,0,0
+3895180,For,Edmond Fayçal Tapsoba,Duel,1,41,88.6,16.6,0,0,0
+3895180,For,Jonathan Tah,Pass,1,44,37.9,32.4,0,0,0
+3895180,Against,Aurélio Buta,Ball Recovery,1,44,44.2,55.1,0,0,0
+3895180,For,Edmond Fayçal Tapsoba,Ball Recovery,1,44,45.6,6.4,0,0,0
+3895180,Against,William Pacho,Pass,1,44,8.9,38.2,0,0,0
+3895180,For,Odilon Kossonou,Pass,1,45,89.2,65.6,0,0,0
+3895180,Against,Mario Götze,Ball Recovery,1,45,37.2,31.4,0,0,0
+3895180,For,Exequiel Palacios,Ball Recovery,1,45,59.9,62.0,0,0,0
+3895180,Against,Hugo Larsson,Pass,2,45,63.0,55.0,0,0,0
+3895180,For,Jonathan Tah,Pass,2,45,32.4,31.3,0,0,0
+3895180,Against,William Pacho,Pass,2,46,49.6,51.1,0,0,0
+3895180,For,Lukáš Hrádecký,Ball Recovery,2,46,3.8,36.9,0,0,0
+3895180,For,Exequiel Palacios,Pass,2,48,19.2,24.6,0,0,0
+3895180,Against,Hugo Larsson,Pass,2,49,56.1,44.6,0,0,0
+3895180,For,Victor Boniface,Pass,2,49,96.6,52.7,1,0.082,0
+3895180,For,Florian Wirtz,Ball Recovery,2,50,76.9,29.6,0,0,0
+3895180,For,Edmond Fayçal Tapsoba,Pass,2,54,11.3,54.8,0,0,0
+3895180,For,Jonas Hofmann,Ball Recovery,2,54,71.9,65.0,0,0,0
+3895180,For,Florian Wirtz,Pass,2,55,71.4,15.8,0,0,0
+3895180,Against,William Pacho,Ball Recovery,2,55,48.9,32.0,0,0,0
+3895180,For,Odilon Kossonou,Ball Recovery,2,56,7.7,61.5,0,0,0
+3895180,For,Jonathan Tah,Pass,2,58,63.9,37.3,0,0,0
+3895180,Against,Niels Nkounkou,Ball Recovery,2,58,25.2,18.6,0,0,0
+3895180,Against,Niels Nkounkou,Ball Recovery,2,62,1.8,1.2,0,0,0
+3895180,Against,Kevin Trapp,Ball Recovery,2,65,4.6,38.9,0,0,0
+3895180,For,Florian Wirtz,Ball Recovery,2,65,74.9,16.3,0,0,0
+3895180,Against,Aurélio Buta,Pass,2,66,31.7,57.9,0,0,0
+3895180,Against,Fares Chaïbi,Duel,2,66,61.6,29.8,0,0,0
+3895180,For,Jeremie Frimpong,Pass,2,67,61.1,71.5,0,0,0
+3895180,Against,Hrvoje Smolčić,Ball Recovery,2,67,40.0,54.3,0,0,0
+3895180,For,Jonathan Tah,Ball Recovery,2,68,31.6,50.0,0,0,0
+3895180,Against,William Pacho,Ball Recovery,2,68,10.9,45.6,0,0,0
+3895180,For,Granit Xhaka,Ball Recovery,2,68,40.1,68.0,0,0,0
+3895180,Against,Kevin Trapp,Goal Keeper,2,69,2.3,41.3,0,0,0
+3895180,For,Exequiel Palacios,Ball Recovery,2,70,8.9,25.8,0,0,0
+3895180,Against,Kevin Trapp,Goal Keeper,2,72,1.3,37.1,0,0,0
+3895180,For,Granit Xhaka,Pass,2,72,72.8,39.7,0,0,0
+3895180,Against,Tuta,Interception,2,72,15.4,48.5,0,0,0
+3895180,For,Granit Xhaka,Pass,2,73,77.9,31.4,0,0,0
+3895180,For,Jeremie Frimpong,Ball Recovery,2,73,79.1,63.2,0,0,0
+3895180,Against,Hrvoje Smolčić,Duel,2,77,29.7,48.7,0,0,0
+3895180,For,Lukáš Hrádecký,Ball Recovery,2,77,2.5,27.6,0,0,0
+3895180,Against,Kevin Trapp,Ball Recovery,2,78,14.4,36.5,0,0,0
+3895180,For,Jonathan Tah,Ball Recovery,2,78,27.6,45.9,0,0,0
+3895180,Against,Aurélio Buta,Ball Recovery,2,79,8.1,59.7,0,0,0
+3895180,For,Jonas Hofmann,Pass,2,79,32.0,52.7,1,0.087,0
+3895180,Against,Ansgar Knauff,Ball Recovery,2,80,23.8,15.4,0,0,0
+3895180,For,Edmond Fayçal Tapsoba,Interception,2,80,16.1,45.2,0,0,0
+3895180,For,Jonathan Tah,Pass,2,82,73.1,41.4,0,0,0
+3895180,For,Edmond Fayçal Tapsoba,Duel,2,85,12.7,25.8,0,0,0
+3895180,Against,William Pacho,Duel,2,85,64.4,38.1,0,0,0
+3895180,For,Adam Hložek,Pass,2,86,57.5,48.6,0,0,0
+3895180,Against,Tuta,Duel,2,91,47.0,74.2,0,0,0
+3895182,Against,Keven Schlotterbeck,Pass,1,3,37.5,60.7,0,0,0
+3895182,Against,Bernardo,Interception,1,3,70.4,14.1,0,0,0
+3895182,For,Piero Hincapié,Duel,1,5,36.4,32.7,0,0,0
+3895182,Against,Matúš Bero,Pass,1,8,58.4,44.4,0,0,0
+3895182,For,Granit Xhaka,Pass,1,8,41.6,60.5,0,0,0
+3895182,Against,Anthony Losilla,Pass,1,8,64.6,27.3,0,0,0
+3895182,For,Granit Xhaka,Ball Recovery,1,10,28.9,48.5,1,0.106,0
+3895182,For,Robert Andrich,Ball Recovery,1,11,36.2,9.1,0,0,0
+3895182,For,Josip Stanišić,Pass,1,13,17.2,70.7,0,0,0
+3895182,Against,Bernardo,Ball Recovery,1,19,42.4,17.5,0,0,0
+3895182,For,Jonathan Tah,Pass,1,22,53.1,31.6,0,0,0
+3895182,For,Lukáš Hrádecký,Goal Keeper,1,23,1.1,42.1,0,0,0
+3895182,For,Josip Stanišić,Pass,1,25,34.2,74.1,0,0,0
+3895182,Against,Erhan Mašović,Pass,1,26,63.5,45.9,0,0,0
+3895182,For,Jonathan Tah,Pass,1,26,53.0,57.7,0,0,0
+3895182,Against,Anthony Losilla,Pass,1,26,48.9,27.4,0,0,0
+3895182,For,Jeremie Frimpong,Ball Recovery,1,26,63.4,78.4,0,0,0
+3895182,For,Jonathan Tah,Ball Recovery,1,30,22.1,55.7,0,0,0
+3895182,Against,Matúš Bero,Ball Recovery,1,30,92.7,6.2,0,0,0
+3895182,For,Jonathan Tah,Duel,1,30,3.2,63.7,0,0,0
+3895182,For,Granit Xhaka,Ball Recovery,1,32,21.7,60.1,0,0,0
+3895182,Against,Cristian Gamboa,Interception,1,33,39.1,68.3,0,0,0
+3895182,For,Granit Xhaka,Ball Recovery,1,33,67.7,24.9,1,0.103,0
+3895182,Against,Matúš Bero,Ball Recovery,1,35,25.7,59.8,0,0,0
+3895182,For,Jonathan Tah,Pass,1,35,71.3,31.2,0,0,0
+3895182,Against,Manuel Riemann,Ball Recovery,1,35,8.1,38.7,0,0,0
+3895182,For,Piero Hincapié,Interception,1,36,13.7,16.7,0,0,0
+3895182,For,Lukáš Hrádecký,Ball Recovery,1,40,13.1,35.2,0,0,0
+3895182,Against,Cristian Gamboa,Ball Recovery,1,41,52.4,63.4,0,0,0
+3895182,For,Patrik Schick,Pass,1,41,82.9,33.4,1,0.078,0
+3895182,For,Piero Hincapié,Ball Recovery,1,42,25.0,7.1,0,0,0
+3895182,For,Jonathan Tah,Pass,1,43,12.2,66.3,0,0,0
+3895182,For,Granit Xhaka,Pass,1,44,49.2,54.4,0,0,0
+3895182,For,Granit Xhaka,Pass,2,46,34.7,6.6,0,0,0
+3895182,Against,Patrick Osterhage,Pass,2,47,34.9,14.5,0,0,0
+3895182,For,Josip Stanišić,Interception,2,47,82.2,76.7,0,0,0
+3895182,Against,Danilo Soares,Ball Recovery,2,47,36.0,7.2,0,0,0
+3895182,For,Piero Hincapié,Pass,2,50,38.1,23.9,0,0,0
+3895182,Against,Erhan Mašović,Interception,2,50,63.8,53.8,0,0,0
+3895182,For,Piero Hincapié,Pass,2,51,44.1,30.3,0,0,0
+3895182,For,Piero Hincapié,Ball Recovery,2,52,37.7,14.9,0,0,0
+3895182,Against,Keven Schlotterbeck,Duel,2,52,41.6,59.8,0,0,0
+3895182,For,Lukáš Hrádecký,Ball Recovery,2,53,9.0,42.9,0,0,0
+3895182,Against,Matúš Bero,Duel,2,55,36.9,41.0,0,0,0
+3895182,For,Robert Andrich,Duel,2,55,75.5,39.7,0,0,0
+3895182,For,Jonathan Tah,Pass,2,58,55.4,65.8,0,0,0
+3895182,For,Lukáš Hrádecký,Ball Recovery,2,60,28.9,41.0,0,0,0
+3895182,For,Jonathan Tah,Pass,2,63,24.4,38.5,0,0,0
+3895182,Against,Moritz Broschinski,Pass,2,64,71.1,53.2,0,0,0
+3895182,For,Álex Grimaldo,Ball Recovery,2,65,25.3,21.3,0,0,0
+3895182,For,Álex Grimaldo,Ball Recovery,2,69,34.9,11.9,0,0,0
+3895182,Against,Noah Loosli,Pass,2,70,47.6,46.1,0,0,0
+3895182,For,Piero Hincapié,Pass,2,71,12.4,11.4,0,0,0
+3895182,Against,Keven Schlotterbeck,Duel,2,71,89.7,65.9,0,0,0
+3895182,Against,Noah Loosli,Duel,2,74,17.3,67.4,0,0,0
+3895182,For,Álex Grimaldo,Ball Recovery,2,76,68.2,22.3,0,0,0
+3895182,Against,Noah Loosli,Ball Recovery,2,77,52.5,13.7,0,0,0
+3895182,For,Josip Stanišić,Ball Recovery,2,77,52.7,73.1,0,0,0
+3895182,Against,Cristian Gamboa,Pass,2,77,57.8,45.0,0,0,0
+3895182,For,Robert Andrich,Ball Recovery,2,78,50.0,28.0,0,0,0
+3895182,Against,Keven Schlotterbeck,Pass,2,79,51.1,53.1,0,0,0
+3895182,For,Gustavo Adolfo Puerta Molano,Interception,2,80,74.4,23.4,0,0,0
+3895182,For,Gustavo Adolfo Puerta Molano,Pass,2,81,81.5,43.9,0,0,0
+3895182,Against,Anthony Losilla,Ball Recovery,2,83,15.1,52.7,0,0,0
+3895182,For,Edmond Fayçal Tapsoba,Duel,2,83,34.5,20.0,0,0,0
+3895182,Against,Moritz Broschinski,Interception,2,84,51.5,25.2,0,0,0
+3895182,For,Gustavo Adolfo Puerta Molano,Duel,2,84,61.7,41.6,0,0,0
+3895182,Against,Noah Loosli,Duel,2,84,31.5,37.9,0,0,0
+3895182,For,Álex Grimaldo,Ball Recovery,2,86,50.8,16.5,0,0,0
+3895182,Against,Cristian Gamboa,Interception,2,87,12.2,72.4,0,0,0
+3895182,For,Robert Andrich,Pass,2,87,39.3,21.5,0,0,0
+3895182,For,Granit Xhaka,Ball Recovery,2,89,26.6,6.2,0,0,0
+3895182,For,Jeremie Frimpong,Ball Recovery,2,93,35.4,72.9,1,0.102,0
+3895182,For,Josip Stanišić,Ball Recovery,2,93,33.1,75.2,0,0,0
+3895194,For,Jeremie Frimpong,Pass,1,0,56.5,65.3,0,0,0
+3895194,Against,Jeffrey Gouweleeuw,Ball Recovery,1,0,81.9,64.6,0,0,0
+3895194,For,Piero Hincapié,Pass,1,1,28.9,7.3,0,0,0
+3895194,Against,Niklas Dorsch,Ball Recovery,1,1,75.8,67.4,0,0,0
+3895194,For,Robert Andrich,Ball Recovery,1,1,41.8,22.2,0,0,0
+3895194,For,Exequiel Palacios,Ball Recovery,1,6,70.3,57.7,0,0,0
+3895194,For,Exequiel Palacios,Pass,1,8,43.7,74.8,0,0,0
+3895194,For,Granit Xhaka,Ball Recovery,1,9,21.7,11.9,0,0,0
+3895194,Against,Niklas Dorsch,Pass,1,11,53.0,27.9,1,0.03,0
+3895194,Against,Fredrik Jensen,Ball Recovery,1,14,17.1,55.5,0,0,0
+3895194,Against,Fredrik Jensen,Interception,1,16,17.7,32.3,0,0,0
+3895194,For,Robert Andrich,Duel,1,16,73.6,33.7,0,0,0
+3895194,Against,Iago,Ball Recovery,1,16,14.1,14.3,0,0,0
+3895194,For,Jonas Hofmann,Ball Recovery,1,17,92.4,55.8,2,0.098,0
+3895194,Against,Finn Dahmen,Goal Keeper,1,17,2.1,37.8,0,0,0
+3895194,Against,Felix Uduokhai,Pass,1,19,9.9,37.4,0,0,0
+3895194,For,Jonas Hofmann,Ball Recovery,1,19,70.7,63.0,0,0,0
+3895194,Against,Finn Dahmen,Ball Recovery,1,20,3.0,41.8,0,0,0
+3895194,For,Granit Xhaka,Ball Recovery,1,20,11.3,22.2,0,0,0
+3895194,Against,Jeffrey Gouweleeuw,Duel,1,20,80.5,64.4,0,0,0
+3895194,Against,Jeffrey Gouweleeuw,Ball Recovery,1,22,53.4,24.5,0,0,0
+3895194,Against,Felix Uduokhai,Pass,1,23,75.8,59.8,0,0,0
+3895194,For,Robert Andrich,Pass,1,23,34.1,24.1,0,0,0
+3895194,For,Robert Andrich,Pass,1,24,74.9,10.2,0,0,0
+3895194,For,Josip Stanišić,Ball Recovery,1,26,24.8,48.7,0,0,0
+3895194,For,Robert Andrich,Pass,1,29,43.9,58.2,0,0,0
+3895194,Against,Niklas Dorsch,Duel,1,30,36.3,18.4,0,0,0
+3895194,For,Jeremie Frimpong,Pass,1,33,21.5,49.9,0,0,0
+3895194,Against,Finn Dahmen,Goal Keeper,1,33,2.4,39.2,0,0,0
+3895194,For,Piero Hincapié,Pass,1,34,58.0,31.8,0,0,0
+3895194,Against,Kevin Mbabu,Duel,1,34,23.0,52.1,0,0,0
+3895194,For,Exequiel Palacios,Duel,1,34,53.8,7.7,0,0,0
+3895194,For,Robert Andrich,Pass,1,36,36.1,33.2,0,0,0
+3895194,Against,Fredrik Jensen,Interception,1,37,91.4,63.5,1,0.124,0
+3895194,For,Josip Stanišić,Ball Recovery,1,39,49.6,63.4,0,0,0
+3895194,For,Piero Hincapié,Pass,1,40,46.2,47.2,0,0,0
+3895194,Against,Felix Uduokhai,Ball Recovery,1,40,53.4,16.5,0,0,0
+3895194,For,Exequiel Palacios,Ball Recovery,1,41,76.0,75.3,1,0.032,0
+3895194,For,Piero Hincapié,Ball Recovery,1,43,56.5,43.1,0,0,0
+3895194,Against,Jeffrey Gouweleeuw,Ball Recovery,1,43,18.2,19.6,0,0,0
+3895194,Against,Felix Uduokhai,Ball Recovery,1,44,29.1,18.4,0,0,0
+3895194,For,Piero Hincapié,Pass,2,45,55.0,6.3,0,0,0
+3895194,Against,Kevin Mbabu,Interception,2,46,19.2,51.0,0,0,0
+3895194,For,Exequiel Palacios,Pass,2,50,52.7,39.7,0,0,0
+3895194,For,Josip Stanišić,Ball Recovery,2,51,28.5,51.8,0,0,0
+3895194,For,Robert Andrich,Pass,2,54,43.1,29.1,0,0,0
+3895194,For,Granit Xhaka,Ball Recovery,2,59,59.4,63.0,0,0,0
+3895194,Against,Fredrik Jensen,Duel,2,59,65.7,70.3,0,0,0
+3895194,For,Álex Grimaldo,Duel,2,60,10.6,2.8,0,0,0
+3895194,For,Piero Hincapié,Pass,2,63,46.4,40.0,0,0,0
+3895194,For,Piero Hincapié,Ball Recovery,2,66,39.8,41.0,0,0,0
+3895194,Against,Finn Dahmen,Ball Recovery,2,70,3.5,46.3,0,0,0
+3895194,Against,Phillip Tietz,Duel,2,76,21.4,52.2,0,0,0
+3895194,For,Robert Andrich,Pass,2,77,28.3,66.8,0,0,0
+3895194,For,Exequiel Palacios,Pass,2,82,43.7,17.0,0,0,0
+3895194,Against,Finn Dahmen,Ball Recovery,2,84,3.0,27.7,0,0,0
+3895194,For,Robert Andrich,Ball Recovery,2,85,2.8,66.3,0,0,0
+3895194,Against,Arne Maier,Interception,2,85,26.5,18.5,0,0,0
+3895194,Against,Kevin Mbabu,Duel,2,88,17.6,75.6,0,0,0
+3895194,For,Jeremie Frimpong,Ball Recovery,2,88,65.4,67.4,1,0.03,0
+3895194,For,Exequiel Palacios,Ball Recovery,2,90,48.2,19.2,0,0,0
+3895202,For,Josip Stanišić,Pass,1,1,57.9,72.8,0,0,0
+3895202,For,Jeremie Frimpong,Ball Recovery,1,2,12.3,75.1,0,0,0
+3895202,Against,Xaver Schlager,Pass,1,2,96.0,7.5,0,0,0
+3895202,For,Exequiel Palacios,Pass,1,2,65.9,66.4,0,0,0
+3895202,Against,Mohamed Simakan,Ball Recovery,1,2,13.7,53.4,0,0,0
+3895202,Against,Daniel Olmo,Interception,1,8,54.6,6.1,1,0.318,0
+3895202,Against,Daniel Olmo,Pass,1,10,28.8,20.3,0,0,0
+3895202,Against,Xaver Schlager,Ball Recovery,1,12,84.2,5.0,0,0,0
+3895202,Against,Lukas Klostermann,Pass,1,13,33.3,60.5,0,0,0
+3895202,For,Jonathan Tah,Pass,1,14,51.8,41.5,0,0,0
+3895202,For,Granit Xhaka,Ball Recovery,1,15,65.0,24.5,0,0,0
+3895202,Against,Junior Castello Lukeba,Pass,1,18,79.9,9.7,0,0,0
+3895202,For,Jonas Hofmann,Ball Recovery,1,24,91.7,77.0,0,0,0
+3895202,Against,Xaver Schlager,Ball Recovery,1,24,19.1,28.2,0,0,0
+3895202,For,Granit Xhaka,Ball Recovery,1,31,58.6,73.7,0,0,0
+3895202,Against,Daniel Olmo,Duel,1,31,65.7,36.7,0,0,0
+3895202,For,Piero Hincapié,Duel,1,32,62.9,38.2,0,0,0
+3895202,Against,David Raum,Interception,1,32,4.3,5.4,0,0,0
+3895202,For,Exequiel Palacios,Ball Recovery,1,33,91.2,45.4,0,0,0
+3895202,For,Nathan Tella,Pass,1,34,48.0,63.3,0,0,0
+3895202,Against,Lukas Klostermann,Pass,1,36,6.2,53.4,0,0,0
+3895202,For,Álex Grimaldo,Interception,1,38,27.7,35.6,0,0,0
+3895202,Against,Lukas Klostermann,Pass,1,38,22.7,32.2,0,0,0
+3895202,For,Piero Hincapié,Pass,1,40,34.2,24.8,0,0,0
+3895202,Against,Janis Blaswich,Ball Recovery,1,41,2.4,33.8,0,0,0
+3895202,For,Piero Hincapié,Ball Recovery,1,41,5.0,59.5,0,0,0
+3895202,For,Nathan Tella,Duel,1,42,10.1,74.6,0,0,0
+3895202,Against,David Raum,Duel,1,44,52.3,2.1,0,0,0
+3895202,For,Jonathan Tah,Pass,1,46,52.2,66.1,0,0,0
+3895202,For,Álex Grimaldo,Pass,1,47,54.4,10.2,0,0,0
+3895202,Against,Lukas Klostermann,Ball Recovery,1,47,5.9,56.5,0,0,0
+3895202,For,Exequiel Palacios,Pass,2,47,36.6,11.2,0,0,0
+3895202,Against,Daniel Olmo,Duel,2,48,86.4,11.9,0,0,0
+3895202,For,Álex Grimaldo,Ball Recovery,2,49,41.4,20.5,0,0,0
+3895202,For,Jonas Hofmann,Pass,2,54,63.1,69.1,0,0,0
+3895202,Against,Xavi Simons,Interception,2,54,18.7,24.6,1,0.243,1
+3895202,For,Lukáš Hrádecký,Goal Keeper,2,58,1.0,37.0,0,0,0
+3895202,For,Jonathan Tah,Pass,2,59,47.4,12.4,0,0,0
+3895202,Against,Xaver Schlager,Ball Recovery,2,59,21.0,23.7,0,0,0
+3895202,For,Exequiel Palacios,Duel,2,60,31.0,22.6,0,0,0
+3895202,For,Nathan Tella,Pass,2,64,28.3,39.1,0,0,0
+3895202,For,Nathan Tella,Pass,2,66,27.2,66.3,0,0,0
+3895202,For,Florian Wirtz,Duel,2,67,93.0,61.6,0,0,0
+3895202,Against,Xaver Schlager,Ball Recovery,2,69,24.1,73.5,0,0,0
+3895202,For,Álex Grimaldo,Pass,2,70,75.6,9.5,0,0,0
+3895202,For,Josip Stanišić,Ball Recovery,2,70,52.8,44.3,0,0,0
+3895202,For,Granit Xhaka,Pass,2,74,65.6,16.8,0,0,0
+3895202,Against,Lukas Klostermann,Ball Recovery,2,75,58.1,37.1,0,0,0
+3895202,For,Jonas Hofmann,Pass,2,75,22.9,21.0,0,0,0
+3895202,Against,Xaver Schlager,Duel,2,77,44.6,55.3,0,0,0
+3895202,For,Lukáš Hrádecký,Pass,2,77,8.3,14.6,0,0,0
+3895202,For,Exequiel Palacios,Ball Recovery,2,81,82.0,5.5,0,0,0
+3895202,For,Exequiel Palacios,Ball Recovery,2,82,81.3,75.0,0,0,0
+3895202,Against,Lukas Klostermann,Ball Recovery,2,87,34.0,74.0,0,0,0
+3895202,For,Josip Stanišić,Duel,2,89,56.1,60.3,0,0,0
+3895202,Against,Xaver Schlager,Pass,2,93,54.8,22.7,0,0,0
+3895210,For,Álex Grimaldo,Ball Recovery,1,5,81.4,22.9,0,0,0
+3895210,Against,Kouadio Koné,Ball Recovery,1,8,9.2,35.8,0,0,0
+3895210,Against,Florian Neuhaus,Ball Recovery,1,9,35.0,11.0,0,0,0
+3895210,For,Piero Hincapié,Interception,1,9,63.3,50.7,0,0,0
+3895210,Against,Marvin Friedrich,Pass,1,10,33.6,46.9,0,0,0
+3895210,For,Jonas Hofmann,Ball Recovery,1,10,82.2,42.4,1,0.022,0
+3895210,For,Florian Wirtz,Pass,1,16,55.3,42.6,0,0,0
+3895210,For,Robert Andrich,Pass,1,18,66.4,44.9,1,0.025,0
+3895210,For,Nadiem Amiri,Pass,1,18,16.2,21.0,0,0,0
+3895210,Against,Robin Hack,Pass,1,19,108.4,69.7,0,0,0
+3895210,Against,Jordan Siebatcheu,Ball Recovery,1,21,62.8,16.9,0,0,0
+3895210,Against,Florian Neuhaus,Pass,1,22,19.3,35.8,0,0,0
+3895210,For,Granit Xhaka,Interception,1,22,105.0,55.7,1,0.441,0
+3895210,Against,Moritz Nicolas,Goal Keeper,1,23,0.9,41.6,0,0,0
+3895210,For,Jeremie Frimpong,Pass,1,23,82.5,71.3,0,0,0
+3895210,For,Nadiem Amiri,Ball Recovery,1,25,70.0,57.3,0,0,0
+3895210,Against,Marvin Friedrich,Pass,1,25,12.1,23.5,0,0,0
+3895210,For,Matěj Kovář,Goal Keeper,1,26,2.2,42.5,0,0,0
+3895210,Against,Luca Netz,Pass,1,27,49.3,23.5,0,0,0
+3895210,For,Álex Grimaldo,Ball Recovery,1,28,14.4,34.6,0,0,0
+3895210,Against,Kouadio Koné,Duel,1,30,18.4,27.4,0,0,0
+3895210,For,Jonas Hofmann,Duel,1,31,11.5,54.6,0,0,0
+3895210,Against,Nico Elvedi,Ball Recovery,1,31,72.5,22.2,1,0.018,0
+3895210,For,Robert Andrich,Ball Recovery,1,32,61.9,22.7,0,0,0
+3895210,For,Jeremie Frimpong,Pass,1,33,39.0,72.4,0,0,0
+3895210,Against,Florian Neuhaus,Duel,1,34,21.5,20.0,0,0,0
+3895210,For,Nadiem Amiri,Pass,1,35,69.7,29.5,0,0,0
+3895210,Against,Moritz Nicolas,Goal Keeper,1,36,1.6,43.1,0,0,0
+3895210,For,Jeremie Frimpong,Ball Recovery,1,38,47.0,61.8,0,0,0
+3895210,For,Robert Andrich,Pass,1,40,61.7,42.4,0,0,0
+3895210,Against,Robin Hack,Pass,1,41,39.2,33.1,0,0,0
+3895210,For,Álex Grimaldo,Pass,1,42,21.9,26.8,0,0,0
+3895210,Against,Moritz Nicolas,Goal Keeper,1,45,1.1,40.8,0,0,0
+3895210,For,Robert Andrich,Pass,2,45,33.2,45.3,0,0,0
+3895210,Against,Julian Weigl,Pass,2,45,73.0,19.9,0,0,0
+3895210,For,Josip Stanišić,Ball Recovery,2,47,72.0,57.0,0,0,0
+3895210,Against,Kouadio Koné,Ball Recovery,2,47,43.9,57.9,0,0,0
+3895210,For,Robert Andrich,Pass,2,48,44.2,42.3,0,0,0
+3895210,For,Jeremie Frimpong,Pass,2,51,51.5,75.2,0,0,0
+3895210,Against,Joe Scally,Ball Recovery,2,52,14.0,58.9,0,0,0
+3895210,For,Robert Andrich,Pass,2,54,35.7,54.7,0,0,0
+3895210,For,Piero Hincapié,Pass,2,55,44.2,19.2,0,0,0
+3895210,For,Robert Andrich,Ball Recovery,2,56,57.1,18.3,0,0,0
+3895210,For,Josip Stanišić,Ball Recovery,2,57,47.4,52.3,0,0,0
+3895210,Against,Jordan Siebatcheu,Pass,2,59,29.9,36.3,0,0,0
+3895210,For,Granit Xhaka,Ball Recovery,2,59,60.6,43.2,1,0.154,0
+3895210,For,Piero Hincapié,Pass,2,60,22.0,47.6,0,0,0
+3895210,For,Robert Andrich,Pass,2,61,29.6,49.4,0,0,0
+3895210,Against,Joe Scally,Interception,2,64,16.1,57.9,0,0,0
+3895210,For,Granit Xhaka,Pass,2,67,54.8,76.6,0,0,0
+3895210,Against,Rocco Reitz,Ball Recovery,2,67,36.6,53.6,0,0,0
+3895210,For,Nathan Tella,Duel,2,67,60.3,7.2,1,0.051,0
+3895210,For,Granit Xhaka,Ball Recovery,2,69,71.5,75.0,0,0,0
+3895210,Against,Julian Weigl,Pass,2,70,19.9,49.2,0,0,0
+3895210,For,Josip Stanišić,Ball Recovery,2,70,56.8,54.2,0,0,0
+3895210,Against,Rocco Reitz,Duel,2,71,28.7,74.2,0,0,0
+3895210,For,Piero Hincapié,Interception,2,72,27.3,5.1,0,0,0
+3895210,For,Robert Andrich,Pass,2,74,33.2,58.7,0,0,0
+3895210,Against,Rocco Reitz,Ball Recovery,2,75,13.5,28.8,0,0,0
+3895210,For,Matěj Kovář,Ball Recovery,2,75,27.9,28.8,0,0,0
+3895210,Against,Moritz Nicolas,Ball Recovery,2,76,2.8,37.6,0,0,0
+3895210,Against,Rocco Reitz,Duel,2,77,22.4,60.3,0,0,0
+3895210,For,Josip Stanišić,Pass,2,79,35.9,74.3,0,0,0
+3895210,For,Álex Grimaldo,Duel,2,81,48.9,12.5,0,0,0
+3895210,Against,Rocco Reitz,Ball Recovery,2,82,2.6,58.4,0,0,0
+3895210,For,Granit Xhaka,Pass,2,82,85.5,17.9,0,0,0
+3895210,Against,Rocco Reitz,Interception,2,82,18.8,63.9,0,0,0
+3895210,For,Jeremie Frimpong,Interception,2,86,29.0,76.0,0,0,0
+3895210,For,Matěj Kovář,Ball Recovery,2,88,6.8,51.1,0,0,0
+3895210,For,Robert Andrich,Pass,2,91,40.6,67.0,0,0,0
+3895210,For,Granit Xhaka,Pass,2,92,65.6,57.6,0,0,0
+3895220,Against,Oscar Vilhelmsson,Ball Recovery,1,0,63.8,36.9,1,0.009,0
+3895220,Against,Christoph Zimmermann,Duel,1,0,58.5,77.1,0,0,0
+3895220,For,Jonathan Tah,Pass,1,1,47.5,33.6,0,0,0
+3895220,For,Álex Grimaldo,Ball Recovery,1,2,25.1,6.0,0,0,0
+3895220,Against,Bartol Franjić,Pass,1,2,63.8,56.2,0,0,0
+3895220,For,Josip Stanišić,Duel,1,3,46.8,74.4,0,0,0
+3895220,Against,Fabian Holland,Duel,1,4,53.6,24.9,0,0,0
+3895220,For,Josip Stanišić,Pass,1,4,29.5,57.0,0,0,0
+3895220,For,Jonathan Tah,Pass,1,8,41.3,45.5,0,0,0
+3895220,For,Piero Hincapié,Duel,1,9,41.8,13.5,0,0,0
+3895220,Against,Bartol Franjić,Pass,1,9,70.8,71.0,0,0,0
+3895220,For,Adam Hložek,Ball Recovery,1,9,56.7,21.2,0,0,0
+3895220,Against,Emir Karic,Ball Recovery,1,10,18.6,26.0,0,0,0
+3895220,Against,Tim Skarke,Ball Recovery,1,12,9.9,73.9,0,0,0
+3895220,For,Piero Hincapié,Pass,1,16,33.9,14.2,0,0,0
+3895220,For,Álex Grimaldo,Pass,1,17,54.3,13.7,1,0.027,0
+3895220,For,Piero Hincapié,Ball Recovery,1,18,63.9,56.1,0,0,0
+3895220,Against,Gerrit Holtmann,Pass,1,18,43.5,15.0,0,0,0
+3895220,Against,Emir Karic,Ball Recovery,1,22,56.6,7.9,0,0,0
+3895220,For,Lukáš Hrádecký,Goal Keeper,1,23,2.8,40.3,0,0,0
+3895220,Against,Gerrit Holtmann,Ball Recovery,1,26,42.2,28.6,0,0,0
+3895220,Against,Matthias Bader,Pass,1,27,71.3,67.6,0,0,0
+3895220,For,Lukáš Hrádecký,Goal Keeper,1,27,3.6,38.4,0,0,0
+3895220,Against,Matthias Bader,Duel,1,29,61.2,55.7,0,0,0
+3895220,For,Josip Stanišić,Pass,1,29,33.4,65.1,0,0,0
+3895220,Against,Tim Skarke,Pass,1,30,30.6,70.7,0,0,0
+3895220,For,Piero Hincapié,Duel,1,30,83.5,14.8,0,0,0
+3895220,For,Josip Stanišić,Duel,1,31,67.2,71.7,1,0.119,1
+3895220,For,Josip Stanišić,Pass,1,34,43.6,24.4,0,0,0
+3895220,For,Josip Stanišić,Ball Recovery,1,35,5.3,15.5,0,0,0
+3895220,Against,Marcel Schuhen,Ball Recovery,1,37,8.8,37.1,0,0,0
+3895220,For,Lukáš Hrádecký,Goal Keeper,1,38,0.9,39.6,0,0,0
+3895220,Against,Matthias Bader,Duel,1,38,25.3,57.3,0,0,0
+3895220,For,Álex Grimaldo,Duel,1,38,44.2,4.2,0,0,0
+3895220,Against,Bartol Franjić,Interception,1,40,71.5,18.5,0,0,0
+3895220,For,Borja Iglesias,Pass,1,40,86.9,50.4,0,0,0
+3895220,For,Piero Hincapié,Ball Recovery,1,40,44.2,49.2,0,0,0
+3895220,For,Granit Xhaka,Pass,1,42,77.0,24.6,0,0,0
+3895220,For,Lukáš Hrádecký,Goal Keeper,1,45,2.4,42.7,0,0,0
+3895220,Against,Christoph Zimmermann,Pass,1,46,40.9,62.3,0,0,0
+3895220,For,Robert Andrich,Pass,1,46,67.8,53.6,0,0,0
+3895220,Against,Gerrit Holtmann,Ball Recovery,2,45,70.0,2.1,0,0,0
+3895220,For,Nathan Tella,Ball Recovery,2,46,26.5,77.9,0,0,0
+3895220,For,Granit Xhaka,Duel,2,47,65.2,21.7,0,0,0
+3895220,Against,Fabian Holland,Duel,2,49,28.1,38.6,0,0,0
+3895220,Against,Christoph Zimmermann,Pass,2,50,22.9,69.8,0,0,0
+3895220,For,Granit Xhaka,Pass,2,53,41.8,9.4,0,0,0
+3895220,For,Josip Stanišić,Pass,2,54,28.4,65.7,0,0,0
+3895220,For,Robert Andrich,Pass,2,54,23.1,72.5,0,0,0
+3895220,Against,Christoph Zimmermann,Pass,2,54,45.1,31.5,0,0,0
+3895220,Against,Oscar Vilhelmsson,Duel,2,56,44.0,24.3,0,0,0
+3895220,For,Lukáš Hrádecký,Ball Recovery,2,57,3.0,39.6,0,0,0
+3895220,Against,Marcel Schuhen,Ball Recovery,2,58,3.0,57.7,0,0,0
+3895220,For,Josip Stanišić,Ball Recovery,2,59,11.3,61.6,0,0,0
+3895220,Against,Emir Karic,Ball Recovery,2,60,15.8,9.2,0,0,0
+3895220,For,Josip Stanišić,Ball Recovery,2,62,28.3,61.0,0,0,0
+3895220,For,Adam Hložek,Duel,2,67,44.4,64.5,0,0,0
+3895220,Against,Bartol Franjić,Duel,2,72,12.0,37.8,0,0,0
+3895220,For,Piero Hincapié,Duel,2,72,21.7,29.0,0,0,0
+3895220,Against,Matthias Bader,Pass,2,73,26.7,61.2,0,0,0
+3895220,For,Borja Iglesias,Ball Recovery,2,74,103.3,66.2,1,0.066,0
+3895220,For,Lukáš Hrádecký,Goal Keeper,2,75,0.9,42.0,0,0,0
+3895220,Against,Matthias Bader,Pass,2,76,10.6,73.1,0,0,0
+3895220,For,Lukáš Hrádecký,Pass,2,76,22.5,45.4,0,0,0
+3895220,Against,Matej Maglica,Duel,2,78,45.7,50.2,0,0,0
+3895220,Against,Emir Karic,Ball Recovery,2,80,52.3,17.9,0,0,0
+3895220,For,Adam Hložek,Ball Recovery,2,81,50.3,51.2,0,0,0
+3895220,Against,Christoph Zimmermann,Pass,2,82,55.5,26.0,0,0,0
+3895220,For,Robert Andrich,Pass,2,82,68.3,26.7,0,0,0
+3895220,For,Robert Andrich,Pass,2,84,62.6,19.5,0,0,0
+3895220,Against,Christoph Zimmermann,Pass,2,84,44.0,36.2,0,0,0
+3895220,For,Granit Xhaka,Pass,2,85,21.5,32.4,0,0,0
+3895220,Against,Luca Pfeiffer,Duel,2,87,27.2,52.3,0,0,0
+3895220,For,Lukáš Hrádecký,Ball Recovery,2,89,2.8,41.1,0,0,0
+3895220,Against,Andreas Müller,Interception,2,90,53.9,65.0,0,0,0
+3895220,For,Robert Andrich,Pass,2,91,58.1,40.4,0,0,0
+3895220,Against,Marvin Mehlem,Ball Recovery,2,91,55.1,39.7,0,0,0
+3895220,For,Lukáš Hrádecký,Ball Recovery,2,91,12.8,25.5,0,0,0
+3895220,Against,Fabio Torsiello,Duel,2,93,20.1,71.9,0,0,0
+3895232,For,Edmond Fayçal Tapsoba,Ball Recovery,1,0,57.2,55.2,0,0,0
+3895232,Against,Aleksandar Pavlović,Pass,1,0,31.9,77.0,0,0,0
+3895232,Against,Eric Dier,Pass,1,2,54.6,48.6,0,0,0
+3895232,For,Edmond Fayçal Tapsoba,Pass,1,2,57.5,29.9,0,0,0
+3895232,Against,Eric Dier,Pass,1,2,43.8,46.8,0,0,0
+3895232,Against,Aleksandar Pavlović,Pass,1,3,72.4,11.8,0,0,0
+3895232,For,Robert Andrich,Duel,1,3,13.9,26.7,0,0,0
+3895232,Against,Aleksandar Pavlović,Interception,1,3,86.1,52.1,0,0,0
+3895232,Against,Aleksandar Pavlović,Ball Recovery,1,5,64.3,53.2,0,0,0
+3895232,For,Lukáš Hrádecký,Ball Recovery,1,5,15.6,41.9,0,0,0
+3895232,Against,Eric Dier,Pass,1,6,64.0,28.8,0,0,0
+3895232,Against,Noussair Mazraoui,Pass,1,7,54.2,46.6,0,0,0
+3895232,For,Álex Grimaldo,Pass,1,7,32.3,4.0,0,0,0
+3895232,Against,Min Jae Kim,Pass,1,7,48.6,13.7,0,0,0
+3895232,Against,Manuel Neuer,Ball Recovery,1,9,2.0,23.3,0,0,0
+3895232,For,Granit Xhaka,Ball Recovery,1,9,14.5,69.4,0,0,0
+3895232,Against,Manuel Neuer,Goal Keeper,1,10,3.8,43.0,0,0,0
+3895232,Against,Leon Goretzka,Pass,1,11,69.5,29.4,0,0,0
+3895232,Against,Jamal Musiala,Ball Recovery,1,12,89.9,75.1,1,0.093,0
+3895232,Against,Dayotchanculle Upamecano,Ball Recovery,1,13,44.8,75.6,0,0,0
+3895232,For,Florian Wirtz,Pass,1,14,76.3,74.8,0,0,0
+3895232,Against,Manuel Neuer,Ball Recovery,1,15,10.8,37.8,0,0,0
+3895232,For,Robert Andrich,Pass,1,15,64.5,22.8,0,0,0
+3895232,Against,Noussair Mazraoui,Duel,1,15,41.5,70.1,0,0,0
+3895232,For,Lukáš Hrádecký,Ball Recovery,1,16,1.9,51.0,0,0,0
+3895232,Against,Aleksandar Pavlović,Ball Recovery,1,19,8.6,59.8,0,0,0
+3895232,For,Piero Hincapié,Duel,1,19,16.7,14.6,0,0,0
+3895232,For,Josip Stanišić,Duel,1,21,13.3,73.6,0,0,0
+3895232,For,Lukáš Hrádecký,Goal Keeper,1,26,1.3,37.9,0,0,0
+3895232,For,Amine Adli,Pass,1,27,9.5,20.4,0,0,0
+3895232,For,Florian Wirtz,Duel,1,28,81.7,34.3,0,0,0
+3895232,For,Amine Adli,Interception,1,29,33.6,0.6,0,0,0
+3895232,Against,Dayotchanculle Upamecano,Ball Recovery,1,31,36.1,75.2,0,0,0
+3895232,For,Piero Hincapié,Pass,1,33,16.4,18.4,0,0,0
+3895232,Against,Min Jae Kim,Pass,1,35,35.1,14.1,0,0,0
+3895232,For,Nathan Tella,Pass,1,35,85.8,63.7,0,0,0
+3895232,Against,Manuel Neuer,Goal Keeper,1,36,0.5,39.9,0,0,0
+3895232,For,Piero Hincapié,Interception,1,37,37.9,20.8,0,0,0
+3895232,For,Josip Stanišić,Pass,1,41,29.5,65.8,0,0,0
+3895232,Against,Dayotchanculle Upamecano,Duel,1,41,16.9,26.7,0,0,0
+3895232,For,Granit Xhaka,Interception,1,44,49.6,19.0,0,0,0
+3895232,For,Jonathan Tah,Pass,1,45,61.9,4.4,0,0,0
+3895232,Against,Min Jae Kim,Pass,1,45,64.5,16.8,0,0,0
+3895232,For,Álex Grimaldo,Pass,1,46,36.4,15.7,0,0,0
+3895232,Against,Aleksandar Pavlović,Pass,2,45,35.3,65.2,0,0,0
+3895232,For,Florian Wirtz,Ball Recovery,2,47,35.9,20.7,0,0,0
+3895232,Against,Eric Dier,Ball Recovery,2,47,28.7,63.0,0,0,0
+3895232,For,Lukáš Hrádecký,Ball Recovery,2,48,6.3,38.9,0,0,0
+3895232,For,Josip Stanišić,Pass,2,50,45.0,76.4,0,0,0
+3895232,Against,Min Jae Kim,Duel,2,55,64.1,43.6,0,0,0
+3895232,For,Lukáš Hrádecký,Ball Recovery,2,56,7.6,37.8,0,0,0
+3895232,Against,Manuel Neuer,Ball Recovery,2,57,14.1,28.4,0,0,0
+3895232,For,Álex Grimaldo,Pass,2,58,51.3,6.0,0,0,0
+3895232,Against,Manuel Neuer,Goal Keeper,2,58,1.8,36.5,0,0,0
+3895232,Against,Min Jae Kim,Pass,2,59,8.9,8.5,0,0,0
+3895232,For,Piero Hincapié,Ball Recovery,2,60,10.9,29.6,0,0,0
+3895232,Against,Noussair Mazraoui,Ball Recovery,2,61,66.7,73.9,0,0,0
+3895232,For,Robert Andrich,Duel,2,61,36.9,31.3,0,0,0
+3895232,Against,Manuel Neuer,Ball Recovery,2,62,1.1,38.5,0,0,0
+3895232,For,Jonathan Tah,Pass,2,65,20.1,41.1,0,0,0
+3895232,Against,Leroy Sané,Duel,2,65,53.5,63.9,0,0,0
+3895232,Against,Joshua Kimmich,Duel,2,67,58.9,66.6,0,0,0
+3895232,For,Josip Stanišić,Interception,2,68,11.6,48.6,0,0,0
+3895232,Against,Min Jae Kim,Ball Recovery,2,68,64.9,0.1,0,0,0
+3895232,Against,Jamal Musiala,Pass,2,71,56.0,41.5,0,0,0
+3895232,For,Florian Wirtz,Ball Recovery,2,71,36.5,13.5,0,0,0
+3895232,For,Robert Andrich,Duel,2,73,30.5,25.9,0,0,0
+3895232,Against,Min Jae Kim,Duel,2,75,41.7,76.6,0,0,0
+3895232,Against,Min Jae Kim,Interception,2,75,22.8,64.4,0,0,0
+3895232,Against,Noussair Mazraoui,Pass,2,79,47.0,45.2,0,0,0
+3895232,Against,Min Jae Kim,Pass,2,82,33.8,60.6,0,0,0
+3895232,Against,Eric Dier,Pass,2,84,53.6,60.5,0,0,0
+3895232,For,Florian Wirtz,Pass,2,87,29.6,25.9,0,0,0
+3895232,Against,Min Jae Kim,Interception,2,87,51.4,60.9,0,0,0
+3895232,For,Josip Stanišić,Interception,2,87,39.9,65.5,1,0.046,0
+3895232,Against,Joshua Kimmich,Pass,2,92,53.2,68.6,0,0,0
+3895232,Against,Eric Dier,Pass,2,93,66.4,68.1,0,0,0
+3895232,For,Edmond Fayçal Tapsoba,Pass,2,94,21.9,63.2,1,0.009,1
+3895244,Against,Jan-Niklas Beste,Ball Recovery,1,1,59.1,24.1,0,0,0
+3895244,For,Amine Adli,50/50,1,1,8.9,5.2,0,0,0
+3895244,Against,Patrick Mainka,Interception,1,1,34.5,51.8,0,0,0
+3895244,For,Piero Hincapié,Duel,1,2,36.1,19.9,0,0,0
+3895244,For,Robert Andrich,Pass,1,3,59.1,56.3,1,0.1,0
+3895244,Against,Kevin Müller,Goal Keeper,1,3,1.3,39.6,0,0,0
+3895244,For,Álex Grimaldo,Pass,1,6,41.8,25.0,0,0,0
+3895244,For,Amine Adli,Duel,1,7,53.4,20.9,0,0,0
+3895244,Against,Omar Haktab Traorè,Pass,1,15,28.0,56.4,0,0,0
+3895244,For,Lukáš Hrádecký,Pass,1,15,19.4,56.4,0,0,0
+3895244,For,Josip Stanišić,Pass,1,17,7.4,43.7,0,0,0
+3895244,Against,Omar Haktab Traorè,Duel,1,17,34.8,68.6,0,0,0
+3895244,For,Patrik Schick,Ball Recovery,1,18,91.3,67.4,0,0,0
+3895244,For,Jonathan Tah,Pass,1,19,35.6,21.8,0,0,0
+3895244,Against,Tim Kleindienst,Ball Recovery,1,23,33.3,60.7,0,0,0
+3895244,For,Josip Stanišić,Pass,1,23,48.4,48.5,0,0,0
+3895244,Against,Benedikt Gimber,Pass,1,23,57.4,33.0,0,0,0
+3895244,Against,Adrian Beck,Ball Recovery,1,24,109.4,71.1,0,0,0
+3895244,For,Piero Hincapié,Pass,1,25,10.0,14.7,0,0,0
+3895244,Against,Lennard Maloney,Pass,1,26,66.0,33.5,0,0,0
+3895244,For,Robert Andrich,Pass,1,27,57.2,13.9,0,0,0
+3895244,For,Jonathan Tah,Ball Recovery,1,28,34.9,7.4,0,0,0
+3895244,Against,Jan-Niklas Beste,Pass,1,28,70.2,33.0,0,0,0
+3895244,Against,Jan-Niklas Beste,Duel,1,29,43.4,3.7,0,0,0
+3895244,For,Jonathan Tah,Pass,1,29,42.7,14.7,0,0,0
+3895244,For,Granit Xhaka,Ball Recovery,1,30,78.1,59.8,0,0,0
+3895244,For,Robert Andrich,Pass,1,31,27.6,50.4,0,0,0
+3895244,Against,Kevin Müller,Ball Recovery,1,33,2.8,33.5,0,0,0
+3895244,Against,Omar Haktab Traorè,Ball Recovery,1,35,72.0,56.4,0,0,0
+3895244,For,Florian Wirtz,Ball Recovery,1,36,27.3,10.6,0,0,0
+3895244,Against,Adrian Beck,Pass,1,36,19.0,52.7,0,0,0
+3895244,For,Josip Stanišić,Pass,1,37,28.8,43.6,0,0,0
+3895244,For,Robert Andrich,Ball Recovery,1,38,41.6,35.8,0,0,0
+3895244,Against,Patrick Mainka,Duel,1,39,50.2,69.2,0,0,0
+3895244,For,Piero Hincapié,Pass,1,39,29.2,20.7,0,0,0
+3895244,Against,Omar Haktab Traorè,Pass,1,40,27.7,58.8,0,0,0
+3895244,For,Granit Xhaka,Pass,1,41,29.2,56.1,0,0,0
+3895244,Against,Jonas Föhrenbach,Block,1,46,10.2,35.2,0,0,0
+3895244,Against,Lennard Maloney,Pass,2,45,75.6,16.7,0,0,0
+3895244,For,Granit Xhaka,Pass,2,50,47.3,58.6,0,0,0
+3895244,Against,Patrick Mainka,Pass,2,51,55.4,56.2,0,0,0
+3895244,For,Piero Hincapié,Ball Recovery,2,51,31.4,14.2,0,0,0
+3895244,For,Piero Hincapié,Pass,2,54,26.8,7.3,0,0,0
+3895244,For,Robert Andrich,Ball Recovery,2,54,39.4,15.8,0,0,0
+3895244,For,Piero Hincapié,Ball Recovery,2,55,23.5,15.1,0,0,0
+3895244,Against,Jan-Niklas Beste,Duel,2,55,60.0,40.8,0,0,0
+3895244,For,Jeremie Frimpong,Pass,2,56,54.3,69.8,0,0,0
+3895244,For,Lukáš Hrádecký,Goal Keeper,2,57,1.9,40.8,0,0,0
+3895244,For,Jeremie Frimpong,Pass,2,58,34.1,47.9,0,0,0
+3895244,Against,Nikola Dovedan,Ball Recovery,2,58,38.2,29.8,0,0,0
+3895244,For,Lukáš Hrádecký,Ball Recovery,2,58,14.8,50.3,0,0,0
+3895244,For,Granit Xhaka,Pass,2,59,24.7,34.9,0,0,0
+3895244,For,Granit Xhaka,Pass,2,60,42.6,20.2,0,0,0
+3895244,For,Josip Stanišić,Duel,2,61,23.5,73.5,0,0,0
+3895244,For,Lukáš Hrádecký,Ball Recovery,2,64,2.8,43.6,0,0,0
+3895244,Against,Patrick Mainka,Ball Recovery,2,65,43.0,24.1,0,0,0
+3895244,For,Jonathan Tah,Ball Recovery,2,65,34.1,11.4,0,0,0
+3895244,Against,Omar Haktab Traorè,Ball Recovery,2,65,58.4,73.9,0,0,0
+3895244,For,Amine Adli,Duel,2,66,22.4,9.8,0,0,0
+3895244,For,Patrik Schick,Ball Recovery,2,69,10.7,68.0,0,0,0
+3895244,For,Lukáš Hrádecký,Ball Recovery,2,71,7.4,43.9,0,0,0
+3895244,For,Álex Grimaldo,Interception,2,74,90.7,10.5,1,0.1,0
+3895244,For,Granit Xhaka,Ball Recovery,2,74,42.2,32.8,0,0,0
+3895244,Against,Omar Haktab Traorè,Ball Recovery,2,79,49.0,75.3,0,0,0
+3895244,For,Jeremie Frimpong,Ball Recovery,2,79,18.5,57.4,0,0,0
+3895244,Against,Jonas Föhrenbach,Pass,2,80,12.4,27.5,0,0,0
+3895244,For,Piero Hincapié,Ball Recovery,2,80,44.0,57.4,0,0,0
+3895244,Against,Marvin Pieringer,Duel,2,82,28.3,45.0,1,0.025,0
+3895244,Against,Marnon Busch,Duel,2,88,17.9,76.5,0,0,0
+3895244,For,Nathan Tella,Pass,2,88,28.6,41.8,0,0,0
+3895244,Against,Jonas Föhrenbach,Interception,2,88,50.9,7.9,0,0,0
+3895244,Against,Lennard Maloney,Pass,2,89,55.9,15.6,0,0,0
+3895244,Against,Jonas Föhrenbach,Pass,2,93,17.9,10.7,0,0,0
+3895244,Against,Marnon Busch,Pass,2,93,42.5,16.7,0,0,0
+3895250,Against,Lee Jae-Sung,Pass,1,4,110.7,11.3,0,0,0
+3895250,Against,Dominik Kohr,Interception,1,5,36.7,68.1,0,0,0
+3895250,For,Odilon Kossonou,Pass,1,6,7.7,57.0,0,0,0
+3895250,Against,Dominik Kohr,Pass,1,6,76.0,38.9,0,0,0
+3895250,Against,Nadiem Amiri,Interception,1,9,49.3,14.8,0,0,0
+3895250,For,Lukáš Hrádecký,Goal Keeper,1,9,1.5,40.2,0,0,0
+3895250,Against,Philipp Mwene,Interception,1,12,30.0,8.9,0,0,0
+3895250,For,Jonathan Tah,Interception,1,12,57.4,58.2,0,0,0
+3895250,Against,Dominik Kohr,Pass,1,13,22.5,53.6,0,0,0
+3895250,For,Lukáš Hrádecký,Goal Keeper,1,15,1.7,38.7,0,0,0
+3895250,Against,Anthony Caci,Ball Recovery,1,17,15.9,39.5,0,0,0
+3895250,For,Robert Andrich,Pass,1,17,39.6,64.3,0,0,0
+3895250,For,Edmond Fayçal Tapsoba,Pass,1,20,21.1,23.7,0,0,0
+3895250,Against,Robin Zentner,Ball Recovery,1,21,3.5,37.4,0,0,0
+3895250,Against,Lee Jae-Sung,50/50,1,23,35.2,5.4,0,0,0
+3895250,For,Odilon Kossonou,Pass,1,23,81.5,73.9,0,0,0
+3895250,For,Lukáš Hrádecký,Goal Keeper,1,27,0.5,40.4,1,0.078,0
+3895250,Against,Lee Jae-Sung,Ball Recovery,1,29,22.9,27.4,0,0,0
+3895250,For,Edmond Fayçal Tapsoba,Pass,1,29,54.3,13.5,0,0,0
+3895250,Against,Silvan Widmer,Pass,1,31,7.2,55.7,0,0,0
+3895250,For,Jonas Hofmann,Duel,1,31,114.8,9.4,0,0,0
+3895250,Against,Nadiem Amiri,Ball Recovery,1,31,7.5,63.5,0,0,0
+3895250,For,Jeremie Frimpong,Interception,1,31,35.8,65.3,0,0,0
+3895250,Against,Anthony Caci,Duel,1,32,18.8,43.5,0,0,0
+3895250,For,Jeremie Frimpong,Ball Recovery,1,33,25.2,58.2,0,0,0
+3895250,For,Jonathan Tah,Pass,1,35,33.4,69.2,0,0,0
+3895250,For,Jonathan Tah,Pass,1,37,64.5,23.1,0,0,0
+3895250,For,Edmond Fayçal Tapsoba,Ball Recovery,1,38,7.3,11.7,0,0,0
+3895250,For,Robert Andrich,Duel,1,38,66.2,67.0,0,0,0
+3895250,Against,Nadiem Amiri,Ball Recovery,1,39,21.6,43.5,0,0,0
+3895250,For,Jonas Hofmann,Ball Recovery,1,39,111.6,51.7,1,0.344,0
+3895250,For,Álex Grimaldo,Pass,1,41,40.1,13.4,0,0,0
+3895250,For,Robert Andrich,Pass,1,47,30.6,48.5,0,0,0
+3895250,For,Odilon Kossonou,Pass,2,45,28.2,42.5,0,0,0
+3895250,Against,Dominik Kohr,Pass,2,46,17.7,60.3,0,0,0
+3895250,Against,Anthony Caci,Pass,2,48,66.9,8.7,0,0,0
+3895250,For,Lukáš Hrádecký,Ball Recovery,2,49,1.6,36.6,0,0,0
+3895250,Against,Lee Jae-Sung,Ball Recovery,2,54,102.3,36.9,1,0.401,0
+3895250,Against,Leandro Barreiro,Pass,2,55,83.3,38.7,0,0,0
+3895250,For,Granit Xhaka,Pass,2,57,48.6,29.7,0,0,0
+3895250,Against,Sepp van den Berg,Pass,2,57,7.8,49.4,0,0,0
+3895250,For,Jonathan Tah,Pass,2,60,72.5,72.0,0,0,0
+3895250,For,Granit Xhaka,Pass,2,62,50.4,21.7,0,0,0
+3895250,For,Edmond Fayçal Tapsoba,Pass,2,63,36.6,2.2,0,0,0
+3895250,Against,Nadiem Amiri,Ball Recovery,2,63,54.1,72.4,0,0,0
+3895250,For,Jeremie Frimpong,Ball Recovery,2,65,41.3,68.9,0,0,0
+3895250,For,Álex Grimaldo,Pass,2,68,68.4,16.4,0,0,0
+3895250,Against,Robin Zentner,Ball Recovery,2,69,9.9,29.7,0,0,0
+3895250,Against,Lee Jae-Sung,Ball Recovery,2,71,79.1,4.8,0,0,0
+3895250,Against,Nadiem Amiri,Ball Recovery,2,73,52.5,52.0,0,0,0
+3895250,Against,Lee Jae-Sung,Duel,2,75,43.6,22.3,0,0,0
+3895250,For,Granit Xhaka,Ball Recovery,2,76,20.4,24.8,0,0,0
+3895250,Against,Nadiem Amiri,Ball Recovery,2,82,11.8,10.6,0,0,0
+3895250,For,Edmond Fayçal Tapsoba,Ball Recovery,2,83,13.3,36.6,0,0,0
+3895250,Against,Josuha Guilavogui,Duel,2,84,12.2,79.0,0,0,0
+3895250,For,Odilon Kossonou,Ball Recovery,2,85,58.9,77.3,0,0,0
+3895250,Against,Sepp van den Berg,Ball Recovery,2,85,23.0,33.2,0,0,0
+3895250,Against,Josuha Guilavogui,Ball Recovery,2,86,55.8,45.5,0,0,0
+3895250,For,Lukáš Hrádecký,Ball Recovery,2,87,1.8,19.4,0,0,0
+3895250,Against,Josuha Guilavogui,Pass,2,87,48.3,19.2,0,0,0
+3895250,For,Robert Andrich,Pass,2,87,45.9,53.6,0,0,0
+3895250,For,Granit Xhaka,Pass,2,89,51.2,26.8,0,0,0
+3895250,Against,Josuha Guilavogui,Ball Recovery,2,90,34.3,22.1,0,0,0
+3895250,Against,Philipp Mwene,Ball Recovery,2,92,33.5,76.3,0,0,0
+3895250,Against,Anthony Caci,Duel,2,93,53.9,29.6,2,0.056,0
+3895258,For,Piero Hincapié,Pass,1,0,35.9,13.8,0,0,0
+3895258,Against,Timo Hübers,Pass,1,1,28.8,56.8,0,0,0
+3895258,For,Josip Stanišić,Pass,1,2,20.6,62.0,0,0,0
+3895258,For,Florian Wirtz,Interception,1,3,28.8,37.3,0,0,0
+3895258,For,Jonathan Tah,Pass,1,7,56.1,72.7,0,0,0
+3895258,Against,Max Finkgräfe,Pass,1,9,6.4,20.3,0,0,0
+3895258,Against,Faride Alidou,Pass,1,10,66.4,71.4,0,0,0
+3895258,Against,Sargis Adamyan,Interception,1,16,43.2,62.7,0,0,0
+3895258,For,Álex Grimaldo,Interception,1,16,49.1,6.3,0,0,0
+3895258,Against,Max Finkgräfe,Duel,1,17,15.6,15.6,0,0,0
+3895258,For,Álex Grimaldo,Pass,1,19,48.7,8.0,0,0,0
+3895258,Against,Sargis Adamyan,Ball Recovery,1,20,35.8,45.4,0,0,0
+3895258,For,Jonas Hofmann,Pass,1,20,90.5,48.5,0,0,0
+3895258,For,Piero Hincapié,Pass,1,23,48.7,44.5,0,0,0
+3895258,Against,Max Finkgräfe,Ball Recovery,1,24,1.2,19.5,0,0,0
+3895258,For,Patrik Schick,Interception,1,24,104.7,16.5,1,0.047,0
+3895258,For,Granit Xhaka,Pass,1,25,75.3,14.9,0,0,0
+3895258,For,Florian Wirtz,Duel,1,26,74.2,5.1,0,0,0
+3895258,Against,Marvin Schwäbe,Ball Recovery,1,26,5.3,44.2,0,0,0
+3895258,For,Jonathan Tah,Ball Recovery,1,27,11.1,58.8,0,0,0
+3895258,For,Robert Andrich,Pass,1,28,64.5,65.1,0,0,0
+3895258,For,Robert Andrich,Ball Recovery,1,31,64.5,52.7,0,0,0
+3895258,For,Piero Hincapié,Pass,1,32,32.5,39.6,0,0,0
+3895258,For,Robert Andrich,Pass,1,36,80.6,73.8,0,0,0
+3895258,For,Jonathan Tah,Pass,1,38,38.9,34.0,0,0,0
+3895258,Against,Faride Alidou,Duel,1,38,57.5,69.9,0,0,0
+3895258,For,Josip Stanišić,Pass,1,39,27.2,35.4,0,0,0
+3895258,Against,Max Finkgräfe,Ball Recovery,1,43,12.2,5.6,1,0.059,0
+3895258,For,Piero Hincapié,Ball Recovery,1,43,6.1,24.1,0,0,0
+3895258,Against,Faride Alidou,Pass,2,45,47.3,50.4,0,0,0
+3895258,For,Piero Hincapié,Pass,2,45,55.0,26.0,0,0,0
+3895258,Against,Max Finkgräfe,Duel,2,46,12.8,15.9,0,0,0
+3895258,Against,Rasmus Carstensen,Pass,2,46,4.2,32.4,0,0,0
+3895258,For,Lukáš Hrádecký,Ball Recovery,2,48,3.6,20.8,0,0,0
+3895258,Against,Eric Martel,Duel,2,50,30.9,59.3,1,0.243,0
+3895258,For,Josip Stanišić,Pass,2,52,45.4,59.4,0,0,0
+3895258,For,Robert Andrich,Ball Recovery,2,56,77.9,21.6,0,0,0
+3895258,For,Patrik Schick,Duel,2,58,47.6,47.7,0,0,0
+3895258,Against,Linton Maina,Ball Recovery,2,60,38.9,10.6,0,0,0
+3895258,Against,Timo Hübers,Interception,2,63,20.8,51.6,0,0,0
+3895258,For,Josip Stanišić,Duel,2,67,35.0,74.2,0,0,0
+3895258,For,Robert Andrich,Ball Recovery,2,69,47.2,15.6,0,0,0
+3895258,Against,Julian Chabot,Block,2,72,4.6,47.5,0,0,0
+3895258,For,Piero Hincapié,Pass,2,73,57.6,18.6,0,0,0
+3895258,Against,Julian Chabot,Pass,2,74,20.7,18.3,0,0,0
+3895258,Against,Marvin Schwäbe,Goal Keeper,2,76,1.5,40.7,0,0,0
+3895258,For,Jonathan Tah,Ball Recovery,2,77,55.7,62.0,0,0,0
+3895258,For,Edmond Fayçal Tapsoba,Pass,2,79,27.9,49.5,0,0,0
+3895258,Against,Timo Hübers,Duel,2,79,47.4,77.5,0,0,0
+3895258,For,Edmond Fayçal Tapsoba,Pass,2,79,14.6,13.4,0,0,0
+3895258,For,Álex Grimaldo,Ball Recovery,2,83,36.2,13.6,0,0,0
+3895258,For,Edmond Fayçal Tapsoba,Pass,2,85,40.8,38.1,0,0,0
+3895258,Against,Leart Paqarada,Ball Recovery,2,89,10.1,22.9,0,0,0
+3895258,For,Florian Wirtz,Pass,2,89,66.1,53.8,0,0,0
+3895258,Against,Benno Schmitz,Duel,2,89,34.8,72.5,0,0,0
+3895258,For,Álex Grimaldo,Ball Recovery,2,89,63.8,5.3,0,0,0
+3895258,Against,Denis Huseinbašić,Ball Recovery,2,91,15.7,35.9,0,0,0
+3895258,Against,Timo Hübers,Duel,2,92,13.9,76.8,0,0,0
+3895266,For,Exequiel Palacios,Ball Recovery,1,0,40.6,29.5,0,0,0
+3895266,Against,Cédric Zesiger,Ball Recovery,1,2,16.4,3.5,0,0,0
+3895266,For,Josip Stanišić,Pass,1,2,62.1,70.2,0,0,0
+3895266,For,Edmond Fayçal Tapsoba,Duel,1,3,70.0,76.1,0,0,0
+3895266,Against,Moritz Jenz,Pass,1,3,13.9,26.6,0,0,0
+3895266,For,Granit Xhaka,Ball Recovery,1,3,84.2,73.1,0,0,0
+3895266,Against,Maxence Lacroix,Duel,1,3,33.1,50.1,0,0,0
+3895266,Against,Koen Casteels,Ball Recovery,1,7,2.7,39.3,0,0,0
+3895266,For,Josip Stanišić,Pass,1,7,65.0,71.8,0,0,0
+3895266,Against,Bote Baku,Interception,1,8,42.2,49.6,0,0,0
+3895266,For,Patrik Schick,Interception,1,9,58.9,9.9,0,0,0
+3895266,Against,Moritz Jenz,Ball Recovery,1,10,31.6,40.8,0,0,0
+3895266,For,Granit Xhaka,Ball Recovery,1,10,59.6,41.8,0,0,0
+3895266,Against,Koen Casteels,Ball Recovery,1,10,3.1,44.9,0,0,0
+3895266,For,Exequiel Palacios,Duel,1,11,11.0,43.3,0,0,0
+3895266,Against,Lovro Majer,Interception,1,12,23.9,66.3,0,0,0
+3895266,Against,Koen Casteels,Goal Keeper,1,16,1.5,37.8,0,0,0
+3895266,For,Piero Hincapié,Ball Recovery,1,16,50.8,49.7,0,0,0
+3895266,Against,Maxence Lacroix,Interception,1,17,21.4,51.9,0,0,0
+3895266,For,Exequiel Palacios,Pass,1,17,84.9,6.7,0,0,0
+3895266,Against,Moritz Jenz,Ball Recovery,1,19,22.5,26.4,0,0,0
+3895266,Against,Kevin Paredes,Interception,1,19,36.3,24.4,0,0,0
+3895266,For,Exequiel Palacios,Pass,1,19,63.4,27.7,0,0,0
+3895266,Against,Maxence Lacroix,Pass,1,20,40.4,60.5,0,0,0
+3895266,For,Josip Stanišić,Ball Recovery,1,20,29.1,51.9,0,0,0
+3895266,Against,Kevin Paredes,Ball Recovery,1,20,28.7,25.8,0,0,0
+3895266,For,Jonathan Tah,Pass,1,32,33.4,40.2,0,0,0
+3895266,Against,Koen Casteels,Ball Recovery,1,32,3.7,56.2,0,0,0
+3895266,Against,Cédric Zesiger,Pass,1,33,36.0,34.2,0,0,0
+3895266,For,Piero Hincapié,Pass,1,35,34.1,24.9,0,0,0
+3895266,For,Álex Grimaldo,Ball Recovery,1,37,77.2,16.6,0,0,0
+3895266,For,Álex Grimaldo,Ball Recovery,1,41,10.6,4.3,0,0,0
+3895266,Against,Lovro Majer,Interception,2,45,36.8,57.9,0,0,0
+3895266,For,Jonathan Tah,Pass,2,45,43.0,50.6,0,0,0
+3895266,For,Edmond Fayçal Tapsoba,Ball Recovery,2,48,34.3,59.5,0,0,0
+3895266,For,Granit Xhaka,Duel,2,51,27.8,63.1,0,0,0
+3895266,Against,Koen Casteels,Ball Recovery,2,53,4.6,37.5,0,0,0
+3895266,For,Lukáš Hrádecký,Ball Recovery,2,54,6.8,37.8,0,0,0
+3895266,For,Edmond Fayçal Tapsoba,Ball Recovery,2,55,53.2,17.9,0,0,0
+3895266,For,Exequiel Palacios,Ball Recovery,2,56,58.1,22.2,0,0,0
+3895266,For,Josip Stanišić,Ball Recovery,2,59,54.1,65.9,0,0,0
+3895266,For,Edmond Fayçal Tapsoba,Ball Recovery,2,60,42.8,66.6,0,0,0
+3895266,For,Granit Xhaka,Pass,2,62,50.1,68.8,0,0,0
+3895266,For,Jonathan Tah,Pass,2,67,49.2,27.0,0,0,0
+3895266,For,Jonathan Tah,Pass,2,71,45.1,19.6,0,0,0
+3895266,Against,Maximilian Arnold,Ball Recovery,2,73,14.5,35.3,0,0,0
+3895266,For,Álex Grimaldo,Pass,2,73,1.8,7.3,0,0,0
+3895266,Against,Yannick Gerhardt,Duel,2,74,21.5,44.5,0,0,0
+3895266,For,Álex Grimaldo,Ball Recovery,2,75,63.8,13.1,0,0,0
+3895266,Against,Koen Casteels,Goal Keeper,2,77,0.9,37.5,0,0,0
+3895266,For,Exequiel Palacios,Ball Recovery,2,78,29.3,21.6,0,0,0
+3895266,For,Jonathan Tah,Pass,2,80,31.1,16.4,0,0,0
+3895266,Against,Maximilian Arnold,Ball Recovery,2,88,28.0,44.9,0,0,0
+3895275,For,Exequiel Palacios,Pass,1,0,33.6,30.3,0,0,0
+3895275,For,Florian Wirtz,Ball Recovery,1,2,41.8,6.1,0,0,0
+3895275,Against,Lucas Höler,Pass,1,3,64.1,63.7,0,0,0
+3895275,For,Florian Wirtz,Pass,1,3,46.2,22.1,0,0,0
+3895275,For,Jonathan Tah,Pass,1,6,51.5,16.4,0,0,0
+3895275,For,Josip Stanišić,Pass,1,8,31.6,53.7,0,0,0
+3895275,For,Piero Hincapié,Ball Recovery,1,9,56.4,63.9,0,0,0
+3895275,Against,Nicolas Höfler,Pass,1,12,60.9,49.9,0,0,0
+3895275,Against,Matthias Ginter,Ball Recovery,1,19,33.9,60.1,0,0,0
+3895275,For,Exequiel Palacios,Duel,1,20,54.8,78.3,0,0,0
+3895275,Against,Noah Atubolu,Ball Recovery,1,21,11.7,39.9,0,0,0
+3895275,Against,Lucas Höler,Duel,1,24,63.4,24.5,1,0.155,0
+3895275,Against,Matthias Ginter,Pass,1,26,11.9,55.0,0,0,0
+3895275,For,Adam Hložek,Pass,1,30,63.7,50.2,0,0,0
+3895275,Against,Nicolas Höfler,Pass,1,30,15.8,41.1,0,0,0
+3895275,For,Jonathan Tah,Ball Recovery,1,30,41.9,75.5,0,0,0
+3895275,Against,Roland Sallai,Ball Recovery,1,33,64.3,53.7,0,0,0
+3895275,For,Florian Wirtz,Pass,1,34,15.9,20.9,0,0,0
+3895275,Against,Lucas Höler,Ball Recovery,1,36,17.1,62.1,0,0,0
+3895275,For,Exequiel Palacios,Ball Recovery,1,36,22.1,31.9,1,0.088,0
+3895275,For,Piero Hincapié,Duel,1,37,62.2,23.9,0,0,0
+3895275,Against,Vincenzo Grifo,Interception,1,37,41.8,21.3,0,0,0
+3895275,For,Jonathan Tah,Ball Recovery,1,37,23.9,61.4,0,0,0
+3895275,Against,Merlin Röhl,Duel,1,42,44.1,29.1,0,0,0
+3895275,For,Granit Xhaka,Pass,2,47,78.6,49.6,0,0,0
+3895275,Against,Merlin Röhl,Ball Recovery,2,47,43.0,32.9,0,0,0
+3895275,Against,Roland Sallai,Ball Recovery,2,48,27.6,42.3,0,0,0
+3895275,For,Exequiel Palacios,Pass,2,49,37.2,68.2,0,0,0
+3895275,Against,Noah Atubolu,Ball Recovery,2,51,3.3,27.8,0,0,0
+3895275,For,Jonathan Tah,Pass,2,53,24.9,33.3,0,0,0
+3895275,Against,Nicolas Höfler,Ball Recovery,2,54,73.8,43.4,0,0,0
+3895275,For,Patrik Schick,Ball Recovery,2,54,42.8,50.6,0,0,0
+3895275,Against,Christian Günter,Pass,2,55,36.8,7.7,0,0,0
+3895275,For,Piero Hincapié,Pass,2,57,34.7,29.2,0,0,0
+3895275,Against,Merlin Röhl,Interception,2,61,78.5,13.2,0,0,0
+3895275,Against,Lucas Höler,Ball Recovery,2,63,69.6,58.6,0,0,0
+3895275,For,Jeremie Frimpong,Ball Recovery,2,64,22.9,56.2,0,0,0
+3895275,Against,Noah Atubolu,Ball Recovery,2,67,8.4,26.7,0,0,0
+3895275,For,Josip Stanišić,Ball Recovery,2,67,21.9,51.7,0,0,0
+3895275,Against,Manuel Gulde,Pass,2,68,26.6,21.1,0,0,0
+3895275,For,Piero Hincapié,Pass,2,68,24.2,44.9,0,0,0
+3895275,Against,Michael Gregoritsch,Duel,2,68,65.3,42.3,0,0,0
+3895275,Against,Kiliann Sildillia,Ball Recovery,2,70,15.4,42.7,0,0,0
+3895275,For,Piero Hincapié,Pass,2,70,53.5,32.2,0,0,0
+3895275,Against,Manuel Gulde,Ball Recovery,2,74,10.1,41.9,0,0,0
+3895275,For,Lukáš Hrádecký,Ball Recovery,2,76,0.7,37.0,0,0,0
+3895275,Against,Philipp Lienhart,Pass,2,77,27.6,71.4,0,0,0
+3895275,For,Jeremie Frimpong,Pass,2,79,49.5,67.5,0,0,0
+3895275,Against,Nicolas Höfler,Duel,2,80,8.6,23.1,0,0,0
+3895275,For,Jonathan Tah,Pass,2,80,80.5,61.5,0,0,0
+3895275,For,Jonathan Tah,Pass,2,82,50.3,53.2,0,0,0
+3895275,Against,Kiliann Sildillia,Ball Recovery,2,83,38.1,75.7,0,0,0
+3895275,For,Nathan Tella,Ball Recovery,2,84,52.7,61.5,0,0,0
+3895275,Against,Maximilian Philipp,Ball Recovery,2,87,22.5,66.5,0,0,0
+3895275,For,Granit Xhaka,Pass,2,89,56.1,45.7,0,0,0
+3895275,For,Edmond Fayçal Tapsoba,Ball Recovery,2,89,43.9,25.2,0,0,0
+3895275,Against,Ritsu Doan,Ball Recovery,2,89,13.7,49.2,0,0,0
+3895275,Against,Yannik Keitel,Ball Recovery,2,90,63.4,16.6,0,0,0
+3895286,Against,Florian Grillitsch,Pass,1,1,48.6,32.7,0,0,0
+3895286,Against,Wout Weghorst,Duel,1,2,56.3,73.3,0,0,0
+3895286,For,Florian Wirtz,Duel,1,2,43.8,44.1,0,0,0
+3895286,For,Jonathan Tah,Pass,1,4,57.8,21.4,0,0,0
+3895286,Against,David Jurásek,Pass,1,5,21.3,19.0,0,0,0
+3895286,For,Álex Grimaldo,Ball Recovery,1,5,79.4,7.7,1,0.041,0
+3895286,Against,David Jurásek,Pass,1,9,13.7,19.4,0,0,0
+3895286,For,Jonathan Tah,Ball Recovery,1,9,62.0,67.3,0,0,0
+3895286,Against,Pavel Kadeřábek,Pass,1,9,15.1,61.2,0,0,0
+3895286,Against,Oliver Baumann,Goal Keeper,1,10,2.7,41.0,0,0,0
+3895286,For,Lukáš Hrádecký,Ball Recovery,1,12,15.4,37.0,0,0,0
+3895286,For,Jonathan Tah,Pass,1,13,49.7,63.7,0,0,0
+3895286,For,Piero Hincapié,Pass,1,14,39.5,22.6,0,0,0
+3895286,Against,Andrej Kramarić,Ball Recovery,1,16,27.0,73.6,0,0,0
+3895286,For,Piero Hincapié,Duel,1,16,91.3,1.8,0,0,0
+3895286,For,Jonas Hofmann,Pass,1,17,85.6,35.4,1,0.039,0
+3895286,For,Edmond Fayçal Tapsoba,Pass,1,18,44.5,41.7,0,0,0
+3895286,For,Jonas Hofmann,Duel,1,22,76.5,69.6,0,0,0
+3895286,Against,David Jurásek,Ball Recovery,1,23,28.8,3.5,0,0,0
+3895286,For,Jeremie Frimpong,Ball Recovery,1,23,92.8,76.2,0,0,0
+3895286,Against,Umut Tohumcu,Duel,1,23,19.4,41.0,0,0,0
+3895286,For,Florian Wirtz,Ball Recovery,1,25,83.7,13.8,0,0,0
+3895286,Against,Andrej Kramarić,Ball Recovery,1,25,33.1,54.8,0,0,0
+3895286,Against,Tim Drexler,Ball Recovery,1,26,54.0,38.2,0,0,0
+3895286,For,Robert Andrich,Pass,1,28,20.2,39.9,0,0,0
+3895286,Against,Florian Grillitsch,Ball Recovery,1,29,44.2,63.3,0,0,0
+3895286,For,Granit Xhaka,Pass,1,30,75.8,20.1,0,0,0
+3895286,Against,Oliver Baumann,Ball Recovery,1,32,3.4,44.1,0,0,0
+3895286,Against,Tim Drexler,Pass,1,35,14.6,25.8,0,0,0
+3895286,For,Álex Grimaldo,Ball Recovery,1,35,83.7,38.1,0,0,0
+3895286,For,Lukáš Hrádecký,Goal Keeper,1,39,2.4,41.7,0,0,0
+3895286,Against,Oliver Baumann,Goal Keeper,1,43,3.5,35.2,0,0,0
+3895286,For,Piero Hincapié,Ball Recovery,1,47,36.0,24.0,0,0,0
+3895286,Against,Maximilian Beier,Pass,1,47,42.0,24.7,0,0,0
+3895286,Against,Wout Weghorst,Interception,2,45,46.3,59.9,0,0,0
+3895286,For,Jonathan Tah,Pass,2,47,32.9,54.4,0,0,0
+3895286,Against,Anton Stach,Interception,2,47,14.5,31.6,1,0.023,0
+3895286,For,Jonathan Tah,Ball Recovery,2,48,15.2,36.4,0,0,0
+3895286,Against,Maximilian Beier,Pass,2,49,28.8,33.7,0,0,0
+3895286,For,Jonathan Tah,Interception,2,49,56.6,53.2,0,0,0
+3895286,Against,Tim Drexler,Interception,2,49,18.7,24.3,0,0,0
+3895286,For,Edmond Fayçal Tapsoba,Pass,2,50,48.2,76.3,0,0,0
+3895286,Against,Oliver Baumann,Goal Keeper,2,51,2.1,40.3,0,0,0
+3895286,For,Jonathan Tah,Pass,2,52,56.2,7.5,0,0,0
+3895286,Against,David Jurásek,Duel,2,53,20.8,10.4,0,0,0
+3895286,For,Jonathan Tah,Ball Recovery,2,53,16.5,41.1,0,0,0
+3895286,Against,Oliver Baumann,Goal Keeper,2,57,2.1,42.1,0,0,0
+3895286,For,Edmond Fayçal Tapsoba,Ball Recovery,2,57,58.3,53.7,0,0,0
+3895286,Against,Grischa Prömel,Ball Recovery,2,60,28.2,47.9,0,0,0
+3895286,For,Amine Adli,Ball Recovery,2,61,35.2,60.1,0,0,0
+3895286,Against,Anton Stach,Interception,2,65,16.6,56.4,1,0.03,0
+3895286,For,Jonathan Tah,Ball Recovery,2,73,33.1,33.3,0,0,0
+3895286,For,Jeremie Frimpong,Pass,2,77,86.5,76.4,0,0,0
+3895286,For,Amine Adli,Ball Recovery,2,80,29.6,17.6,0,0,0
+3895286,Against,Florian Grillitsch,Duel,2,80,27.1,25.6,0,0,0
+3895286,For,Granit Xhaka,Ball Recovery,2,80,7.9,33.7,0,0,0
+3895286,For,Jonathan Tah,Pass,2,81,53.6,38.3,1,0.082,0
+3895286,For,Robert Andrich,Pass,2,83,56.6,20.5,0,0,0
+3895286,Against,Florian Grillitsch,Duel,2,83,38.0,73.4,0,0,0
+3895286,For,Álex Grimaldo,Pass,2,84,41.1,5.6,0,0,0
+3895286,Against,Tim Drexler,Pass,2,84,8.2,22.2,0,0,0
+3895286,For,Robert Andrich,Pass,2,84,72.4,59.1,0,0,0
+3895286,For,Jonathan Tah,Ball Recovery,2,86,42.2,49.8,0,0,0
+3895286,For,Jonathan Tah,Pass,2,88,40.4,5.2,0,0,0
+3895286,For,Álex Grimaldo,Interception,2,89,40.7,4.9,0,0,0
+3895286,For,Granit Xhaka,Ball Recovery,2,92,33.7,54.7,0,0,0
+3895286,Against,Dennis Geiger,Ball Recovery,2,93,63.3,4.5,0,0,0
+3895292,For,Robert Andrich,Ball Recovery,1,0,33.2,69.2,0,0,0
+3895292,Against,Frederik Rønnow,Ball Recovery,1,1,2.2,50.0,0,0,0
+3895292,For,Odilon Kossonou,Ball Recovery,1,1,2.8,71.7,0,0,0
+3895292,For,Odilon Kossonou,Pass,1,2,49.5,51.1,0,0,0
+3895292,Against,Christopher Trimmel,Pass,1,4,28.5,54.3,0,0,0
+3895292,Against,Frederik Rønnow,Ball Recovery,1,6,1.8,47.0,0,0,0
+3895292,Against,András Schäfer,Pass,1,7,33.2,10.9,0,0,0
+3895292,Against,Frederik Rønnow,Ball Recovery,1,10,2.0,47.0,0,0,0
+3895292,Against,Kevin Vogt,Pass,1,12,55.9,37.4,0,0,0
+3895292,For,Jonathan Tah,Pass,1,12,42.6,23.5,0,0,0
+3895292,For,Granit Xhaka,Ball Recovery,1,14,74.0,8.0,0,0,0
+3895292,For,Piero Hincapié,Pass,1,16,40.2,9.3,0,0,0
+3895292,Against,Rani Khedira,Pass,1,17,33.0,47.2,0,0,0
+3895292,For,Robert Andrich,Pass,1,17,43.4,24.6,0,0,0
+3895292,For,Piero Hincapié,Pass,1,19,43.8,9.5,0,0,0
+3895292,Against,Frederik Rønnow,Ball Recovery,1,21,4.3,38.8,0,0,0
+3895292,For,Adam Hložek,Ball Recovery,1,22,34.4,69.2,0,0,0
+3895292,Against,Robin Gosens,Ball Recovery,1,23,54.6,4.1,0,0,0
+3895292,Against,Diogo Leite,Ball Recovery,1,26,5.5,5.8,0,0,0
+3895292,For,Jonathan Tah,Pass,1,26,71.6,43.9,0,0,0
+3895292,For,Adam Hložek,Pass,1,28,48.3,15.0,0,0,0
+3895292,Against,Christopher Trimmel,Ball Recovery,1,29,23.8,58.9,0,0,0
+3895292,For,Lukáš Hrádecký,Ball Recovery,1,30,2.4,47.8,0,0,0
+3895292,Against,Brenden Aaronson,Duel,1,30,20.8,25.9,0,0,0
+3895292,Against,Frederik Rønnow,Ball Recovery,1,32,12.6,36.2,0,0,0
+3895292,For,Florian Wirtz,Ball Recovery,1,32,45.7,75.2,0,0,0
+3895292,For,Granit Xhaka,Pass,1,34,55.9,16.6,0,0,0
+3895292,Against,Brenden Aaronson,Ball Recovery,1,34,62.4,41.3,0,0,0
+3895292,Against,Diogo Leite,Pass,1,38,62.6,18.2,0,0,0
+3895292,Against,Lucas Tousart,Ball Recovery,1,39,69.3,77.8,0,0,0
+3895292,For,Amine Adli,Ball Recovery,1,39,70.6,6.4,0,0,0
+3895292,For,Lukáš Hrádecký,Ball Recovery,1,43,13.4,22.5,0,0,0
+3895292,For,Jonathan Tah,Pass,1,45,15.7,3.8,0,0,0
+3895292,Against,Brenden Aaronson,Ball Recovery,1,45,43.2,19.8,0,0,0
+3895292,For,Piero Hincapié,Pass,2,47,62.0,9.0,0,0,0
+3895292,For,Piero Hincapié,Pass,2,49,48.6,22.4,0,0,0
+3895292,For,Robert Andrich,Pass,2,50,46.9,32.5,0,0,0
+3895292,For,Odilon Kossonou,Ball Recovery,2,50,39.0,77.8,0,0,0
+3895292,Against,Brenden Aaronson,Ball Recovery,2,51,25.1,25.3,0,0,0
+3895292,For,Jonathan Tah,Ball Recovery,2,51,75.8,75.8,0,0,0
+3895292,Against,Christopher Trimmel,Duel,2,51,31.3,44.9,0,0,0
+3895292,For,Álex Grimaldo,Pass,2,54,11.9,13.4,0,0,0
+3895292,Against,Kevin Vogt,Ball Recovery,2,58,21.9,36.3,0,0,0
+3895292,For,Piero Hincapié,Pass,2,58,53.8,41.6,1,0.155,0
+3895292,Against,Brenden Aaronson,Pass,2,62,30.3,45.7,0,0,0
+3895292,Against,Brenden Aaronson,Ball Recovery,2,67,2.3,19.7,0,0,0
+3895292,Against,Kevin Vogt,Ball Recovery,2,68,14.3,17.1,0,0,0
+3895292,Against,Brenden Aaronson,Pass,2,70,84.3,6.3,0,0,0
+3895292,For,Amine Adli,Duel,2,70,39.4,74.2,0,0,0
+3895292,Against,Josip Juranović,Duel,2,70,12.5,68.3,0,0,0
+3895292,Against,Frederik Rønnow,Ball Recovery,2,73,4.1,44.7,0,0,0
+3895292,For,Lukáš Hrádecký,Ball Recovery,2,74,4.3,34.0,0,0,0
+3895292,Against,Lucas Tousart,Pass,2,74,36.5,33.1,0,0,0
+3895292,For,Álex Grimaldo,Ball Recovery,2,75,61.6,9.7,0,0,0
+3895292,Against,Diogo Leite,Ball Recovery,2,76,9.8,75.8,0,0,0
+3895292,Against,Aïssa Laïdouni,Ball Recovery,2,81,6.0,13.8,0,0,0
+3895292,For,Jeremie Frimpong,Duel,2,83,4.8,73.7,0,0,0
+3895292,For,Granit Xhaka,Ball Recovery,2,85,41.6,22.8,0,0,0
+3895292,For,Piero Hincapié,Pass,2,87,48.8,20.5,0,0,0
+3895292,Against,Josip Juranović,Pass,2,87,57.9,71.1,0,0,0
+3895292,For,Florian Wirtz,Pass,2,88,44.2,16.8,0,0,0
+3895292,Against,Lucas Tousart,Ball Recovery,2,88,27.1,47.8,0,0,0
+3895292,Against,Frederik Rønnow,Goal Keeper,2,90,2.1,39.8,0,0,0
+3895292,For,Odilon Kossonou,Ball Recovery,2,90,25.7,72.3,0,0,0
+3895292,Against,Diogo Leite,Duel,2,90,68.1,21.3,0,0,0
+3895292,Against,Lucas Tousart,Ball Recovery,2,93,34.1,53.2,0,0,0
+3895292,For,Amine Adli,Duel,2,93,20.9,7.1,0,0,0
+3895292,Against,Danilho Doekhi,Pass,2,94,19.9,42.4,0,0,0
+3895292,For,Granit Xhaka,Interception,2,94,11.4,45.7,0,0,0
+3895302,For,Nathan Tella,Pass,1,0,33.3,43.2,0,0,0
+3895302,Against,Felix Agu,Pass,1,1,17.4,16.6,0,0,0
+3895302,For,Odilon Kossonou,Pass,1,1,63.2,67.6,0,0,0
+3895302,For,Odilon Kossonou,Duel,1,2,57.1,75.4,0,0,0
+3895302,Against,Romano Schmid,Duel,1,2,49.6,5.5,0,0,0
+3895302,For,Amine Adli,Ball Recovery,1,3,56.6,52.7,0,0,0
+3895302,For,Robert Andrich,Pass,1,4,69.4,22.6,0,0,0
+3895302,Against,Christian Groß,Ball Recovery,1,4,19.7,63.7,0,0,0
+3895302,For,Granit Xhaka,Ball Recovery,1,6,24.6,43.4,0,0,0
+3895302,Against,Michael Zetterer,Goal Keeper,1,7,1.8,43.7,0,0,0
+3895302,For,Edmond Fayçal Tapsoba,Ball Recovery,1,9,63.2,34.0,0,0,0
+3895302,Against,Nick Woltemade,Ball Recovery,1,10,36.4,66.8,0,0,0
+3895302,For,Jonathan Tah,Ball Recovery,1,12,36.1,56.9,0,0,0
+3895302,Against,Michael Zetterer,Ball Recovery,1,13,3.4,36.4,0,0,0
+3895302,For,Edmond Fayçal Tapsoba,Pass,1,13,41.5,12.7,0,0,0
+3895302,Against,Milos Veljkovic,Duel,1,14,42.7,15.9,0,0,0
+3895302,For,Edmond Fayçal Tapsoba,Pass,1,14,44.7,50.5,0,0,0
+3895302,For,Jonathan Tah,Pass,1,15,68.1,53.5,1,0.021,0
+3895302,For,Lukáš Hrádecký,Ball Recovery,1,16,27.3,22.3,0,0,0
+3895302,Against,Nick Woltemade,Ball Recovery,1,18,41.1,68.4,0,0,0
+3895302,For,Robert Andrich,Ball Recovery,1,18,14.8,30.2,0,0,0
+3895302,Against,Christian Groß,Pass,1,18,77.5,61.7,0,0,0
+3895302,For,Jonathan Tah,Ball Recovery,1,20,22.5,11.7,0,0,0
+3895302,For,Edmond Fayçal Tapsoba,Pass,1,29,76.9,21.8,0,0,0
+3895302,For,Granit Xhaka,Ball Recovery,1,31,42.1,29.1,0,0,0
+3895302,Against,Nick Woltemade,Ball Recovery,1,32,75.9,44.3,0,0,0
+3895302,Against,Milos Veljkovic,Pass,1,36,23.4,16.6,0,0,0
+3895302,For,Victor Boniface,Ball Recovery,1,36,18.9,26.3,0,0,0
+3895302,Against,Marvin Ducksch,Ball Recovery,1,37,48.6,21.9,0,0,0
+3895302,For,Piero Hincapié,Pass,1,39,27.3,22.1,0,0,0
+3895302,Against,Mitchell Weiser,Ball Recovery,1,41,3.1,70.8,0,0,0
+3895302,For,Odilon Kossonou,Ball Recovery,1,43,92.8,71.7,0,0,0
+3895302,For,Odilon Kossonou,Ball Recovery,1,45,4.6,41.1,0,0,0
+3895302,Against,Senne Lynen,Duel,1,47,31.4,48.4,0,0,0
+3895302,For,Edmond Fayçal Tapsoba,Duel,1,47,17.8,13.5,0,0,0
+3895302,For,Jonathan Tah,Ball Recovery,2,47,35.4,11.2,0,0,0
+3895302,Against,Felix Agu,Pass,2,48,42.4,19.5,0,0,0
+3895302,Against,Christian Groß,Ball Recovery,2,50,62.8,51.6,1,0.048,0
+3895302,For,Lukáš Hrádecký,Goal Keeper,2,50,2.3,39.7,0,0,0
+3895302,For,Robert Andrich,Pass,2,51,32.5,38.6,0,0,0
+3895302,For,Edmond Fayçal Tapsoba,Pass,2,52,22.0,17.0,0,0,0
+3895302,Against,Julián Malatini,Interception,2,52,31.1,73.8,0,0,0
+3895302,For,Granit Xhaka,Ball Recovery,2,53,11.9,43.5,0,0,0
+3895302,Against,Julián Malatini,Ball Recovery,2,53,46.5,5.8,0,0,0
+3895302,For,Edmond Fayçal Tapsoba,Duel,2,54,40.1,18.0,0,0,0
+3895302,Against,Julián Malatini,Ball Recovery,2,54,25.6,53.0,0,0,0
+3895302,For,Lukáš Hrádecký,Ball Recovery,2,55,7.5,37.4,0,0,0
+3895302,Against,Senne Lynen,Duel,2,56,21.5,20.0,0,0,0
+3895302,For,Jonathan Tah,Pass,2,56,72.5,50.9,0,0,0
+3895302,For,Granit Xhaka,Ball Recovery,2,58,20.5,60.6,0,0,0
+3895302,For,Odilon Kossonou,Pass,2,63,50.1,52.8,0,0,0
+3895302,Against,Felix Agu,Pass,2,64,17.6,36.1,0,0,0
+3895302,For,Robert Andrich,Ball Recovery,2,65,83.3,40.0,0,0,0
+3895302,Against,Julián Malatini,Ball Recovery,2,70,40.1,52.1,0,0,0
+3895302,For,Edmond Fayçal Tapsoba,Ball Recovery,2,71,53.7,40.6,0,0,0
+3895302,Against,Olivier Deman,Pass,2,72,21.5,15.1,0,0,0
+3895302,For,Jonathan Tah,Pass,2,72,51.3,65.2,0,0,0
+3895302,Against,Marvin Ducksch,Pass,2,73,37.4,38.6,0,0,0
+3895302,For,Edmond Fayçal Tapsoba,Ball Recovery,2,73,68.5,28.3,0,0,0
+3895302,Against,Leonardo Bittencourt,Ball Recovery,2,73,73.4,52.8,0,0,0
+3895302,Against,Christian Groß,Duel,2,77,58.9,44.5,0,0,0
+3895302,For,Patrik Schick,Pass,2,77,26.4,56.9,0,0,0
+3895302,Against,Julián Malatini,Ball Recovery,2,77,28.8,26.8,0,0,0
+3895302,For,Odilon Kossonou,Duel,2,78,27.1,57.7,0,0,0
+3895302,Against,Mitchell Weiser,Duel,2,79,47.0,70.9,0,0,0
+3895302,For,Odilon Kossonou,Interception,2,79,25.3,45.8,0,0,0
+3895302,For,Jonathan Tah,Pass,2,80,72.7,27.1,0,0,0
+3895302,For,Robert Andrich,Ball Recovery,2,82,26.0,53.7,1,0.438,1
+3895302,For,Jonathan Tah,Pass,2,85,15.3,15.4,0,0,0
+3895302,Against,Olivier Deman,Ball Recovery,2,86,13.2,20.1,0,0,0
+3895302,Against,Milos Veljkovic,Interception,2,87,26.1,25.0,0,0,0
+3895302,Against,Romano Schmid,Ball Recovery,2,89,50.5,11.0,0,0,0
+3895302,For,Álex Grimaldo,Ball Recovery,2,89,30.9,21.7,1,0.29,1
+3895309,For,Robert Andrich,Pass,1,1,78.7,65.0,0,0,0
+3895309,Against,Emre Can,Pass,1,3,22.5,71.9,0,0,0
+3895309,For,Edmond Fayçal Tapsoba,Ball Recovery,1,4,52.5,42.7,0,0,0
+3895309,Against,Nico Schlotterbeck,Ball Recovery,1,4,2.4,18.5,0,0,0
+3895309,For,Edmond Fayçal Tapsoba,Duel,1,6,70.0,78.9,0,0,0
+3895309,For,Lukáš Hrádecký,Ball Recovery,1,10,10.3,40.5,0,0,0
+3895309,For,Josip Stanišić,Ball Recovery,1,12,70.2,60.0,0,0,0
+3895309,For,Granit Xhaka,Pass,1,13,67.4,35.2,0,0,0
+3895309,Against,Emre Can,Duel,1,13,33.4,49.2,0,0,0
+3895309,For,Álex Grimaldo,Ball Recovery,1,14,27.9,20.5,0,0,0
+3895309,Against,Julian Brandt,Interception,1,15,24.8,17.0,0,0,0
+3895309,For,Granit Xhaka,Interception,1,16,18.2,55.1,0,0,0
+3895309,Against,Emre Can,Pass,1,17,12.1,31.0,0,0,0
+3895309,For,Robert Andrich,Pass,1,18,78.9,31.2,0,0,0
+3895309,Against,Gregor Kobel,Ball Recovery,1,20,3.8,34.7,0,0,0
+3895309,For,Josip Stanišić,Duel,1,21,16.1,62.9,0,0,0
+3895309,Against,Emre Can,Duel,1,22,62.6,61.7,0,0,0
+3895309,For,Lukáš Hrádecký,Ball Recovery,1,23,16.5,24.1,0,0,0
+3895309,For,Robert Andrich,Pass,1,26,71.6,19.6,0,0,0
+3895309,Against,Nico Schlotterbeck,Ball Recovery,1,26,20.8,48.2,0,0,0
+3895309,For,Edmond Fayçal Tapsoba,Pass,1,28,77.6,54.6,0,0,0
+3895309,Against,Nico Schlotterbeck,Ball Recovery,1,28,3.5,34.8,0,0,0
+3895309,For,Edmond Fayçal Tapsoba,Pass,1,28,70.9,77.1,0,0,0
+3895309,Against,Julian Ryerson,Interception,1,29,1.9,58.2,0,0,0
+3895309,Against,Mats Hummels,Duel,1,31,32.1,70.2,0,0,0
+3895309,Against,Jamie Jermaine Bynoe-Gittens,Ball Recovery,1,33,50.8,5.5,0,0,0
+3895309,For,Piero Hincapié,Duel,1,33,53.2,7.2,0,0,0
+3895309,For,Piero Hincapié,Ball Recovery,1,35,40.2,27.1,0,0,0
+3895309,For,Piero Hincapié,Duel,1,42,56.9,4.7,0,0,0
+3895309,Against,Ian Maatsen,Ball Recovery,1,43,6.2,2.3,0,0,0
+3895309,For,Piero Hincapié,Pass,1,43,50.4,24.1,0,0,0
+3895309,For,Nathan Tella,Ball Recovery,1,46,64.1,49.9,0,0,0
+3895309,Against,Mats Hummels,Duel,1,46,18.0,30.2,0,0,0
+3895309,For,Robert Andrich,Ball Recovery,2,46,73.5,52.3,0,0,0
+3895309,Against,Nico Schlotterbeck,Pass,2,47,62.1,47.0,0,0,0
+3895309,For,Lukáš Hrádecký,Ball Recovery,2,48,3.3,39.6,0,0,0
+3895309,Against,Marius Wolf,Ball Recovery,2,48,83.2,75.4,0,0,0
+3895309,Against,Marcel Sabitzer,Pass,2,52,44.6,58.9,0,0,0
+3895309,For,Nathan Tella,Pass,2,53,78.0,36.9,0,0,0
+3895309,For,Granit Xhaka,Duel,2,54,17.1,25.4,0,0,0
+3895309,Against,Mats Hummels,Pass,2,57,32.8,38.6,0,0,0
+3895309,For,Jonathan Tah,Pass,2,60,42.9,48.4,0,0,0
+3895309,Against,Mats Hummels,Duel,2,60,15.1,54.5,0,0,0
+3895309,For,Edmond Fayçal Tapsoba,Interception,2,61,30.5,53.8,0,0,0
+3895309,Against,Jamie Jermaine Bynoe-Gittens,Pass,2,62,99.5,74.8,0,0,0
+3895309,For,Jonas Hofmann,Duel,2,62,46.3,39.8,0,0,0
+3895309,Against,Nico Schlotterbeck,Duel,2,63,4.0,21.3,0,0,0
+3895309,For,Granit Xhaka,Pass,2,63,28.5,47.9,0,0,0
+3895309,For,Robert Andrich,Pass,2,65,18.9,17.5,0,0,0
+3895309,For,Robert Andrich,Pass,2,69,51.9,51.3,0,0,0
+3895309,Against,Felix Kalu Nmecha,Duel,2,69,38.7,4.6,0,0,0
+3895309,For,Piero Hincapié,Duel,2,71,39.6,4.3,0,0,0
+3895309,For,Robert Andrich,Pass,2,73,38.1,34.4,0,0,0
+3895309,For,Granit Xhaka,Pass,2,75,44.2,30.6,0,0,0
+3895309,Against,Julian Brandt,Ball Recovery,2,76,63.0,68.7,0,0,0
+3895309,For,Florian Wirtz,Ball Recovery,2,77,22.3,18.1,0,0,0
+3895309,Against,Felix Kalu Nmecha,Ball Recovery,2,77,26.2,32.2,0,0,0
+3895309,For,Jonathan Tah,Ball Recovery,2,77,81.8,64.6,0,0,0
+3895309,Against,Julian Ryerson,Duel,2,78,3.4,15.9,0,0,0
+3895309,For,Edmond Fayçal Tapsoba,Pass,2,79,64.0,64.6,0,0,0
+3895309,Against,Marcel Sabitzer,Pass,2,80,71.7,76.2,0,0,0
+3895309,Against,Julian Ryerson,Duel,2,81,43.3,14.9,0,0,0
+3895309,For,Lukáš Hrádecký,Ball Recovery,2,86,1.8,48.8,0,0,0
+3895309,Against,Felix Kalu Nmecha,Ball Recovery,2,86,40.0,13.1,0,0,0
+3895309,For,Edmond Fayçal Tapsoba,Duel,2,92,15.3,1.6,0,0,0
+3895309,For,Jeremie Frimpong,Duel,2,93,2.7,71.4,0,0,0
+3895320,For,Edmond Fayçal Tapsoba,Pass,1,1,19.7,14.5,0,0,0
+3895320,Against,Deniz Undav,Pass,1,1,89.3,73.9,0,0,0
+3895320,For,Lukáš Hrádecký,Ball Recovery,1,1,8.5,38.9,0,0,0
+3895320,For,Jonathan Tah,Pass,1,2,63.8,54.9,0,0,0
+3895320,For,Exequiel Palacios,Ball Recovery,1,4,14.9,40.9,0,0,0
+3895320,For,Edmond Fayçal Tapsoba,Pass,1,6,60.1,33.3,0,0,0
+3895320,Against,Maximilian Mittelstädt,Duel,1,6,43.0,24.0,0,0,0
+3895320,For,Amine Adli,Pass,1,7,79.2,8.8,1,0.225,0
+3895320,For,Odilon Kossonou,Ball Recovery,1,10,42.6,68.4,0,0,0
+3895320,For,Edmond Fayçal Tapsoba,Pass,1,12,29.8,55.3,0,0,0
+3895320,Against,Maximilian Mittelstädt,Duel,1,13,64.8,3.7,0,0,0
+3895320,Against,Maximilian Mittelstädt,Pass,1,14,41.8,40.6,0,0,0
+3895320,For,Exequiel Palacios,Ball Recovery,1,15,71.4,44.5,0,0,0
+3895320,For,Álex Grimaldo,Ball Recovery,1,18,12.3,21.3,0,0,0
+3895320,Against,Jamie Leweling,Pass,1,19,14.2,61.6,0,0,0
+3895320,For,Exequiel Palacios,Duel,1,20,14.6,19.8,0,0,0
+3895320,Against,Atakan Karazor,Pass,1,21,29.7,58.1,0,0,0
+3895320,For,Amine Adli,Ball Recovery,1,24,69.5,15.1,0,0,0
+3895320,For,Jonathan Tah,Pass,1,26,61.3,54.6,0,0,0
+3895320,Against,Hiroki Ito,Pass,1,27,35.9,7.5,0,0,0
+3895320,For,Jonathan Tah,Pass,1,29,42.5,69.7,0,0,0
+3895320,Against,Deniz Undav,Ball Recovery,1,29,63.8,38.7,0,0,0
+3895320,Against,Hiroki Ito,Pass,1,31,63.8,28.3,0,0,0
+3895320,For,Robert Andrich,Pass,1,32,71.7,59.1,0,0,0
+3895320,Against,Alexander Nübel,Ball Recovery,1,32,2.8,42.2,0,0,0
+3895320,For,Edmond Fayçal Tapsoba,Duel,1,33,22.9,44.7,0,0,0
+3895320,Against,Chris Führich,Pass,1,34,18.0,24.5,0,0,0
+3895320,For,Jeremie Frimpong,Ball Recovery,1,34,107.4,68.6,0,0,0
+3895320,Against,Atakan Karazor,Ball Recovery,1,34,34.8,27.9,0,0,0
+3895320,For,Lukáš Hrádecký,Ball Recovery,1,35,8.5,43.8,0,0,0
+3895320,Against,Maximilian Mittelstädt,Pass,1,35,43.5,9.2,0,0,0
+3895320,For,Odilon Kossonou,Pass,1,35,37.6,71.2,0,0,0
+3895320,Against,Hiroki Ito,Ball Recovery,1,36,48.5,21.0,0,0,0
+3895320,For,Jonathan Tah,Pass,1,37,63.6,59.8,0,0,0
+3895320,For,Jonathan Tah,Pass,1,43,32.2,35.7,0,0,0
+3895320,For,Exequiel Palacios,Ball Recovery,1,44,47.7,57.2,0,0,0
+3895320,Against,Atakan Karazor,Ball Recovery,2,45,68.3,22.2,0,0,0
+3895320,Against,Hiroki Ito,Pass,2,47,65.7,13.9,1,0.018,0
+3895320,Against,Alexander Nübel,Ball Recovery,2,49,5.5,42.8,0,0,0
+3895320,For,Robert Andrich,Pass,2,50,15.3,44.1,0,0,0
+3895320,Against,Alexander Nübel,Ball Recovery,2,52,15.4,48.3,0,0,0
+3895320,For,Álex Grimaldo,Interception,2,53,46.2,5.8,0,0,0
+3895320,Against,Atakan Karazor,Ball Recovery,2,54,75.8,4.8,0,0,0
+3895320,Against,Maximilian Mittelstädt,Pass,2,57,62.7,4.0,0,0,0
+3895320,For,Edmond Fayçal Tapsoba,Ball Recovery,2,59,23.5,74.9,0,0,0
+3895320,For,Jeremie Frimpong,Duel,2,61,48.6,75.3,0,0,0
+3895320,Against,Jamie Leweling,Ball Recovery,2,64,17.0,58.4,0,0,0
+3895320,For,Odilon Kossonou,Ball Recovery,2,64,36.5,53.0,0,0,0
+3895320,Against,Deniz Undav,Pass,2,66,27.4,38.8,0,0,0
+3895320,For,Edmond Fayçal Tapsoba,Ball Recovery,2,66,42.4,43.4,1,0.035,0
+3895320,For,Piero Hincapié,Pass,2,67,48.2,25.7,0,0,0
+3895320,Against,Waldemar Anton,Pass,2,67,47.3,58.2,0,0,0
+3895320,For,Exequiel Palacios,Duel,2,68,25.6,55.8,0,0,0
+3895320,Against,Mahmoud Dahoud,Ball Recovery,2,74,55.3,4.5,0,0,0
+3895320,For,Odilon Kossonou,Pass,2,75,51.2,50.2,0,0,0
+3895320,Against,Alexander Nübel,Ball Recovery,2,78,12.5,64.2,0,0,0
+3895320,Against,Hiroki Ito,Pass,2,79,56.9,14.3,0,0,0
+3895320,Against,Waldemar Anton,Ball Recovery,2,80,33.7,19.8,0,0,0
+3895320,For,Piero Hincapié,Ball Recovery,2,81,41.3,43.6,0,0,0
+3895320,Against,Mahmoud Dahoud,Pass,2,81,33.6,70.5,0,0,0
+3895320,Against,Waldemar Anton,Ball Recovery,2,82,52.5,55.4,0,0,0
+3895320,For,Lukáš Hrádecký,Ball Recovery,2,82,3.5,52.1,0,0,0
+3895320,Against,Waldemar Anton,Duel,2,82,40.9,68.1,0,0,0
+3895320,For,Edmond Fayçal Tapsoba,Ball Recovery,2,84,35.3,16.3,0,0,0
+3895320,For,Piero Hincapié,Pass,2,87,37.5,20.9,0,0,0
+3895320,Against,Alexander Nübel,Ball Recovery,2,90,3.0,37.6,0,0,0
+3895320,For,Odilon Kossonou,Ball Recovery,2,91,22.7,73.5,0,0,0
+3895320,Against,Hiroki Ito,Pass,2,93,14.0,25.0,0,0,0
+3895320,For,Edmond Fayçal Tapsoba,Ball Recovery,2,93,62.9,28.5,0,0,0
+3895320,Against,Serhou Guirassy,Block,2,96,0.6,39.0,0,0,0
+3895333,For,Robert Andrich,Pass,1,0,54.3,18.8,0,0,0
+3895333,Against,Mario Götze,Pass,1,0,44.0,60.1,0,0,0
+3895333,For,Exequiel Palacios,Ball Recovery,1,4,67.0,54.9,0,0,0
+3895333,For,Arthur Augusto de Matos Soares,Pass,1,7,85.6,6.4,0,0,0
+3895333,Against,Éric Ebimbe,Duel,1,7,40.4,72.0,0,0,0
+3895333,Against,Niels Nkounkou,Pass,1,10,14.2,8.5,0,0,0
+3895333,For,Robert Andrich,Ball Recovery,1,10,55.0,64.4,0,0,0
+3895333,For,Exequiel Palacios,Pass,1,12,55.1,4.9,0,0,0
+3895333,Against,Kevin Trapp,Ball Recovery,1,14,2.2,41.2,0,0,0
+3895333,For,Odilon Kossonou,Pass,1,16,42.6,64.2,0,0,0
+3895333,Against,Mario Götze,Pass,1,18,56.5,15.7,0,0,0
+3895333,For,Robert Andrich,Pass,1,19,49.8,16.7,0,0,0
+3895333,Against,Ellyes Joris Skhiri,Pass,1,28,13.0,34.0,0,0,0
+3895333,For,Adam Hložek,Pass,1,29,41.4,28.3,0,0,0
+3895333,Against,Niels Nkounkou,Interception,1,29,14.3,8.5,0,0,0
+3895333,For,Arthur Augusto de Matos Soares,Duel,1,29,87.4,17.9,1,0.041,0
+3895333,Against,Fares Chaïbi,Pass,1,30,77.6,23.4,0,0,0
+3895333,Against,Mario Götze,Pass,1,32,56.9,50.0,0,0,0
+3895333,For,Edmond Fayçal Tapsoba,Pass,1,33,40.1,26.4,0,0,0
+3895333,For,Robert Andrich,Ball Recovery,1,39,27.9,57.7,0,0,0
+3895333,Against,Fares Chaïbi,Ball Recovery,1,40,114.5,48.6,1,0.022,0
+3895333,Against,Kevin Trapp,Ball Recovery,1,41,7.2,44.2,0,0,0
+3895333,Against,Kevin Trapp,Ball Recovery,1,45,13.3,47.9,0,0,0
+3895333,For,Arthur Augusto de Matos Soares,Pass,2,45,26.4,19.2,0,0,0
+3895333,Against,Ellyes Joris Skhiri,Duel,2,46,85.3,61.2,2,0.227,0
+3895333,Against,Niels Nkounkou,Interception,2,47,63.6,3.1,0,0,0
+3895333,Against,Ellyes Joris Skhiri,Pass,2,49,70.6,47.4,0,0,0
+3895333,For,Exequiel Palacios,Ball Recovery,2,49,40.7,40.4,0,0,0
+3895333,For,Robert Andrich,Ball Recovery,2,51,33.7,25.5,0,0,0
+3895333,Against,Ellyes Joris Skhiri,Ball Recovery,2,51,67.3,34.2,0,0,0
+3895333,Against,Mario Götze,Interception,2,54,71.8,66.1,0,0,0
+3895333,For,Lukáš Hrádecký,Ball Recovery,2,54,4.6,38.1,0,0,0
+3895333,Against,Robin Koch,Pass,2,60,62.3,56.1,1,0.038,0
+3895333,For,Edmond Fayçal Tapsoba,Ball Recovery,2,65,13.2,18.9,0,0,0
+3895333,Against,Ellyes Joris Skhiri,Pass,2,65,97.7,59.0,0,0,0
+3895333,Against,Tuta,Duel,2,66,53.9,50.8,0,0,0
+3895333,For,Piero Hincapié,Ball Recovery,2,67,39.3,6.6,0,0,0
+3895333,Against,Tuta,Duel,2,67,74.0,70.6,0,0,0
+3895333,For,Robert Andrich,Duel,2,68,22.7,46.2,0,0,0
+3895333,Against,Tuta,Duel,2,68,84.3,54.2,1,0.048,0
+3895333,Against,Hugo Larsson,Duel,2,69,37.1,28.2,0,0,0
+3895333,For,Lukáš Hrádecký,Goal Keeper,2,70,1.6,41.0,0,0,0
+3895333,Against,Tuta,Ball Recovery,2,72,34.0,67.7,0,0,0
+3895333,For,Lukáš Hrádecký,Goal Keeper,2,74,0.9,40.6,0,0,0
+3895333,Against,Éric Ebimbe,Pass,2,74,88.4,60.5,0,0,0
+3895333,Against,Tuta,Ball Recovery,2,75,25.7,26.3,0,0,0
+3895333,For,Jonathan Tah,Pass,2,75,48.7,59.5,0,0,0
+3895333,Against,William Pacho,Ball Recovery,2,75,51.6,5.5,0,0,0
+3895333,For,Piero Hincapié,Ball Recovery,2,76,29.5,4.9,0,0,0
+3895333,Against,William Pacho,Pass,2,78,20.6,69.5,0,0,0
+3895333,For,Lukáš Hrádecký,Ball Recovery,2,81,2.8,50.8,0,0,0
+3895333,Against,Robin Koch,Ball Recovery,2,82,62.0,39.9,1,0.106,0
+3895333,For,Edmond Fayçal Tapsoba,Duel,2,85,37.6,6.3,0,0,0
+3895333,Against,Mario Götze,Duel,2,89,74.5,50.9,0,0,0
+3895333,For,Edmond Fayçal Tapsoba,Ball Recovery,2,90,25.1,28.8,0,0,0
+3895333,Against,Kevin Trapp,Ball Recovery,2,90,8.2,29.5,0,0,0
+3895333,For,Edmond Fayçal Tapsoba,Pass,2,91,35.0,17.9,0,0,0
+3895333,Against,Jean-Mattéo Bahoya Négoce,Pass,2,91,71.4,47.0,0,0,0
+3895333,Against,Nacho Ferri,Ball Recovery,2,93,56.8,59.1,0,0,0
+3895340,For,Jonathan Tah,Pass,1,0,20.2,39.6,0,0,0
+3895340,For,Arthur Augusto de Matos Soares,Pass,1,1,50.2,2.5,0,0,0
+3895340,Against,Keven Schlotterbeck,Pass,1,3,43.8,46.4,0,0,0
+3895340,Against,Manuel Riemann,Ball Recovery,1,5,10.7,43.0,0,0,0
+3895340,Against,Bernardo,Pass,1,7,59.2,14.0,0,0,0
+3895340,Against,Bernardo,Pass,1,9,78.6,14.0,0,0,0
+3895340,Against,Ivan Ordets,Ball Recovery,1,11,66.8,45.0,0,0,0
+3895340,Against,Keven Schlotterbeck,Pass,1,12,80.5,25.7,0,0,0
+3895340,For,Josip Stanišić,Ball Recovery,1,13,33.7,74.1,0,0,0
+3895340,Against,Maximilian Wittek,Duel,1,18,10.1,75.6,0,0,0
+3895340,For,Lukáš Hrádecký,Ball Recovery,1,18,2.5,36.3,0,0,0
+3895340,Against,Ivan Ordets,Pass,1,18,8.6,30.7,0,0,0
+3895340,For,Robert Andrich,Pass,1,19,90.2,58.8,0,0,0
+3895340,For,Lukáš Hrádecký,Ball Recovery,1,21,7.4,49.1,0,0,0
+3895340,Against,Maximilian Wittek,Interception,1,25,17.7,14.3,0,0,0
+3895340,For,Lukáš Hrádecký,Ball Recovery,1,27,8.6,39.1,0,0,0
+3895340,For,Josip Stanišić,Duel,1,30,47.4,71.1,0,0,0
+3895340,For,Granit Xhaka,Ball Recovery,1,31,40.4,13.2,0,0,0
+3895340,For,Josip Stanišić,Ball Recovery,1,32,30.6,68.1,0,0,0
+3895340,For,Robert Andrich,Pass,1,33,21.5,47.2,0,0,0
+3895340,Against,Anthony Losilla,Pass,1,33,72.7,63.1,0,0,0
+3895340,For,Lukáš Hrádecký,Ball Recovery,1,34,13.9,21.5,0,0,0
+3895340,For,Odilon Kossonou,Pass,1,36,11.6,67.1,0,0,0
+3895340,For,Jonathan Tah,Pass,1,40,17.0,64.4,0,0,0
+3895340,Against,Bernardo,Pressure,1,40,10.1,40.0,0,0,0
+3895340,Against,Patrick Osterhage,Ball Recovery,1,44,27.4,71.5,0,0,0
+3895340,Against,Anthony Losilla,Duel,2,47,52.3,28.9,0,0,0
+3895340,For,Patrik Schick,Pass,2,47,70.9,51.8,0,0,0
+3895340,Against,Ivan Ordets,Pass,2,49,12.0,54.6,0,0,0
+3895340,Against,Erhan Mašović,Duel,2,51,55.1,19.8,0,0,0
+3895340,For,Granit Xhaka,Pass,2,52,10.3,34.8,0,0,0
+3895340,Against,Kevin Stöger,Interception,2,52,59.3,12.7,0,0,0
+3895340,For,Jonathan Tah,Ball Recovery,2,55,47.6,13.7,0,0,0
+3895340,For,Robert Andrich,Ball Recovery,2,56,84.5,34.6,0,0,0
+3895340,Against,Philipp Hofmann,Pass,2,57,43.0,31.1,0,0,0
+3895340,For,Granit Xhaka,Ball Recovery,2,58,62.6,71.3,1,0.173,0
+3895340,For,Jonathan Tah,Ball Recovery,2,59,18.3,18.9,0,0,0
+3895340,For,Jonathan Tah,Ball Recovery,2,61,30.1,59.4,0,0,0
+3895340,Against,Manuel Riemann,Ball Recovery,2,61,1.5,50.8,0,0,0
+3895340,For,Jonathan Tah,Pass,2,62,16.9,57.6,0,0,0
+3895340,Against,Ivan Ordets,Duel,2,64,20.6,22.3,0,0,0
+3895340,For,Nathan Tella,Pass,2,64,74.7,65.2,0,0,0
+3895340,For,Jonas Hofmann,Ball Recovery,2,67,90.3,60.8,0,0,0
+3895340,For,Edmond Fayçal Tapsoba,Ball Recovery,2,69,22.3,26.1,0,0,0
+3895340,Against,Patrick Osterhage,Interception,2,72,57.2,35.5,1,0.152,0
+3895340,For,Lukáš Hrádecký,Ball Recovery,2,72,7.3,40.8,0,0,0
+3895340,Against,Maximilian Wittek,Ball Recovery,2,73,13.4,28.0,0,0,0
+3895340,For,Lukáš Hrádecký,Ball Recovery,2,74,1.2,56.4,0,0,0
+3895340,Against,Patrick Osterhage,Interception,2,74,62.7,33.8,0,0,0
+3895340,For,Edmond Fayçal Tapsoba,Interception,2,74,29.7,33.8,1,0.172,0
+3895340,For,Amine Adli,Ball Recovery,2,77,56.0,54.2,1,0.107,0
+3895340,For,Josip Stanišić,Ball Recovery,2,79,17.1,53.6,0,0,0
+3895340,For,Lukáš Hrádecký,Ball Recovery,2,80,2.8,38.2,0,0,0
+3895340,Against,Keven Schlotterbeck,Pass,2,81,7.7,40.4,0,0,0
+3895340,For,Jonathan Tah,Ball Recovery,2,82,78.2,20.5,1,0.532,0
+3895340,For,Arthur Augusto de Matos Soares,Ball Recovery,2,83,36.3,63.9,0,0,0
+3895340,For,Josip Stanišić,Pass,2,85,37.7,63.6,0,0,0
+3895340,For,Jonathan Tah,Pass,2,88,37.2,56.2,0,0,0
+3895340,For,Edmond Fayçal Tapsoba,Pass,2,89,51.9,21.9,0,0,0
+3895340,For,Jonathan Tah,Pass,2,89,33.2,59.5,0,0,0
+3895340,Against,Matúš Bero,Interception,2,91,40.0,62.0,0,0,0
+3895340,For,Edmond Fayçal Tapsoba,Duel,2,91,27.1,20.5,1,0.862,1
+3895340,For,Gustavo Adolfo Puerta Molano,Ball Recovery,2,93,42.3,54.0,1,0.028,0
+3895348,For,Victor Boniface,Ball Recovery,1,0,51.3,58.8,0,0,0
+3895348,Against,Jeffrey Gouweleeuw,Pass,1,1,42.3,72.0,0,0,0
+3895348,For,Jonathan Tah,Pass,1,1,20.8,19.9,0,0,0
+3895348,For,Álex Grimaldo,Duel,1,4,23.0,2.4,0,0,0
+3895348,Against,Jeffrey Gouweleeuw,Duel,1,8,28.7,52.2,0,0,0
+3895348,For,Odilon Kossonou,Pass,1,8,20.2,71.0,0,0,0
+3895348,For,Amine Adli,Pass,1,11,113.9,35.1,1,0.747,1
+3895348,For,Edmond Fayçal Tapsoba,Pass,1,12,7.1,14.6,0,0,0
+3895348,For,Robert Andrich,Pass,1,13,43.6,19.1,0,0,0
+3895348,Against,Tomáš Koubek,Ball Recovery,1,15,2.7,32.5,0,0,0
+3895348,For,Edmond Fayçal Tapsoba,Pass,1,15,15.1,15.4,0,0,0
+3895348,Against,Tomáš Koubek,Ball Recovery,1,16,3.9,44.0,0,0,0
+3895348,For,Robert Andrich,Duel,1,17,82.4,73.4,0,0,0
+3895348,Against,Iago,Ball Recovery,1,17,27.6,21.6,0,0,0
+3895348,For,Edmond Fayçal Tapsoba,Pass,1,17,23.1,29.1,0,0,0
+3895348,For,Jeremie Frimpong,Pass,1,21,70.6,62.0,0,0,0
+3895348,Against,Tomáš Koubek,Ball Recovery,1,22,9.7,43.6,0,0,0
+3895348,For,Edmond Fayçal Tapsoba,Pass,1,22,35.8,14.0,0,0,0
+3895348,Against,Tomáš Koubek,Goal Keeper,1,24,2.0,38.3,0,0,0
+3895348,For,Exequiel Palacios,Interception,1,25,33.9,11.8,0,0,0
+3895348,For,Edmond Fayçal Tapsoba,Ball Recovery,1,27,22.8,18.4,0,0,0
+3895348,Against,Mads Pedersen,Pass,1,29,19.5,54.0,0,0,0
+3895348,For,Jonathan Tah,Ball Recovery,1,29,63.8,40.8,0,0,0
+3895348,Against,Niklas Dorsch,Pass,1,30,19.1,46.1,0,0,0
+3895348,For,Jeremie Frimpong,Ball Recovery,1,31,10.3,75.4,0,0,0
+3895348,Against,Arne Maier,Pass,1,33,28.1,39.1,0,0,0
+3895348,For,Álex Grimaldo,Pass,1,33,63.6,25.4,0,0,0
+3895348,Against,Felix Uduokhai,Pass,1,34,28.5,23.6,0,0,0
+3895348,For,Exequiel Palacios,Duel,1,36,25.2,69.9,0,0,0
+3895348,Against,Mads Pedersen,Interception,1,37,13.6,54.7,0,0,0
+3895348,For,Robert Andrich,Pass,1,37,35.5,10.5,0,0,0
+3895348,Against,Mads Pedersen,Pass,1,38,23.8,66.5,0,0,0
+3895348,For,Odilon Kossonou,Ball Recovery,1,38,57.7,61.6,0,0,0
+3895348,For,Odilon Kossonou,Ball Recovery,1,40,36.4,67.8,0,0,0
+3895348,Against,Ermedin Demirović,Ball Recovery,1,41,99.1,30.5,0,0,0
+3895348,For,Amine Adli,Ball Recovery,1,45,28.6,19.3,0,0,0
+3895348,For,Odilon Kossonou,Pass,1,47,26.8,53.1,0,0,0
+3895348,Against,Mads Pedersen,Pass,2,46,23.8,54.0,0,0,0
+3895348,For,Edmond Fayçal Tapsoba,Ball Recovery,2,46,11.0,50.0,0,0,0
+3895348,Against,Tomáš Koubek,Goal Keeper,2,47,3.4,38.7,0,0,0
+3895348,Against,Felix Uduokhai,Pass,2,48,44.6,58.5,0,0,0
+3895348,For,Odilon Kossonou,Ball Recovery,2,50,49.5,64.4,0,0,0
+3895348,For,Lukáš Hrádecký,Ball Recovery,2,53,13.4,24.0,0,0,0
+3895348,Against,Niklas Dorsch,Ball Recovery,2,58,33.4,36.3,0,0,0
+3895348,Against,Arne Maier,Duel,2,61,81.1,29.2,1,0.104,1
+3895348,For,Jonathan Tah,Ball Recovery,2,64,36.8,36.9,0,0,0
+3895348,Against,Phillip Tietz,Ball Recovery,2,64,32.6,65.3,0,0,0
+3895348,For,Exequiel Palacios,Ball Recovery,2,65,16.6,25.5,0,0,0
+3895348,For,Odilon Kossonou,Pass,2,66,60.8,69.8,0,0,0
+3895348,Against,Arne Engels,Duel,2,66,55.0,24.5,0,0,0
+3895348,Against,Iago,Interception,2,71,15.3,23.0,0,0,0
+3895348,For,Edmond Fayçal Tapsoba,Pass,2,72,64.4,22.3,0,0,0
+3895348,For,Jonathan Tah,Pass,2,74,32.2,22.3,0,0,0
+3895348,Against,Sven Michel,Duel,2,74,74.8,75.1,0,0,0
+3895348,For,Robert Andrich,Ball Recovery,2,74,42.2,17.8,0,0,0
+3895348,For,Odilon Kossonou,Pass,2,76,51.4,54.3,0,0,0
+3895348,Against,Felix Uduokhai,Duel,2,77,13.9,32.0,0,0,0
+3895348,For,Lukáš Hrádecký,Ball Recovery,2,78,4.2,33.1,0,0,0
+3895348,Against,Felix Uduokhai,Ball Recovery,2,78,14.4,13.2,0,0,0
+3895348,For,Lukáš Hrádecký,Ball Recovery,2,80,4.2,43.5,0,0,0
+3895348,For,Piero Hincapié,Pass,2,84,65.1,13.9,0,0,0
+3895348,For,Odilon Kossonou,Interception,2,91,12.4,29.8,0,0,0

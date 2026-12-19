@@ -2,6 +2,7 @@
 Loads the raw data into a single SQLite file (data/futbol.db).
 Tables: matches, lineups (with minutes), events (flattened: coordinates, outcome, xG...),
 xt_events (passes, carries and shots of the extra competitions, used only to train the xT model).
+Events keep StatsBomb's counterpress flag and the time within the period in seconds (ts).
 
 Usage:  python build_db.py
 """
@@ -15,7 +16,7 @@ DB = ROOT / 'data' / 'futbol.db'
 EVENT_COLS = ['id', 'match_id', 'idx', 'period', 'minute', 'second', 'type', 'team', 'player', 'position',
               'possession', 'possession_team', 'play_pattern', 'x', 'y', 'end_x', 'end_y', 'outcome',
               'pass_type', 'pass_recipient', 'pass_height', 'pass_cross', 'shot_xg', 'shot_type', 'body_part',
-              'duel_type', 'under_pressure', 'duration', 'key_pass_id', 'shot_assist']
+              'duel_type', 'under_pressure', 'duration', 'key_pass_id', 'shot_assist', 'counterpress', 'ts']
 
 def g(d, *path):
     for p in path:
@@ -47,7 +48,15 @@ def flat(e, mid):
                 body_part=g(d, 'body_part', 'name'), duel_type=g(d, 'type', 'name') if t == 'Duel' else None,
                 under_pressure=int(bool(e.get('under_pressure'))), duration=e.get('duration'),
                 key_pass_id=d.get('key_pass_id') if t == 'Shot' else None,
-                shot_assist=int(bool(d.get('shot_assist') or d.get('goal_assist'))) if t == 'Pass' else None)
+                shot_assist=int(bool(d.get('shot_assist') or d.get('goal_assist'))) if t == 'Pass' else None,
+                counterpress=int(bool(e.get('counterpress'))), ts=clock_s(e.get('timestamp')))
+
+def clock_s(ts):
+    """'00:01:23.456' (time within the period) -> 83.456 seconds"""
+    if not ts:
+        return None
+    h, m, sec = ts.split(':')
+    return int(h) * 3600 + int(m) * 60 + float(sec)
 
 def to_min(clock, end):
     """'67:12' -> 67.2 ; None (until the end) -> end"""
