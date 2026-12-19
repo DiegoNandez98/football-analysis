@@ -368,7 +368,7 @@ independently using Python and SQL.</p>
 behind team and individual performances, while being transparent about the limitations of the available data.</p>
 </div>
 """, unsafe_allow_html=True)
-    st.markdown('[GitHub](https://github.com/DiegoNandez98/football-analysis)')
+    st.markdown('[LinkedIn](https://www.linkedin.com/in/diego-fv) · [GitHub](https://github.com/DiegoNandez98/football-analysis)')
 
 # ------------------------------------------------------------------ method
 with st.expander('Method, definitions and sources'):
