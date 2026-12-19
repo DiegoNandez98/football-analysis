@@ -91,7 +91,7 @@ def box():
 with st.sidebar:
     st.markdown('### Football Analysis')
     st.caption('Event data, 360 frames and metrics, built in Python.')
-    area = st.radio('Page', ['Bayer Leverkusen 2023/24', 'About'], label_visibility='collapsed')
+    area = st.radio('Page', ['Bayer Leverkusen 2023/24', 'About me'], label_visibility='collapsed')
     st.divider()
     st.caption('Data: StatsBomb Open Data, 1. Bundesliga 2023/24, events and 360 freeze frames.')
     st.caption('[Code on GitHub](https://github.com/DiegoNandez98/football-analysis)')
@@ -347,23 +347,28 @@ if area.startswith('Bayer'):
 
 # ================================================================== ABOUT
 else:
-    st.title('About')
+    st.title('About me')
     st.markdown("""
 <div class="about">
-<p><b>Diego Fernandez</b> · Football data analyst</p>
-<p>I have loved football since I was a child, and I have always been drawn to data and to forecasting.</p>
-<p>I hold a Master's degree in Mathematics and have worked in finance, as a data analyst and as a data engineer.
-This project brings the two together: a complete pipeline from raw event data to the questions a coaching staff asks,
-built in Python and SQL and published as an app.</p>
-<p><b>What this project shows</b></p>
-<ul>
-<li>Data engineering: download, SQLite database, reproducible scripts using only the Python standard library.</li>
-<li>Modelling: an expected threat (xT) model trained on 149 matches, and an open "opponents bypassed" metric from 360 freeze frames.</li>
-<li>Analysis: game state, late goals, pressing, territory and player profiles, with their limits stated.</li>
-</ul>
+<p style="font-size:1.25rem;margin-bottom:0"><b>Diego Fernandez</b></p>
+<p style="color:#5f6368;margin-top:0">MSc Mathematics · Football Analytics</p>
+<p>Football has been a passion of mine for as long as I can remember. Over the years, my interest in mathematics,
+statistics and predictive modelling has shaped the way I look at the game.</p>
+<p>I hold a Master's degree in Mathematics from the University of Zurich, with a professional background in finance,
+data analysis and data engineering.</p>
+<p>My interest lies in understanding football beyond the scoreline: how teams create advantages, control games, adapt to
+different situations and generate scoring opportunities.</p>
+<p>I aim to combine quantitative methods with tactical understanding, turning complex data into insights that are
+meaningful to coaches, analysts and decision-makers.</p>
+<h4>About this project</h4>
+<p>This project explores Bayer Leverkusen's 2023/24 season through event data, statistical modelling and tactical analysis.</p>
+<p>The entire analytical pipeline, from raw data processing to modelling and interactive visualisation, was developed
+independently using Python and SQL.</p>
+<p>The objective is not simply to describe what happened on the pitch, but to investigate the patterns and mechanisms
+behind team and individual performances, while being transparent about the limitations of the available data.</p>
 </div>
 """, unsafe_allow_html=True)
-    st.markdown('[Code on GitHub](https://github.com/DiegoNandez98/football-analysis)')
+    st.markdown('[GitHub](https://github.com/DiegoNandez98/football-analysis)')
 
 # ------------------------------------------------------------------ method
 with st.expander('Method, definitions and sources'):
